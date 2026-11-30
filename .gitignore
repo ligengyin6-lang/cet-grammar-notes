@@ -1,0 +1,5 @@
+# 本地临时截图与缓存
+.screenshots/
+*.log
+Thumbs.db
+desktop.ini

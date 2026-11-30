@@ -1,0 +1,1517 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>伴随状语 · 四六级语法精讲</title>
+<style>
+:root{
+  --ink:#14213d;
+  --ink2:#1d3557;
+  --ink3:#2b4162;
+  --gold:#c8961e;
+  --gold-l:#f0d98a;
+  --teal:#1f8a7a;
+  --teal-l:#d8f1ec;
+  --paper:#faf8f3;
+  --card:#ffffff;
+  --line:#e7e0d2;
+  --muted:#6f6a5e;
+  --red:#b5232a;
+  --red-l:#fbe9e9;
+  --blue-l:#e8eef8;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;scroll-padding-top:24px;}
+body{
+  font-family:"Microsoft YaHei","微软雅黑","PingFang SC",-apple-system,BlinkMacSystemFont,sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.85;
+  -webkit-font-smoothing:antialiased;
+}
+.en{font-family:"Times New Roman",Times,Georgia,serif;}
+mark{background:none;padding:0;}
+
+/* ---------- HERO ---------- */
+.hero{
+  position:relative;
+  background:
+    radial-gradient(circle at 82% 18%, rgba(200,150,30,.30), transparent 42%),
+    radial-gradient(circle at 8% 78%, rgba(31,138,122,.28), transparent 45%),
+    linear-gradient(135deg,#101c33 0%,#16233f 44%,#1b2c4c 100%);
+  color:#f5f2ea;
+  overflow:hidden;
+  padding:74px 6vw 84px;
+}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background-image:
+    linear-gradient(rgba(255,255,255,.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.045) 1px, transparent 1px);
+  background-size:46px 46px;
+  mask-image:radial-gradient(ellipse at 50% 40%, #000 35%, transparent 82%);
+  -webkit-mask-image:radial-gradient(ellipse at 50% 40%, #000 35%, transparent 82%);
+}
+.hero-inner{position:relative;max-width:1120px;margin:0 auto;}
+.badge-row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px;}
+.badge{
+  font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;
+  border:1px solid rgba(240,217,138,.44);
+  color:var(--gold-l);
+  padding:5px 13px;border-radius:100px;
+  background:rgba(200,150,30,.10);
+}
+.badge.solid{background:var(--gold);border-color:var(--gold);color:#241a00;font-weight:700;letter-spacing:.08em;}
+h1.hero-title{
+  font-size:clamp(38px,6vw,68px);
+  line-height:1.12;font-weight:800;letter-spacing:.02em;
+}
+.hero-title .cn{display:block;}
+.hero-title .en-sub{
+  display:block;margin-top:12px;
+  font-family:"Times New Roman",Times,serif;
+  font-style:italic;font-weight:400;
+  font-size:clamp(17px,2.4vw,26px);
+  color:#c9d3e6;letter-spacing:.02em;
+}
+.hero-desc{
+  max-width:730px;margin-top:26px;
+  color:#c3cbdb;font-size:15.5px;line-height:1.9;
+}
+.hero-desc b{color:var(--gold-l);font-weight:700;}
+.hero-stats{
+  display:flex;gap:34px;flex-wrap:wrap;margin-top:36px;
+  padding-top:26px;border-top:1px solid rgba(255,255,255,.13);
+}
+.hero-stat .num{
+  font-family:"Times New Roman",Times,serif;
+  font-size:30px;font-weight:700;color:var(--gold-l);line-height:1;
+}
+.hero-stat .lab{font-size:12.5px;color:#9fabc2;margin-top:7px;letter-spacing:.05em;}
+
+/* ---------- NAV CHIPS ---------- */
+.chip-nav{
+  position:sticky;top:0;z-index:50;
+  background:rgba(250,248,243,.92);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+  padding:11px 0;
+}
+.chip-track{
+  max-width:1120px;margin:0 auto;padding:0 20px;
+  display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;
+}
+.chip-track::-webkit-scrollbar{display:none;}
+.chip{
+  flex:0 0 auto;font-size:13px;color:var(--ink3);
+  padding:6px 14px;border-radius:100px;
+  border:1px solid var(--line);background:#fff;
+  text-decoration:none;white-space:nowrap;
+  transition:.18s;
+}
+.chip:hover{border-color:var(--gold);color:var(--gold);}
+
+/* ---------- LAYOUT ---------- */
+.layout{
+  max-width:1120px;margin:0 auto;padding:44px 20px 100px;
+  display:grid;grid-template-columns:196px 1fr;gap:46px;align-items:start;
+}
+.sidebar{position:sticky;top:74px;}
+.sidebar h4{
+  font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--muted);margin-bottom:14px;font-weight:700;
+}
+.toc{list-style:none;border-left:2px solid var(--line);}
+.toc a{
+  display:block;padding:7px 0 7px 14px;margin-left:-2px;
+  font-size:13px;color:var(--muted);text-decoration:none;
+  border-left:2px solid transparent;
+  transition:.18s;line-height:1.5;
+}
+.toc a:hover{color:var(--ink);}
+.toc a.active{color:var(--gold);border-left-color:var(--gold);font-weight:700;}
+
+/* ---------- SECTIONS ---------- */
+main{min-width:0;}
+.sec{margin-bottom:74px;scroll-margin-top:70px;}
+.sec-head{display:flex;align-items:flex-start;gap:16px;margin-bottom:26px;}
+.sec-num{
+  font-family:"Times New Roman",Times,serif;
+  font-size:15px;font-weight:700;color:#fff;
+  background:var(--ink2);
+  min-width:34px;height:34px;border-radius:9px;
+  display:flex;align-items:center;justify-content:center;
+  margin-top:3px;
+}
+.sec-title{font-size:26px;font-weight:800;line-height:1.3;letter-spacing:.01em;}
+.sec-title .tip{
+  display:block;font-size:13px;font-weight:400;color:var(--muted);
+  margin-top:5px;letter-spacing:0;
+}
+h3.sub{
+  font-size:17.5px;font-weight:800;margin:30px 0 14px;
+  padding-left:12px;border-left:4px solid var(--gold);line-height:1.4;
+}
+h4.mini{font-size:15px;font-weight:700;color:var(--ink2);margin:20px 0 9px;}
+p.body{font-size:15px;color:#3a3f4a;margin-bottom:14px;}
+p.body strong{color:var(--ink2);}
+.small-note{font-size:13px;color:var(--muted);}
+
+/* ---------- CARDS ---------- */
+.card{
+  background:var(--card);border:1px solid var(--line);
+  border-radius:14px;padding:24px 26px;margin-bottom:18px;
+  box-shadow:0 1px 3px rgba(20,33,61,.04);
+}
+.card.tint{background:var(--blue-l);border-color:#d5e0f0;}
+.card h5{font-size:15.5px;font-weight:800;margin-bottom:10px;color:var(--ink2);}
+.card p{font-size:14.5px;color:#3a3f4a;}
+
+
+/* ---------- EXAMPLE BLOCK ---------- */
+.eg{
+  background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:15px 18px;margin:11px 0;
+  display:flex;gap:14px;align-items:flex-start;
+}
+.eg .bar{
+  flex:0 0 3px;align-self:stretch;border-radius:3px;background:var(--gold);
+}
+.eg.blue .bar{background:var(--ink3);}
+.eg.teal .bar{background:var(--teal);}
+.eg-body{flex:1;min-width:0;}
+.eg-en{
+  font-family:"Times New Roman",Times,serif;
+  font-size:16px;color:var(--ink);line-height:1.65;
+}
+.eg-zh{font-size:13.5px;color:var(--muted);margin-top:5px;line-height:1.7;}
+.eg .v{color:var(--teal);font-weight:700;background:var(--teal-l);padding:0 3px;border-radius:3px;}
+.eg .w{color:var(--gold);font-weight:700;}
+.eg .p{color:#a2481a;font-weight:700;}
+.tag{
+  display:inline-block;font-size:11px;font-weight:700;letter-spacing:.05em;
+  color:var(--ink2);background:#eef1f7;border-radius:5px;padding:2px 8px;
+  vertical-align:middle;margin-left:8px;font-family:"Microsoft YaHei",sans-serif;
+}
+
+/* ---------- TABLE ---------- */
+.tbl-wrap{overflow-x:auto;margin:16px 0;border-radius:12px;border:1px solid var(--line);}
+table{width:100%;border-collapse:collapse;font-size:14px;background:#fff;min-width:560px;}
+thead th{
+  background:var(--ink2);color:#fff;font-weight:700;
+  text-align:left;padding:13px 16px;font-size:13px;letter-spacing:.04em;
+}
+tbody td{padding:13px 16px;border-top:1px solid var(--line);vertical-align:top;line-height:1.65;}
+tbody tr:nth-child(even){background:#fcfbf8;}
+tbody tr:hover{background:#f7f4ec;}
+td .en{font-size:14.5px;color:var(--ink);}
+td .cn{font-size:12.5px;color:var(--muted);display:block;margin-top:3px;}
+td .v{color:var(--teal);font-weight:700;}
+
+/* ---------- ALERT ---------- */
+.alert{
+  border-radius:12px;padding:18px 22px 18px 22px;margin:16px 0;
+  border-left:5px solid var(--red);background:var(--red-l);
+}
+.alert.warn{border-left-color:var(--gold);background:#fdf6e4;}
+.alert.ok{border-left-color:var(--teal);background:var(--teal-l);}
+.alert .at{font-weight:800;font-size:14.5px;margin-bottom:6px;color:var(--red);}
+.alert.warn .at{color:#9a6c00;}
+.alert.ok .at{color:#146c5e;}
+.alert p{font-size:14px;color:#3a3f4a;}
+
+/* ---------- FLOW DIAGRAM ---------- */
+.flow{
+  display:flex;align-items:stretch;gap:10px;flex-wrap:wrap;
+  margin:18px 0;
+}
+.flow-node{
+  flex:1;min-width:150px;
+  background:#fff;border:1.5px solid var(--line);border-radius:11px;
+  padding:14px 16px;
+}
+.flow-node .fn-t{font-size:13px;font-weight:800;color:var(--ink2);margin-bottom:5px;}
+.flow-node .fn-d{font-size:12.5px;color:var(--muted);line-height:1.6;}
+.flow-node.hl{background:var(--ink2);border-color:var(--ink2);}
+.flow-node.hl .fn-t{color:var(--gold-l);}
+.flow-node.hl .fn-d{color:#c3cbdb;}
+.flow-arrow{display:flex;align-items:center;color:var(--gold);font-size:20px;font-weight:700;}
+
+/* ---------- RULE BOX ---------- */
+.rules{display:grid;gap:12px;margin:16px 0;}
+.rule{
+  display:flex;gap:14px;background:#fff;border:1px solid var(--line);
+  border-radius:11px;padding:15px 18px;
+}
+.rule .rn{
+  flex:0 0 26px;height:26px;border-radius:50%;
+  background:var(--gold);color:#241a00;font-weight:800;font-size:13px;
+  display:flex;align-items:center;justify-content:center;margin-top:2px;
+}
+.rule .rt{font-size:14.5px;color:#3a3f4a;}
+.rule .rt b{color:var(--ink2);}
+
+/* ---------- QUIZ ---------- */
+.quiz{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin-bottom:16px;}
+.q-head{display:flex;gap:10px;align-items:baseline;margin-bottom:12px;}
+.q-num{font-family:"Times New Roman",serif;font-weight:700;color:var(--gold);font-size:16px;flex:0 0 auto;}
+.q-text{font-size:14.8px;color:var(--ink);line-height:1.75;}
+.q-text .en{font-size:15.5px;}
+.opts{display:grid;gap:9px;margin-top:8px;}
+.opt{
+  display:flex;gap:11px;align-items:flex-start;
+  border:1.5px solid var(--line);border-radius:9px;
+  padding:11px 15px;cursor:pointer;font-size:14.5px;
+  transition:.15s;background:#fff;user-select:none;
+}
+.opt:hover{border-color:var(--gold);background:#fdfaf2;}
+.opt .key{
+  flex:0 0 22px;height:22px;border-radius:50%;
+  border:1.5px solid var(--line);color:var(--muted);
+  font-size:12px;font-weight:700;
+  display:flex;align-items:center;justify-content:center;margin-top:1px;
+  transition:.15s;
+}
+.opt .txt{flex:1;color:#2f3540;}
+.opt.correct{border-color:var(--teal);background:var(--teal-l);}
+.opt.correct .key{background:var(--teal);border-color:var(--teal);color:#fff;}
+.opt.wrong{border-color:var(--red);background:var(--red-l);}
+.opt.wrong .key{background:var(--red);border-color:var(--red);color:#fff;}
+.opt.lock{cursor:default;}
+.opt.lock:hover{background:inherit;border-color:inherit;}
+.opt.lock.correct:hover{border-color:var(--teal);background:var(--teal-l);}
+.opt.lock.wrong:hover{border-color:var(--red);background:var(--red-l);}
+.explain{
+  margin-top:13px;padding:13px 16px;border-radius:9px;
+  background:#f7f5ef;border-left:3px solid var(--gold);
+  font-size:13.6px;color:#3f4450;line-height:1.75;display:none;
+}
+.explain.show{display:block;}
+.explain b{color:var(--ink2);}
+.explain .en{font-size:14px;color:var(--ink);}
+
+/* ---------- DETAILS ANSWER ---------- */
+details.ans{
+  border:1px solid var(--line);border-radius:10px;background:#fff;
+  margin:12px 0;overflow:hidden;
+}
+details.ans summary{
+  padding:12px 18px;cursor:pointer;font-size:13.5px;font-weight:700;
+  color:var(--ink2);list-style:none;display:flex;align-items:center;gap:8px;
+}
+details.ans summary::-webkit-details-marker{display:none;}
+details.ans summary::before{
+  content:"＋";color:var(--gold);font-weight:800;font-size:14px;
+}
+details.ans[open] summary::before{content:"－";}
+details.ans[open] summary{border-bottom:1px solid var(--line);}
+.ans-body{padding:15px 18px;font-size:14px;color:#3a3f4a;line-height:1.8;}
+.ans-body .en{font-size:15px;color:var(--ink);}
+.ans-body .v{color:var(--teal);font-weight:700;}
+
+/* ---------- CHEAT SHEET ---------- */
+.cheat{
+  background:linear-gradient(150deg,#14213d,#1d3557);
+  border-radius:18px;padding:34px 32px;color:#e8edf6;
+}
+.cheat h3{font-size:19px;color:var(--gold-l);margin-bottom:20px;font-weight:800;}
+.cheat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;}
+.cheat-item{
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.13);
+  border-radius:11px;padding:15px 17px;
+}
+.cheat-item .ci-t{font-size:13.5px;font-weight:800;color:var(--gold-l);margin-bottom:6px;}
+.cheat-item .ci-e{
+  font-family:"Times New Roman",serif;font-size:14.5px;color:#f2f5fa;line-height:1.6;
+}
+.cheat-item .ci-z{font-size:12px;color:#9fabc2;margin-top:4px;}
+
+/* ---------- FOOTER ---------- */
+.foot{
+  text-align:center;padding:40px 20px 56px;color:var(--muted);
+  font-size:12.5px;border-top:1px solid var(--line);
+}
+
+/* ---------- BACK TOP ---------- */
+#top-btn{
+  position:fixed;right:24px;bottom:26px;z-index:60;
+  width:44px;height:44px;border-radius:50%;
+  background:var(--ink2);color:var(--gold-l);border:none;
+  font-size:18px;cursor:pointer;box-shadow:0 6px 20px rgba(20,33,61,.28);
+  opacity:0;pointer-events:none;transition:.25s;
+}
+#top-btn.show{opacity:1;pointer-events:auto;}
+#top-btn:hover{background:var(--gold);color:#241a00;}
+
+/* ---------- RESPONSIVE ---------- */
+@media(max-width:900px){
+  .layout{grid-template-columns:1fr;gap:0;padding-top:30px;}
+  .sidebar{display:none;}
+  .sec{margin-bottom:58px;}
+  .hero{padding:54px 22px 60px;}
+  .hero-stats{gap:24px;}
+}
+@media(max-width:560px){
+  .sec-title{font-size:22px;}
+  .card{padding:19px 17px;}
+  .quiz{padding:18px 16px;}
+  .eg{padding:13px 14px;}
+  .cheat{padding:26px 20px;}
+}
+</style>
+</head>
+<body>
+
+<!-- ============ HERO ============ -->
+<header class="hero">
+  <div class="hero-inner">
+    <div class="badge-row">
+      <span class="badge solid">CET-4 · CET-6</span>
+      <span class="badge">语法精讲</span>
+      <span class="badge">写作 · 翻译 · 阅读</span>
+    </div>
+    <h1 class="hero-title">
+      <span class="cn">伴随状语</span>
+      <span class="en-sub">The Adverbial of Accompaniment</span>
+    </h1>
+    <p class="hero-desc">
+      它是四六级长难句里出现频率最高的结构之一，也是写作从"及格"迈向<b>高分</b>的关键句式。
+      一句话概括：<b>用非谓语形式，在主句动作之外，"顺带"描述同时发生的另一个动作或状态</b>。
+      本页从概念本质、五大形式、with 复合结构、独立主格，一直讲到从句互转、写作模板与真题式练习。
+    </p>
+    <div class="hero-stats">
+      <div class="hero-stat"><div class="num">5</div><div class="lab">核心形式</div></div>
+      <div class="hero-stat"><div class="num">6</div><div class="lab">with 结构类型</div></div>
+      <div class="hero-stat"><div class="num">12+</div><div class="lab">易错辨析</div></div>
+      <div class="hero-stat"><div class="num">12</div><div class="lab">真题式练习</div></div>
+    </div>
+  </div>
+</header>
+
+<!-- ============ CHIP NAV ============ -->
+<nav class="chip-nav">
+  <div class="chip-track">
+    <a class="chip" href="#s1">概念本质</a>
+    <a class="chip" href="#s2">五大形式</a>
+    <a class="chip" href="#s3">with 结构</a>
+    <a class="chip" href="#s4">独立主格</a>
+    <a class="chip" href="#s5">位置与标点</a>
+    <a class="chip" href="#s6">六大辨析</a>
+    <a class="chip" href="#s7">从句互转</a>
+    <a class="chip" href="#s8">写作高分句</a>
+    <a class="chip" href="#s9">翻译考点</a>
+    <a class="chip" href="#s10">阅读听力</a>
+    <a class="chip" href="#s11">易错清单</a>
+    <a class="chip" href="#s12">练习</a>
+    <a class="chip" href="#s13">速查卡</a>
+  </div>
+</nav>
+
+<div class="layout">
+
+  <!-- ============ SIDEBAR ============ -->
+  <aside class="sidebar">
+    <h4>目录</h4>
+    <ul class="toc">
+      <li><a href="#s1">01 概念本质</a></li>
+      <li><a href="#s2">02 五大形式</a></li>
+      <li><a href="#s3">03 with 复合结构</a></li>
+      <li><a href="#s4">04 独立主格</a></li>
+      <li><a href="#s5">05 位置与标点</a></li>
+      <li><a href="#s6">06 六大辨析</a></li>
+      <li><a href="#s7">07 从句互转</a></li>
+      <li><a href="#s8">08 写作高分句</a></li>
+      <li><a href="#s9">09 翻译考点</a></li>
+      <li><a href="#s10">10 阅读与听力</a></li>
+      <li><a href="#s11">11 易错清单</a></li>
+      <li><a href="#s12">12 真题式练习</a></li>
+      <li><a href="#s13">13 速查卡</a></li>
+    </ul>
+  </aside>
+
+  <!-- ============ MAIN ============ -->
+  <main>
+
+    <!-- ---------- 01 ---------- -->
+    <section class="sec" id="s1">
+      <div class="sec-head">
+        <div class="sec-num">01</div>
+        <div class="sec-title">概念本质：什么是"伴随"<span class="tip">抓住一个核心：主句动作的"同屏背景层"</span></div>
+      </div>
+
+      <p class="body">
+        <strong>伴随状语</strong>（adverbial of accompanying circumstance）是用<strong>非谓语形式</strong>，
+        说明主句谓语动作发生时<strong>同时存在的另一个动作或状态</strong>。它不借助连词，也不需要独立的主谓结构，
+        直接"挂"在主句上，让句子在有限长度里容纳两层信息。
+      </p>
+
+      <div class="card tint">
+        <h5>一句话定义</h5>
+        <p>
+          伴随状语 = <strong>非谓语短语 / with 复合结构 / 独立主格</strong>，表示与主句动作
+          <strong>同时发生、同时存在</strong>的伴随情况，逻辑上从属于主句，语法上不作谓语。
+        </p>
+      </div>
+
+      <h3 class="sub">判定三原则</h3>
+      <div class="rules">
+        <div class="rule">
+          <div class="rn">1</div>
+          <div class="rt"><b>时间同步</b>——与主句谓语表示的动作（几乎）同时发生，而非先后两个独立事件。</div>
+        </div>
+        <div class="rule">
+          <div class="rn">2</div>
+          <div class="rt"><b>逻辑主语</b>——通常与主句主语一致（分词/形容词）；若不一致，必须用独立主格或 with 结构补出主语。</div>
+        </div>
+        <div class="rule">
+          <div class="rn">3</div>
+          <div class="rt"><b>非限定性</b>——本身不能带自己的谓语，也不能加 and / because 等连词，否则就成了并列句或从句。</div>
+        </div>
+      </div>
+
+      <h3 class="sub">整体结构图</h3>
+      <div class="flow">
+        <div class="flow-node hl">
+          <div class="fn-t">主句（核心事件）</div>
+          <div class="fn-d">He sat by the window<br>他坐在窗边</div>
+        </div>
+        <div class="flow-arrow">＋</div>
+        <div class="flow-node">
+          <div class="fn-t">伴随层（同屏背景）</div>
+          <div class="fn-d">reading a book<br>读着一本书</div>
+        </div>
+        <div class="flow-arrow">＝</div>
+        <div class="flow-node">
+          <div class="fn-t">一句话两层信息</div>
+          <div class="fn-d">He sat by the window,<br>reading a book.</div>
+        </div>
+      </div>
+
+      <div class="eg">
+        <div class="bar"></div>
+        <div class="eg-body">
+          <div class="eg-en">He sat by the window, <span class="v">reading a book</span>.</div>
+          <div class="eg-zh">他坐在窗边，读着一本书。（"坐"与"读"同时进行，reading 的逻辑主语是 he）</div>
+        </div>
+      </div>
+
+      <div class="alert warn">
+        <div class="at">关键认知：它不是"第二个谓语"</div>
+        <p>
+          "He sat by the window <b>and read</b> a book." 是<b>并列句</b>；
+          "He sat by the window, <b>reading</b> a book." 才是<b>伴随状语</b>。
+          前者两个动作地位并列，后者主动作在前、伴随动作依附于主句——这正是四六级写作拉开档次的地方。
+        </p>
+      </div>
+    </section>
+
+    <!-- ---------- 02 ---------- -->
+    <section class="sec" id="s2">
+      <div class="sec-head">
+        <div class="sec-num">02</div>
+        <div class="sec-title">五大核心形式<span class="tip">装"伴随"的五个容器，先认形态，再判主被动</span></div>
+      </div>
+
+      <p class="body">
+        伴随状语只是一种<strong>功能</strong>，它可以由五种不同的<strong>形式</strong>承担。做题时先看形态，再判断逻辑关系（主动/被动、进行/完成）。
+      </p>
+
+      <div class="tbl-wrap">
+        <table>
+          <thead>
+            <tr><th style="width:16%">形式</th><th style="width:24%">逻辑含义</th><th style="width:32%">结构</th><th>例句</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><b>① 现在分词</b></td>
+              <td>主动、进行<br><span class="cn">主语自己发出的动作</span></td>
+              <td class="en">doing / having done</td>
+              <td><span class="en">She walked in, <span class="v">smiling</span>.</span><span class="cn">她走进来，微笑着。</span></td>
+            </tr>
+            <tr>
+              <td><b>② 过去分词</b></td>
+              <td>被动、完成<br><span class="cn">主语被作用于的动作</span></td>
+              <td class="en">done</td>
+              <td><span class="en">He entered, <span class="v">followed</span> by his dog.</span><span class="cn">他进来了，后面跟着他的狗。</span></td>
+            </tr>
+            <tr>
+              <td><b>③ 形容词短语</b></td>
+              <td>状态<br><span class="cn">省略 being</span></td>
+              <td class="en">(being) + adj.</td>
+              <td><span class="en">He stared at me, <span class="v">speechless</span>.</span><span class="cn">他盯着我，说不出话。</span></td>
+            </tr>
+            <tr>
+              <td><b>④ with 复合结构</b></td>
+              <td>伴随状态 / 动作<br><span class="cn">自带逻辑主语</span></td>
+              <td class="en">with + 宾语 + 补足语</td>
+              <td><span class="en">He slept <span class="w">with</span> the window <span class="v">open</span>.</span><span class="cn">他开着窗睡觉。</span></td>
+            </tr>
+            <tr>
+              <td><b>⑤ 独立主格</b></td>
+              <td>伴随情况<br><span class="cn">逻辑主语与主句不同</span></td>
+              <td class="en">名词/代词 + 非谓语/形容词…</td>
+              <td><span class="en">The meeting <span class="v">over</span>, we all left.</span><span class="cn">会议结束，我们都走了。</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="sub">为什么是这五种？</h3>
+      <p class="body">
+        因为伴随状语的本质是"<strong>非谓语</strong>"。英语里能充当非谓语补足信息的成分，
+        无非是<strong>分词</strong>（-ing / -ed）、<strong>形容词/副词/介词短语</strong>，以及给它们补出逻辑主语的
+        <strong>with 结构</strong>与<strong>独立主格</strong>。所以这五种形式覆盖面最全，四六级真题也基本不超出这个范围。
+      </p>
+
+      <div class="eg blue">
+        <div class="bar"></div>
+        <div class="eg-body">
+          <div class="eg-en">The old man sat in the chair, <span class="v">his eyes fixed on the screen</span>.</div>
+          <div class="eg-zh">老人坐在椅子上，双眼紧盯着屏幕。（独立主格：his eyes 与主句主语 the old man 不同，且 eyes 是被"固定"的 → 过去分词）</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------- 03 ---------- -->
+    <section class="sec" id="s3">
+      <div class="sec-head">
+        <div class="sec-num">03</div>
+        <div class="sec-title">with 复合结构<span class="tip">四六级最高频的伴随表达，六种"宾补"关系必须背熟</span></div>
+      </div>
+
+      <p class="body">
+        <strong>with + 宾语 + 宾语补足语</strong>，是伴随状语中出现率最高的形式，也是四六级翻译、写作的得分点。
+        核心逻辑：<strong>with 后面的"宾语"是补足语的逻辑主语</strong>，两者构成主谓或主表关系。
+      </p>
+
+      <h3 class="sub">六种宾补关系</h3>
+      <div class="tbl-wrap">
+        <table>
+          <thead>
+            <tr><th style="width:18%">补足语类型</th><th style="width:18%">关系</th><th style="width:32%">结构</th><th>例句</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><b>现在分词</b></td>
+              <td>主动、进行</td>
+              <td class="en">with + n. + doing</td>
+              <td><span class="en">With the rain <span class="v">falling</span>, we stayed inside.</span><span class="cn">雨下着，我们待在屋里。</span></td>
+            </tr>
+            <tr>
+              <td><b>过去分词</b></td>
+              <td>被动、完成</td>
+              <td class="en">with + n. + done</td>
+              <td><span class="en">With the work <span class="v">finished</span>, we went out.</span><span class="cn">工作完成后，我们出去了。</span></td>
+            </tr>
+            <tr>
+              <td><b>形容词</b></td>
+              <td>状态</td>
+              <td class="en">with + n. + adj.</td>
+              <td><span class="en">He slept with the window <span class="v">open</span>.</span><span class="cn">他开着窗睡觉。</span></td>
+            </tr>
+            <tr>
+              <td><b>副词</b></td>
+              <td>状态</td>
+              <td class="en">with + n. + adv.</td>
+              <td><span class="en">She left with the lights <span class="v">on</span>.</span><span class="cn">她没关灯就走了。</span></td>
+            </tr>
+            <tr>
+              <td><b>介词短语</b></td>
+              <td>位置 / 状态</td>
+              <td class="en">with + n. + prep.</td>
+              <td><span class="en">He stood there with a book <span class="v">in his hand</span>.</span><span class="cn">他站在那里，手里拿着一本书。</span></td>
+            </tr>
+            <tr>
+              <td><b>不定式</b></td>
+              <td>将要、待做</td>
+              <td class="en">with + n. + to do</td>
+              <td><span class="en">With so much work <span class="v">to do</span>, he stayed up.</span><span class="cn">有那么多工作要做，他熬夜了。</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="sub">with 结构的三个判断步骤</h3>
+      <div class="flow">
+        <div class="flow-node hl">
+          <div class="fn-t">第 1 步：找宾语</div>
+          <div class="fn-d">with 后面第一个名词<br>就是逻辑主语</div>
+        </div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-node">
+          <div class="fn-t">第 2 步：判关系</div>
+          <div class="fn-d">宾语"自己动"→ doing<br>"被作用"→ done</div>
+        </div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-node">
+          <div class="fn-t">第 3 步：定形式</div>
+          <div class="fn-d">状态→ adj./adv./prep.<br>将做→ to do</div>
+        </div>
+      </div>
+
+      <div class="alert ok">
+        <div class="at">四六级写作万能句式</div>
+        <p>
+          <span class="en"><b>With</b> the rapid development of science and technology, our life has changed greatly.</span><br>
+          <span class="en"><b>With</b> the number of private cars increasing sharply, traffic problems have become serious.</span><br>
+          这类"<b>with + 名词 + 分词</b>"开头句，是写作开头段的经典高分模板。
+        </p>
+      </div>
+
+      <details class="ans">
+        <summary>常见疑问：with 后面的分词能不能换成从句？</summary>
+        <div class="ans-body">
+          可以，但<b>句子结构会改变</b>，且更啰嗦。<br>
+          <span class="en">With the rain falling, we stayed inside.</span>
+          ＝ <span class="en">Because the rain was falling, we stayed inside.</span><br>
+          原句是<b>短语</b>（伴随状语），改写后是<b>状语从句</b>。四六级写作中推荐用前者，更紧凑、更高级。
+        </div>
+      </details>
+    </section>
+
+    <!-- ---------- 04 ---------- -->
+    <section class="sec" id="s4">
+      <div class="sec-head">
+        <div class="sec-num">04</div>
+        <div class="sec-title">独立主格结构<span class="tip">逻辑主语"另起炉灶"时的必用形式，也是悬垂错误的解药</span></div>
+      </div>
+
+      <p class="body">
+        当伴随动作的逻辑主语<strong>与主句主语不一致</strong>时，不能直接用分词（否则会犯"悬垂修饰"错误），
+        必须<strong>在分词前补出自己的名词/代词主语</strong>，这就是<strong>独立主格结构</strong>（absolute construction）。
+        它本质上是"<strong>带自己主语的伴随状语</strong>"。
+      </p>
+
+      <div class="eg">
+        <div class="bar"></div>
+        <div class="eg-body">
+          <div class="eg-en"><span class="v">The meeting being over</span>, all of us went home.</div>
+          <div class="eg-zh">会议结束了，我们都回家了。（meeting 与 we 不是同一主语 → 必须补出 the meeting）</div>
+        </div>
+      </div>
+
+      <h3 class="sub">六种构成方式</h3>
+      <div class="tbl-wrap">
+        <table>
+          <thead>
+            <tr><th style="width:20%">构成</th><th style="width:34%">结构</th><th>例句</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><b>名词 + 现在分词</b></td><td class="en">n. + doing</td><td><span class="en"><span class="v">Weather permitting</span>, we will go hiking.</span><span class="cn">天气允许的话，我们就去远足。</span></td></tr>
+            <tr><td><b>名词 + 过去分词</b></td><td class="en">n. + done</td><td><span class="en"><span class="v">His homework finished</span>, he went out to play.</span><span class="cn">作业做完后，他出去玩了。</span></td></tr>
+            <tr><td><b>名词 + 形容词</b></td><td class="en">n. + adj.</td><td><span class="en">He stood there, <span class="v">his face pale</span>.</span><span class="cn">他站在那里，脸色苍白。</span></td></tr>
+            <tr><td><b>名词 + 副词</b></td><td class="en">n. + adv.</td><td><span class="en"><span class="v">The meeting over</span>, everyone left.</span><span class="cn">会议结束，大家都离开了。</span></td></tr>
+            <tr><td><b>名词 + 介词短语</b></td><td class="en">n. + prep.</td><td><span class="en">He walked away, <span class="v">head down</span>.</span><span class="cn">他低着头走开了。</span></td></tr>
+            <tr><td><b>名词 + 不定式</b></td><td class="en">n. + to do</td><td><span class="en"><span class="v">A lot of work to do</span>, he had no time to rest.</span><span class="cn">有很多工作要做，他没时间休息。</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="sub">两个必背特殊句型</h3>
+      <div class="card">
+        <h5>① There being 结构</h5>
+        <div class="eg teal" style="margin-top:8px;">
+          <div class="bar"></div>
+          <div class="eg-body">
+            <div class="eg-en"><span class="v">There being</span> no bus, we had to walk home.</div>
+            <div class="eg-zh">没有公交车，我们只好走回家。（there be 的独立主格必须变成 there being，不能写 there was）</div>
+          </div>
+        </div>
+        <h5 style="margin-top:18px;">② It being 结构</h5>
+        <div class="eg" style="margin-top:8px;">
+          <div class="bar"></div>
+          <div class="eg-body">
+            <div class="eg-en"><span class="v">It being</span> Sunday, the shops were closed.</div>
+            <div class="eg-zh">那天是星期天，商店都关门了。</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="alert">
+        <div class="at">高频错误：独立主格漏掉 being</div>
+        <p>
+          ✗ <span class="en"><s>The weather is fine</s>, we went out.</span>（逗号连接两个谓语 → 语法错误）<br>
+          ✗ <span class="en"><s>The weather fine</s>, ...</span>（形容词/副词前通常需 being，除少数固定省略）<br>
+          ✓ <span class="en"><b>The weather being fine</b>, we went out.</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- ---------- 05 ---------- -->
+    <section class="sec" id="s5">
+      <div class="sec-head">
+        <div class="sec-num">05</div>
+        <div class="sec-title">位置与标点<span class="tip">放句首、句末还是句中？逗号到底要不要？</span></div>
+      </div>
+
+      <div class="tbl-wrap">
+        <table>
+          <thead>
+            <tr><th style="width:14%">位置</th><th style="width:30%">结构</th><th style="width:14%">标点</th><th>说明</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><b>句首</b></td>
+              <td class="en">Doing…, 主句.<br>With…, 主句.</td>
+              <td>必加逗号</td>
+              <td><span class="cn">表示"在……的同时/在……情况下"，强调背景</span></td>
+            </tr>
+            <tr>
+              <td><b>句末</b></td>
+              <td class="en">主句, doing…<br>主句 with…</td>
+              <td>通常加逗号</td>
+              <td><span class="cn">补充说明动作方式或伴随结果，最常见</span></td>
+            </tr>
+            <tr>
+              <td><b>句中</b></td>
+              <td class="en">主语, doing…, 谓语</td>
+              <td>前后双逗号</td>
+              <td><span class="cn">插入性补充，较少见于四六级写作</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="eg">
+        <div class="bar"></div>
+        <div class="eg-body">
+          <div class="eg-en"><span class="v">Walking along the river</span>, she saw an old friend.</div>
+          <div class="eg-zh">沿河散步时，她看到一位老朋友。（句首，逗号隔开）</div>
+        </div>
+      </div>
+      <div class="eg blue">
+        <div class="bar"></div>
+        <div class="eg-body">
+          <div class="eg-en">She saw an old friend, <span class="v">walking along the river</span>.</div>
+          <div class="eg-zh">她看到一位老朋友，当时（她）正沿河散步。（句末，逗号区分，修饰主语 she）</div>
+        </div>
+      </div>
+
+      <div class="alert warn">
+        <div class="at">逗号会改变修饰对象</div>
+        <p>
+          <span class="en">She saw a man <b>walking</b> along the river.</span>（不加逗号 → walking 紧贴 a man，作<b>定语</b>：她看到一个沿河散步的男人）<br>
+          <span class="en">She saw a man, <b>walking</b> along the river.</span>（加逗号 → 修饰 she 或全句，作<b>伴随状语</b>）
+        </p>
+      </div>
+    </section>
+
+    <!-- ---------- 06 ---------- -->
+    <section class="sec" id="s6">
+      <div class="sec-head">
+        <div class="sec-num">06</div>
+        <div class="sec-title">六大辨析<span class="tip">考试失分全在这些"看起来像"的地方</span></div>
+      </div>
+
+      <h3 class="sub">辨析 1：伴随状语 vs 定语</h3>
+      <p class="body">
+        分词<strong>紧跟名词</strong>、修饰该名词 → <strong>定语</strong>；
+        分词<strong>用逗号隔开</strong>、补充主句动作 → <strong>伴随状语</strong>。
+      </p>
+      <div class="eg">
+        <div class="bar"></div>
+        <div class="eg-body">
+          <div class="eg-en">The girl <span class="v">standing by the door</span> is my sister. <span class="tag">定语</span></div>
+          <div class="eg-zh">站在门口的那个女孩是我妹妹。（standing 修饰 the girl）</div>
+        </div>
+      </div>
+      <div class="eg blue">
+        <div class="bar"></div>
+        <div class="eg-body">
+          <div class="eg-en">She stood by the door, <span class="v">waiting for her sister</span>. <span class="tag">伴随状语</span></div>
+          <div class="eg-zh">她站在门口，等她的妹妹。（waiting 说明 she 同时做的动作）</div>
+        </div>
+      </div>
+
+      <h3 class="sub">辨析 2：伴随状语 vs 结果状语</h3>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th style="width:22%">类型</th><th style="width:26%">标志</th><th>例句</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><b>伴随</b></td><td>动作同时发生</td>
+              <td><span class="en">He opened the window, <span class="v">letting in fresh air</span>.</span><span class="cn">他打开窗户，让新鲜空气进来。（同时）</span></td>
+            </tr>
+            <tr>
+              <td><b>结果</b></td><td>only to do / thus doing</td>
+              <td><span class="en">He hurried to the station, <span class="v">only to find</span> the train gone.</span><span class="cn">他赶到车站，结果发现火车已开走。</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="sub">辨析 3：-ing 还是 -ed？</h3>
+      <div class="rules">
+        <div class="rule">
+          <div class="rn">A</div>
+          <div class="rt"><b>逻辑主语主动发出动作 → doing</b><br>
+            <span class="en">The teacher came in, <b>carrying</b> a book.</span>（老师自己拿着书）</div>
+        </div>
+        <div class="rule">
+          <div class="rn">B</div>
+          <div class="rt"><b>逻辑主语被作用 → done</b><br>
+            <span class="en">The teacher came in, <b>followed</b> by students.</span>（老师"被"学生跟着）</div>
+        </div>
+      </div>
+
+      <h3 class="sub">辨析 4：悬垂修饰（Dangling Modifier）</h3>
+      <div class="alert">
+        <div class="at">四六级改错与写作扣分重灾区</div>
+        <p>
+          ✗ <span class="en"><s>Walking along the street</s>, the traffic lights turned red.</span><br>
+          → 谁在走路？语法上变成了 traffic lights 在走，荒谬。<br>
+          ✓ <span class="en">Walking along the street, <b>I saw</b> the traffic lights turn red.</span><br>
+          ✓ <span class="en"><b>When I was</b> walking along the street, the traffic lights turned red.</span>
+        </p>
+      </div>
+
+      <h3 class="sub">辨析 5：伴随 vs 方式</h3>
+      <p class="body">
+        <strong>方式状语</strong>回答"<strong>怎么做</strong>"（how），常用 by doing / in a … way；
+        <strong>伴随状语</strong>回答"<strong>同时还有什么</strong>"，是两个动作并存。做题时看是否"两个动作同时发生"。
+      </p>
+
+      <h3 class="sub">辨析 6：as / with 表"随着"</h3>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th style="width:16%">词</th><th style="width:30%">后接</th><th>例句</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><b>as</b></td><td>从句（主语+谓语）</td>
+              <td><span class="en">As time <b>goes by</b>, we grow older.</span><span class="cn">随着时间的流逝，我们变老了。</span></td>
+            </tr>
+            <tr>
+              <td><b>with</b></td><td>名词（短语）</td>
+              <td><span class="en">With time <b>going by</b>, we grow older.</span><span class="cn">随着时间的流逝，我们变老了。</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small-note">口诀：<b>as 后面跟句子，with 后面跟名词。</b>四六级翻译"随着……"两种都对，但 with 更常用于书面表达。</p>
+    </section>
+
+    <!-- ---------- 07 ---------- -->
+    <section class="sec" id="s7">
+      <div class="sec-head">
+        <div class="sec-num">07</div>
+        <div class="sec-title">从句 ↔ 伴随状语互转<span class="tip">写作"降级"技巧：把从句压成短语，句子立刻高级</span></div>
+      </div>
+
+      <p class="body">
+        四六级写作想提分，一个重要手段是<strong>把状语从句"压缩"成伴随状语</strong>。条件是：从句主语与主句主语一致（或改为独立主格）。
+      </p>
+
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th style="width:30%">状语从句</th><th style="width:34%">分词短语（伴随状语）</th><th>转换要点</th></tr></thead>
+          <tbody>
+            <tr>
+              <td class="en">Because he was tired, he went to bed early.</td>
+              <td class="en">Being tired, he went to bed early.<br>Tired, he went to bed early.</td>
+              <td><span class="cn">原因 → being + adj.（可省略）</span></td>
+            </tr>
+            <tr>
+              <td class="en">When she saw the snake, she screamed.</td>
+              <td class="en">Seeing the snake, she screamed.</td>
+              <td><span class="cn">时间、主动 → doing</span></td>
+            </tr>
+            <tr>
+              <td class="en">After he had finished the work, he left.</td>
+              <td class="en">Having finished the work, he left.</td>
+              <td><span class="cn">先后、完成 → having done</span></td>
+            </tr>
+            <tr>
+              <td class="en">As the weather was fine, we went out.</td>
+              <td class="en">The weather being fine, we went out.<br>With the weather fine, we went out.</td>
+              <td><span class="cn">主语不一致 → 独立主格 / with</span></td>
+            </tr>
+            <tr>
+              <td class="en">If time permits, we will go.</td>
+              <td class="en">Time permitting, we will go.</td>
+              <td><span class="cn">条件 → 独立主格（固定搭配）</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="card tint">
+        <h5>转换四步法</h5>
+        <p>
+          <b>①</b> 划掉连词（because / when / as / if…）→
+          <b>②</b> 主语与主句相同则删掉从句主语，不同则保留 → 
+          <b>③</b> 主动用 doing / having done，被动用 done →
+          <b>④</b> 若保留主语（独立主格），be 动词变 being。
+        </p>
+      </div>
+
+      <details class="ans">
+        <summary>示范：改写下列句子</summary>
+        <div class="ans-body">
+          原句：<span class="en">Because the students had finished their exams, they went to celebrate.</span><br>
+          改写：<span class="en">Having finished their exams, the students went to celebrate.</span><br>
+          说明：主语一致（the students），动作"完成"先于"去庆祝"，故用 <span class="v">Having done</span>。
+        </div>
+      </details>
+    </section>
+
+    <!-- ---------- 08 ---------- -->
+    <section class="sec" id="s8">
+      <div class="sec-head">
+        <div class="sec-num">08</div>
+        <div class="sec-title">四六级写作高分句<span class="tip">直接可套用的模板，按场景分类</span></div>
+      </div>
+
+      <h3 class="sub">场景 1：图表 / 数据描述（四六级图表作文必用）</h3>
+      <div class="eg">
+        <div class="bar"></div>
+        <div class="eg-body">
+          <div class="eg-en">The number of online shoppers rose sharply, <span class="v">reaching 500 million in 2023</span>.</div>
+          <div class="eg-zh">网购人数急剧上升，2023 年达到 5 亿。（doing 补充结果性伴随）</div>
+        </div>
+      </div>
+      <div class="eg blue">
+        <div class="bar"></div>
+        <div class="eg-body">
+          <div class="eg-en">The figure climbed from 20% to 45%, <span class="v">accounting for nearly half of the total</span>.</div>
+          <div class="eg-zh">该比例从 20% 升至 45%，占总量的近一半。（accounting for 是图表作文高频伴随表达）</div>
+        </div>
+      </div>
+      <div class="eg teal">
+        <div class="bar"></div>
+        <div class="eg-body">
+          <div class="eg-en"><span class="w">With</span> the number of private cars <span class="v">increasing</span>, traffic congestion has worsened.</div>
+          <div class="eg-zh">随着私家车数量增加，交通拥堵加剧。（with + 名词 + doing）</div>
+        </div>
+      </div>
+
+      <h3 class="sub">场景 2：现象 / 原因分析（开头段）</h3>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th style="width:46%">高分句式</th><th>中文</th></tr></thead>
+          <tbody>
+            <tr>
+              <td class="en"><span class="w">With</span> the rapid development of the Internet, …</td>
+              <td><span class="cn">随着互联网的快速发展，……</span></td>
+            </tr>
+            <tr>
+              <td class="en"><span class="w">With</span> people's living standards <span class="v">improving</span>, …</td>
+              <td><span class="cn">随着人们生活水平提高，……</span></td>
+            </tr>
+            <tr>
+              <td class="en">More and more people …, <span class="v">spending</span> much time on …</td>
+              <td><span class="cn">越来越多的人……，把大量时间花在……</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="sub">场景 3：建议 / 观点（结尾段）</h3>
+      <div class="eg">
+        <div class="bar"></div>
+        <div class="eg-body">
+          <div class="eg-en"><span class="v">All things considered</span>, we should take effective measures.</div>
+          <div class="eg-zh">综合考虑，我们应采取有效措施。（独立主格固定表达）</div>
+        </div>
+      </div>
+      <div class="eg blue">
+        <div class="bar"></div>
+        <div class="eg-body">
+          <div class="eg-en"><span class="v">Time permitting</span>, we should read more books.</div>
+          <div class="eg-zh">时间允许的话，我们应多读书。</div>
+        </div>
+      </div>
+      <div class="eg teal">
+        <div class="bar"></div>
+        <div class="eg-body">
+          <div class="eg-en">We should take measures, <span class="v">thus creating</span> a better environment.</div>
+          <div class="eg-zh">我们应采取措施，从而营造更好的环境。（thus + doing 表结果性伴随）</div>
+        </div>
+      </div>
+
+      <div class="alert ok">
+        <div class="at">写作提分三原则</div>
+        <p>
+          <b>①</b> 一篇作文用 2–3 个伴随状语即可，不要句句都用；
+          <b>②</b> 优先"<b>with + 名词 + 分词</b>"开头的背景句，显得有层次；
+          <b>③</b> 务必检查分词的逻辑主语，<b>避免悬垂</b>——这是最大的扣分点。
+        </p>
+      </div>
+    </section>
+
+    <!-- ---------- 09 ---------- -->
+    <section class="sec" id="s9">
+      <div class="sec-head">
+        <div class="sec-num">09</div>
+        <div class="sec-title">四六级翻译考点<span class="tip">"随着……""……着……"的标准译法</span></div>
+      </div>
+
+      <h3 class="sub">高频对应关系</h3>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th style="width:24%">中文结构</th><th style="width:32%">英文处理</th><th>例句</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><b>随着……</b></td><td class="en">With + 名词 + 分词 / As + 从句</td>
+              <td><span class="en">With the economy developing rapidly, …</span></td>
+            </tr>
+            <tr>
+              <td><b>……着……</b></td><td class="en">逗号 + doing</td>
+              <td><span class="en">He stood there, <span class="v">holding</span> a book.</span></td>
+            </tr>
+            <tr>
+              <td><b>手里/身上/脸上有……</b></td><td class="en">with + 名词 + 介词短语</td>
+              <td><span class="en">with a smile <span class="v">on his face</span></span></td>
+            </tr>
+            <tr>
+              <td><b>伴随着……</b></td><td class="en">along with / accompanied by</td>
+              <td><span class="en"><span class="v">Accompanied by</span> his friends, he went in.</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="sub">典型真题式句子</h3>
+      <div class="eg">
+        <div class="bar"></div>
+        <div class="eg-body">
+          <div class="eg-en">他站在门口，手里拿着一本书。</div>
+          <div class="eg-zh">→ He stood at the door, <span class="v">with a book in his hand</span>.</div>
+        </div>
+      </div>
+      <div class="eg blue">
+        <div class="bar"></div>
+        <div class="eg-body">
+          <div class="eg-en">随着中国经济的快速发展，人民生活水平显著提高。</div>
+          <div class="eg-zh">→ <span class="w">With</span> the rapid development of China's economy, people's living standards have improved significantly.</div>
+        </div>
+      </div>
+      <div class="eg teal">
+        <div class="bar"></div>
+        <div class="eg-body">
+          <div class="eg-en">孩子们在草地上奔跑，笑声回荡在空中。</div>
+          <div class="eg-zh">→ Children ran on the grass, <span class="v">their laughter echoing in the air</span>.（独立主格）</div>
+        </div>
+      </div>
+
+      <div class="alert warn">
+        <div class="at">翻译常见陷阱</div>
+        <p>
+          中文里两个动词常常并列，英文<strong>不能直接两个谓语并列</strong>。
+          必须确定一个<strong>主句谓语</strong>，另一个降为<strong>伴随状语</strong>（分词 / with / 独立主格）。
+          例："他打开门，走了进去" → <span class="en">He opened the door and walked in.</span>（并列，可以）
+          或 <span class="en">Opening the door, he walked in.</span>（伴随，更高级）。
+        </p>
+      </div>
+    </section>
+
+    <!-- ---------- 10 ---------- -->
+    <section class="sec" id="s10">
+      <div class="sec-head">
+        <div class="sec-num">10</div>
+        <div class="sec-title">阅读与听力识别<span class="tip">长难句拆解：逗号后的 -ing 到底修饰谁？</span></div>
+      </div>
+
+      <h3 class="sub">长难句拆解三步</h3>
+      <div class="flow">
+        <div class="flow-node hl">
+          <div class="fn-t">① 找主句</div>
+          <div class="fn-d">先剥离逗号后的非谓语短语，<br>锁定主句主谓</div>
+        </div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-node">
+          <div class="fn-t">② 看主语</div>
+          <div class="fn-d">分词短语的逻辑主语<br>通常是主句主语</div>
+        </div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-node">
+          <div class="fn-t">③ 判关系</div>
+          <div class="fn-d">doing 主动、done 被动，<br>补充"同时发生的动作"</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h5>阅读示例</h5>
+        <div class="eg" style="margin-top:8px;">
+          <div class="bar"></div>
+          <div class="eg-body">
+            <div class="eg-en">Many young people prefer working from home, <span class="v">avoiding the long commute</span> and <span class="v">saving both time and money</span>.</div>
+            <div class="eg-zh">
+              主句：Many young people prefer working from home.<br>
+              伴随：avoiding… / saving…（两个 doing 并列，说明"喜欢在家工作"带来的伴随情况，逻辑主语是 young people）<br>
+              翻译：许多年轻人更喜欢在家工作，从而避免长时间通勤，并节省时间和金钱。
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="sub">听力中的伴随信息</h3>
+      <p class="body">
+        听力长对话/讲座中，<strong>逗号后的分词短语</strong>往往是<strong>细节题、推断题</strong>的答案来源。
+        听到 <span class="en">…, <b>making it easier to…</b></span> / <span class="en">…, <b>leaving little time for…</b></span>
+        时，要立刻意识到这是"<strong>结果性伴随</strong>"，常对应选项中的 <em>as a result / which leads to</em>。
+      </p>
+
+      <div class="alert ok">
+        <div class="at">识别口诀</div>
+        <p>
+          逗号 + <b>doing</b> = 同时伴随、主动；<br>
+          逗号 + <b>done</b> = 被动态、完成；<br>
+          逗号 + <b>with + 名词</b> = 伴随状态，重点看名词后的补足语。
+        </p>
+      </div>
+    </section>
+
+    <!-- ---------- 11 ---------- -->
+    <section class="sec" id="s11">
+      <div class="sec-head">
+        <div class="sec-num">11</div>
+        <div class="sec-title">易错清单<span class="tip">考前 5 分钟扫一眼，避免低级失分</span></div>
+      </div>
+
+      <div class="alert">
+        <div class="at">错误 1 · 逻辑主语不一致（悬垂）</div>
+        <p>✗ <span class="en"><s>Having finished the work</s>, the TV was turned on.</span><br>
+        ✓ <span class="en">Having finished the work, <b>he</b> turned on the TV.</span></p>
+      </div>
+
+      <div class="alert">
+        <div class="at">错误 2 · 主动 / 被动混用</div>
+        <p>✗ <span class="en"><s>Filling with joy</s>, she rushed out.</span>（她是"被充满"）<br>
+        ✓ <span class="en"><b>Filled with joy</b>, she rushed out.</span></p>
+      </div>
+
+      <div class="alert">
+        <div class="at">错误 3 · 独立主格漏 being</div>
+        <p>✗ <span class="en"><s>There was no bus</s>, we walked home.</span><br>
+        ✓ <span class="en"><b>There being no bus</b>, we walked home.</span></p>
+      </div>
+
+      <div class="alert">
+        <div class="at">错误 4 · with 后误用完整从句</div>
+        <p>✗ <span class="en"><s>With the rain was falling</s>, we stayed inside.</span><br>
+        ✓ <span class="en">With the rain <b>falling</b>, we stayed inside.</span></p>
+      </div>
+
+      <div class="alert">
+        <div class="at">错误 5 · 逗号误用导致修饰错位</div>
+        <p>✗ <span class="en"><s>She saw a man, walking along the river.</s></span>（歧义）<br>
+        ✓ <span class="en">She saw a man <b>walking</b> along the river.</span>（定语，删逗号）</p>
+      </div>
+
+      <div class="alert">
+        <div class="at">错误 6 · 两个谓语用逗号硬连</div>
+        <p>✗ <span class="en"><s>He opened the door, he walked in.</s></span><br>
+        ✓ <span class="en">He opened the door <b>and</b> walked in.</span> 或 <span class="en"><b>Opening</b> the door, he walked in.</span></p>
+      </div>
+
+      <div class="alert warn">
+        <div class="at">错误 7 · 不定式误当伴随</div>
+        <p>
+          不定式（to do）作状语通常表<b>目的</b>或<b>结果</b>，不表"同时伴随"。
+          "他去商店<b>买</b>东西" → <span class="en">He went to the shop <b>to buy</b> things.</span>（目的，不是伴随）。
+        </p>
+      </div>
+    </section>
+
+    <!-- ---------- 12 ---------- -->
+    <section class="sec" id="s12">
+      <div class="sec-head">
+        <div class="sec-num">12</div>
+        <div class="sec-title">真题式练习<span class="tip">点击选项立即判分并查看解析</span></div>
+      </div>
+
+      <p class="body small-note" style="margin-bottom:20px;">
+        共 12 题：8 道选择 + 4 道改错/翻译。点击选项查看对错与解析。
+      </p>
+
+      <div class="quiz" data-answer="B">
+        <div class="q-head"><span class="q-num">1</span>
+          <div class="q-text"><span class="en">He sat by the window, ______ the birds singing.</span></div>
+        </div>
+        <div class="opts">
+          <div class="opt" data-k="A"><span class="key">A</span><span class="txt">listened to</span></div>
+          <div class="opt" data-k="B"><span class="key">B</span><span class="txt">listening to</span></div>
+          <div class="opt" data-k="C"><span class="key">C</span><span class="txt">to listen to</span></div>
+          <div class="opt" data-k="D"><span class="key">D</span><span class="txt">listen to</span></div>
+        </div>
+        <div class="explain"><b>答案 B。</b>"听鸟叫"是 he 主动发出、与 sat 同时进行的动作 → 现在分词 <span class="en">listening to</span> 作伴随状语。A 是谓语形式，逗号后不能直接再加谓语。</div>
+      </div>
+
+      <div class="quiz" data-answer="B">
+        <div class="q-head"><span class="q-num">2</span>
+          <div class="q-text"><span class="en">______ by his teacher, the boy stood there silently.</span></div>
+        </div>
+        <div class="opts">
+          <div class="opt" data-k="A"><span class="key">A</span><span class="txt">Following</span></div>
+          <div class="opt" data-k="B"><span class="key">B</span><span class="txt">Followed</span></div>
+          <div class="opt" data-k="C"><span class="key">C</span><span class="txt">To follow</span></div>
+          <div class="opt" data-k="D"><span class="key">D</span><span class="txt">Follow</span></div>
+        </div>
+        <div class="explain"><b>答案 B。</b>the boy 是"被老师跟着/看着"的一方，被动关系 → 过去分词 <span class="en">Followed</span>。判断口诀：逻辑主语被作用，用 -ed。</div>
+      </div>
+
+      <div class="quiz" data-answer="C">
+        <div class="q-head"><span class="q-num">3</span>
+          <div class="q-text"><span class="en">The meeting ______, all of us went home.</span></div>
+        </div>
+        <div class="opts">
+          <div class="opt" data-k="A"><span class="key">A</span><span class="txt">is over</span></div>
+          <div class="opt" data-k="B"><span class="key">B</span><span class="txt">was over</span></div>
+          <div class="opt" data-k="C"><span class="key">C</span><span class="txt">over</span></div>
+          <div class="opt" data-k="D"><span class="key">D</span><span class="txt">to be over</span></div>
+        </div>
+        <div class="explain"><b>答案 C。</b>独立主格：the meeting 与主句主语 all of us 不同，用"名词 + 副词/形容词"，being 可省略 → <span class="en">The meeting over</span>。选 A/B 会形成两个谓语，语法错误。</div>
+      </div>
+
+      <div class="quiz" data-answer="A">
+        <div class="q-head"><span class="q-num">4</span>
+          <div class="q-text"><span class="en">______ from the top of the hill, the city looks beautiful.</span></div>
+        </div>
+        <div class="opts">
+          <div class="opt" data-k="A"><span class="key">A</span><span class="txt">Seen</span></div>
+          <div class="opt" data-k="B"><span class="key">B</span><span class="txt">Seeing</span></div>
+          <div class="opt" data-k="C"><span class="key">C</span><span class="txt">To see</span></div>
+          <div class="opt" data-k="D"><span class="key">D</span><span class="txt">See</span></div>
+        </div>
+        <div class="explain"><b>答案 A。</b>城市是"被看"的对象 → 过去分词 <span class="en">Seen</span>。若用 Seeing，逻辑主语会变成 the city"自己看"，错误。</div>
+      </div>
+
+      <div class="quiz" data-answer="B">
+        <div class="q-head"><span class="q-num">5</span>
+          <div class="q-text"><span class="en">With all the work ______, we went out for a walk.</span></div>
+        </div>
+        <div class="opts">
+          <div class="opt" data-k="A"><span class="key">A</span><span class="txt">finishing</span></div>
+          <div class="opt" data-k="B"><span class="key">B</span><span class="txt">finished</span></div>
+          <div class="opt" data-k="C"><span class="key">C</span><span class="txt">to finish</span></div>
+          <div class="opt" data-k="D"><span class="key">D</span><span class="txt">finish</span></div>
+        </div>
+        <div class="explain"><b>答案 B。</b>work 是"被完成"的 → with + 名词 + <span class="en">finished</span>（过去分词）。若表"将要完成"，才用 to finish。</div>
+      </div>
+
+      <div class="quiz" data-answer="C">
+        <div class="q-head"><span class="q-num">6</span>
+          <div class="q-text"><span class="en">With so many problems ______, he couldn't sleep well.</span></div>
+        </div>
+        <div class="opts">
+          <div class="opt" data-k="A"><span class="key">A</span><span class="txt">settled</span></div>
+          <div class="opt" data-k="B"><span class="key">B</span><span class="txt">settling</span></div>
+          <div class="opt" data-k="C"><span class="key">C</span><span class="txt">to settle</span></div>
+          <div class="opt" data-k="D"><span class="key">D</span><span class="txt">settle</span></div>
+        </div>
+        <div class="explain"><b>答案 C。</b>"许多问题<b>有待</b>解决"——还没解决、将要做 → with + 名词 + <span class="en">to settle</span>（不定式表将来）。</div>
+      </div>
+
+      <div class="quiz" data-answer="B">
+        <div class="q-head"><span class="q-num">7</span>
+          <div class="q-text"><span class="en">______, we had to stay at home.</span></div>
+        </div>
+        <div class="opts">
+          <div class="opt" data-k="A"><span class="key">A</span><span class="txt">It was raining hard</span></div>
+          <div class="opt" data-k="B"><span class="key">B</span><span class="txt">It raining hard</span></div>
+          <div class="opt" data-k="C"><span class="key">C</span><span class="txt">Raining hard</span></div>
+          <div class="opt" data-k="D"><span class="key">D</span><span class="txt">To rain hard</span></div>
+        </div>
+        <div class="explain"><b>答案 B。</b>独立主格：下雨的主语是 It，与主句主语 we 不同 → <span class="en">It raining hard</span>。A 是完整句子（两个谓语用逗号连接，错）；C 会造成"我们在下雨"的悬垂错误。</div>
+      </div>
+
+      <div class="quiz" data-answer="C">
+        <div class="q-head"><span class="q-num">8</span>
+          <div class="q-text"><span class="en">There ______ no bus, we had to walk home.</span></div>
+        </div>
+        <div class="opts">
+          <div class="opt" data-k="A"><span class="key">A</span><span class="txt">was</span></div>
+          <div class="opt" data-k="B"><span class="key">B</span><span class="txt">is</span></div>
+          <div class="opt" data-k="C"><span class="key">C</span><span class="txt">being</span></div>
+          <div class="opt" data-k="D"><span class="key">D</span><span class="txt">been</span></div>
+        </div>
+        <div class="explain"><b>答案 C。</b>there be 结构的独立主格必须用 <span class="en">There being</span>。这是四六级高频固定考点。</div>
+      </div>
+
+      <!-- 改错/翻译题 -->
+      <h3 class="sub">改错与翻译（先自己改，再展开答案）</h3>
+
+      <div class="quiz" style="background:#fcfbf8;">
+        <div class="q-head"><span class="q-num">9</span>
+          <div class="q-text">
+            改错：<span class="en">Walking along the street, the traffic lights turned red.</span>
+          </div>
+        </div>
+        <details class="ans" style="margin-top:12px;">
+          <summary>查看答案与解析</summary>
+          <div class="ans-body">
+            <b>错误：悬垂修饰。</b>"走路"的逻辑主语不可能是 traffic lights。<br>
+            <b>改法一：</b><span class="en">Walking along the street, <span class="v">I saw</span> the traffic lights turn red.</span><br>
+            <b>改法二：</b><span class="en"><span class="v">When I was</span> walking along the street, the traffic lights turned red.</span>
+          </div>
+        </details>
+      </div>
+
+      <div class="quiz" style="background:#fcfbf8;">
+        <div class="q-head"><span class="q-num">10</span>
+          <div class="q-text">
+            改错：<span class="en">Having finished his homework, the TV was turned on.</span>
+          </div>
+        </div>
+        <details class="ans" style="margin-top:12px;">
+          <summary>查看答案与解析</summary>
+          <div class="ans-body">
+            <b>错误：</b>完成作业的是"他"，不是 the TV，主语不一致。<br>
+            <b>改法：</b><span class="en">Having finished his homework, <span class="v">he</span> turned on the TV.</span>
+          </div>
+        </details>
+      </div>
+
+      <div class="quiz" style="background:#fcfbf8;">
+        <div class="q-head"><span class="q-num">11</span>
+          <div class="q-text">
+            改错：<span class="en">Filling with joy, she rushed out of the room.</span>
+          </div>
+        </div>
+        <details class="ans" style="margin-top:12px;">
+          <summary>查看答案与解析</summary>
+          <div class="ans-body">
+            <b>错误：</b>be filled with joy（被充满喜悦），此处应是<b>被动</b>。<br>
+            <b>改法：</b><span class="en"><span class="v">Filled</span> with joy, she rushed out of the room.</span>
+          </div>
+        </details>
+      </div>
+
+      <div class="quiz" style="background:#fcfbf8;">
+        <div class="q-head"><span class="q-num">12</span>
+          <div class="q-text">
+            翻译：他站在那里，双手插在口袋里。
+          </div>
+        </div>
+        <details class="ans" style="margin-top:12px;">
+          <summary>查看参考译文</summary>
+          <div class="ans-body">
+            <span class="en">He stood there, <span class="v">with his hands in his pockets</span>.</span><br>
+            也可用独立主格：<span class="en">He stood there, <span class="v">his hands in his pockets</span>.</span><br>
+            要点：中文"插在口袋里"是状态，用 with + 名词 + 介词短语 最自然，不要写成两个谓语。
+          </div>
+        </details>
+      </div>
+
+    </section>
+
+    <!-- ---------- 13 ---------- -->
+    <section class="sec" id="s13">
+      <div class="sec-head">
+        <div class="sec-num">13</div>
+        <div class="sec-title">速查卡<span class="tip">考前最后一页，全部要点浓缩</span></div>
+      </div>
+
+      <div class="cheat">
+        <h3>伴随状语 · 一页速查</h3>
+        <div class="cheat-grid">
+          <div class="cheat-item">
+            <div class="ci-t">① 现在分词</div>
+            <div class="ci-e">…, doing</div>
+            <div class="ci-z">主动、同时进行</div>
+          </div>
+          <div class="cheat-item">
+            <div class="ci-t">② 过去分词</div>
+            <div class="ci-e">…, done</div>
+            <div class="ci-z">被动、完成</div>
+          </div>
+          <div class="cheat-item">
+            <div class="ci-t">③ 形容词</div>
+            <div class="ci-e">…, adj.</div>
+            <div class="ci-z">状态（省略 being）</div>
+          </div>
+          <div class="cheat-item">
+            <div class="ci-t">④ with 结构</div>
+            <div class="ci-e">with + n. + doing/done/adj./adv./prep./to do</div>
+            <div class="ci-z">最高频，六种宾补</div>
+          </div>
+          <div class="cheat-item">
+            <div class="ci-t">⑤ 独立主格</div>
+            <div class="ci-e">n./pron. + 非谓语/形容词/介词短语</div>
+            <div class="ci-z">逻辑主语与主句不同</div>
+          </div>
+          <div class="cheat-item">
+            <div class="ci-t">固定句型</div>
+            <div class="ci-e">All things considered<br>Time / Weather permitting<br>There being no…</div>
+            <div class="ci-z">直接背，考场秒用</div>
+          </div>
+          <div class="cheat-item">
+            <div class="ci-t">写作模板</div>
+            <div class="ci-e">With the development of…, …<br>…, accounting for 40%.</div>
+            <div class="ci-z">开头段 / 图表段</div>
+          </div>
+          <div class="cheat-item">
+            <div class="ci-t">三条铁律</div>
+            <div class="ci-e">查逻辑主语 · 判主被动 · 别加连词</div>
+            <div class="ci-z">避免悬垂与谓语冲突</div>
+          </div>
+        </div>
+      </div>
+
+      <p class="small-note" style="margin-top:22px;text-align:center;">
+        掌握本页 5 种形式 + 3 条铁律，四六级长难句与写作中的伴随状语基本可以"读得懂、写得出、不踩坑"。
+      </p>
+    </section>
+
+  </main>
+</div>
+
+<footer class="foot">
+  伴随状语 · 四六级语法精讲 ｜ 单文件离线网页，可打印、可随处分发
+</footer>
+
+<button id="top-btn" title="回到顶部">↑</button>
+
+<script>
+/* ---------- 练习交互 ---------- */
+document.querySelectorAll('.quiz[data-answer]').forEach(function(quiz){
+  var answer = quiz.getAttribute('data-answer');
+  var opts = quiz.querySelectorAll('.opt');
+  var explain = quiz.querySelector('.explain');
+  opts.forEach(function(opt){
+    opt.addEventListener('click', function(){
+      if(quiz.classList.contains('done')) return;
+      quiz.classList.add('done');
+      var k = opt.getAttribute('data-k');
+      opts.forEach(function(o){
+        o.classList.add('lock');
+        if(o.getAttribute('data-k') === answer) o.classList.add('correct');
+      });
+      if(k !== answer) opt.classList.add('wrong');
+      if(explain) explain.classList.add('show');
+    });
+  });
+});
+
+/* ---------- 目录高亮 ---------- */
+var tocLinks = document.querySelectorAll('.toc a');
+var secs = document.querySelectorAll('.sec');
+var map = {};
+tocLinks.forEach(function(a){
+  var id = a.getAttribute('href').slice(1);
+  map[id] = a;
+});
+var io = new IntersectionObserver(function(entries){
+  entries.forEach(function(en){
+    if(en.isIntersecting){
+      tocLinks.forEach(function(a){a.classList.remove('active');});
+      var link = map[en.target.id];
+      if(link) link.classList.add('active');
+    }
+  });
+},{rootMargin:'-12% 0px -70% 0px', threshold:0});
+secs.forEach(function(s){io.observe(s);});
+
+/* ---------- 回到顶部 ---------- */
+var topBtn = document.getElementById('top-btn');
+window.addEventListener('scroll', function(){
+  if(window.scrollY > 600) topBtn.classList.add('show');
+  else topBtn.classList.remove('show');
+});
+topBtn.addEventListener('click', function(){
+  window.scrollTo({top:0, behavior:'smooth'});
+});
+</script>
+</body>
+</html>
