@@ -2,11 +2,13 @@
 
 面向大学英语四、六级的语法专题笔记。每个专题是一个**单文件 HTML 网页**，离线可用、可直接分发。
 
+**在线浏览**：https://ligengyin6-lang.github.io/cet-grammar-notes/
+
 ## 专题目录
 
 | 专题 | 文件 | 核心内容 |
 |---|---|---|
-| 伴随状语 | [伴随状语-四六级语法精讲.html](伴随状语-四六级语法精讲.html) | 概念本质、五大形式、with 复合结构、独立主格、从句互转、写作高分句、翻译考点、易错清单、真题式练习 |
+| 伴随状语 | [index.html](index.html) | 概念本质、五大形式、with 复合结构、独立主格、从句互转、写作高分句、翻译考点、易错清单、真题式练习 |
 
 ## 网页特点
 
@@ -45,4 +47,6 @@ git clone https://github.com/ligengyin6-lang/cet-grammar-notes.git
 # 直接用浏览器打开任意专题网页
 ```
 
-如需在线浏览，可在仓库 Settings → Pages 中选择分支并部署。
+在线浏览（GitHub Pages）：https://ligengyin6-lang.github.io/cet-grammar-notes/
+
+> 注意：在 GitHub 仓库页面直接点击 `.html` 文件，只会显示源代码，不会渲染网页；要查看网页效果，请使用上面的 Pages 地址，或下载后本地用浏览器打开。
