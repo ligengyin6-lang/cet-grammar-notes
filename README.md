@@ -13,6 +13,7 @@
 | “越来越”专题 | [cet4-translation-more-and-more.html](cet4-translation-more-and-more.html) | 按词性分类的五种译法、8 条真题原句、固定搭配、易错清单、练习题与来源核验 |
 | “是……的重要组成部分”专题 | [cet4-translation-important-part.html](cet4-translation-important-part.html) | 六种译法、5 条真题原句、part 与 component 的区别、易错清单、练习题与来源核验 |
 | “起源于”“追溯到”专题 | [cet4-translation-origins.html](cet4-translation-origins.html) | originate in/from 与 date back to、be traced back to 的区分，6 种译法、7 条真题原句、时态介词规则与练习题 |
+| “位于”“坐落于”“距”专题 | [cet4-translation-location.html](cet4-translation-location.html) | be located/situated in、方位与距离写法、X kilometers away from，4 条真题原句、易错清单与练习题 |
 
 ## 网页特点
 
