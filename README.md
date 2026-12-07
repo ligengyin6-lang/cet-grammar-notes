@@ -12,6 +12,7 @@
 | 翻译 30 个高频句式 | [cet4-translation-30-patterns.html](cet4-translation-30-patterns.html) | 按考频排序的 30 个汉译英句式、真题原句与参考译文、one of + 复数专题、易错清单、来源与真实性核验 |
 | “越来越”专题 | [cet4-translation-more-and-more.html](cet4-translation-more-and-more.html) | 按词性分类的五种译法、8 条真题原句、固定搭配、易错清单、练习题与来源核验 |
 | “是……的重要组成部分”专题 | [cet4-translation-important-part.html](cet4-translation-important-part.html) | 六种译法、5 条真题原句、part 与 component 的区别、易错清单、练习题与来源核验 |
+| “起源于”“追溯到”专题 | [cet4-translation-origins.html](cet4-translation-origins.html) | originate in/from 与 date back to、be traced back to 的区分，6 种译法、7 条真题原句、时态介词规则与练习题 |
 
 ## 网页特点
 

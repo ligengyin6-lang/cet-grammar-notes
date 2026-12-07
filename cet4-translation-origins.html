@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>“起源于”“追溯到”怎么译 · 四级翻译考点与真题</title>
+<meta name="description" content="大学英语四级翻译考点：originate in/from 与 date back to、be traced back to 的区别，六种译法、七条真题原句、时态介词规则、易错清单与练习题。">
+<style>
+:root{
+  --ink:#14213d;--ink2:#1d3557;--ink3:#2b4162;
+  --gold:#c8961e;--gold-l:#f0d98a;--teal:#1f8a7a;
+  --paper:#faf8f3;--card:#ffffff;--line:#e7e0d2;--muted:#6f6a5e;
+  --red:#b5232a;--red-l:#fbe9e9;--blue-l:#e8eef8;--green-l:#e3f5ef;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;scroll-padding-top:64px;}
+body{
+  font-family:"Microsoft YaHei","微软雅黑","PingFang SC",-apple-system,BlinkMacSystemFont,sans-serif;
+  background:var(--paper);color:var(--ink);line-height:1.85;-webkit-font-smoothing:antialiased;
+}
+.en{font-family:"Times New Roman",Times,Georgia,serif;}
+a{color:var(--teal);text-decoration:none;}
+a:hover{text-decoration:underline;}
+
+.hero{
+  position:relative;overflow:hidden;color:#f5f2ea;padding:68px 6vw 76px;
+  background:
+    radial-gradient(circle at 84% 16%, rgba(200,150,30,.30), transparent 42%),
+    radial-gradient(circle at 6% 82%, rgba(31,138,122,.26), transparent 46%),
+    linear-gradient(135deg,#101c33 0%,#16233f 44%,#1b2c4c 100%);
+}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background-image:
+    linear-gradient(rgba(255,255,255,.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.045) 1px, transparent 1px);
+  background-size:46px 46px;
+  mask-image:radial-gradient(ellipse at 50% 40%, #000 35%, transparent 82%);
+  -webkit-mask-image:radial-gradient(ellipse at 50% 40%, #000 35%, transparent 82%);
+}
+.hero-inner{position:relative;max-width:1120px;margin:0 auto;}
+.badge-row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px;}
+.badge{
+  font-size:12.5px;letter-spacing:.12em;border:1px solid rgba(240,217,138,.44);
+  color:var(--gold-l);padding:5px 13px;border-radius:100px;background:rgba(200,150,30,.10);
+}
+.badge.solid{background:var(--gold);border-color:var(--gold);color:#241a00;font-weight:700;}
+h1.hero-title{font-size:clamp(30px,5vw,54px);line-height:1.18;font-weight:800;}
+.hero-title .en-sub{
+  display:block;margin-top:12px;font-family:"Times New Roman",Times,serif;
+  font-style:italic;font-weight:400;font-size:clamp(16px,2.2vw,24px);color:#c9d3e6;
+}
+.hero-desc{max-width:770px;margin-top:24px;color:#c3cbdb;font-size:15.5px;line-height:1.9;}
+.hero-desc b{color:var(--gold-l);font-weight:700;}
+.hero-stats{display:flex;gap:38px;flex-wrap:wrap;margin-top:32px;padding-top:24px;border-top:1px solid rgba(255,255,255,.13);}
+.hero-stat .num{font-family:"Times New Roman",Times,serif;font-size:29px;font-weight:700;color:var(--gold-l);line-height:1;}
+.hero-stat .lab{font-size:12.5px;color:#9fabc2;margin-top:7px;letter-spacing:.04em;}
+
+.chip-nav{
+  position:sticky;top:0;z-index:50;background:rgba(250,248,243,.94);
+  backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding:11px 0;
+}
+.chip-track{max-width:1120px;margin:0 auto;padding:0 20px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;}
+.chip-track::-webkit-scrollbar{display:none;}
+.chip{
+  flex:0 0 auto;font-size:13px;color:var(--ink3);padding:6px 14px;border-radius:100px;
+  border:1px solid var(--line);background:#fff;text-decoration:none;white-space:nowrap;transition:.18s;
+}
+.chip:hover{border-color:var(--gold);color:var(--gold);text-decoration:none;}
+
+main{max-width:1120px;margin:0 auto;padding:44px 20px 90px;}
+section{margin-bottom:62px;}
+.sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:10px;flex-wrap:wrap;}
+.sec-no{font-family:"Times New Roman",Times,serif;font-size:15px;font-weight:700;color:var(--gold);letter-spacing:.1em;}
+h2{font-size:clamp(22px,3vw,30px);font-weight:800;line-height:1.3;}
+.sec-sub{color:var(--muted);font-size:14.5px;max-width:830px;margin-bottom:24px;}
+.sec-sub b{color:var(--ink2);}
+
+.note{background:#fffdf6;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:10px;padding:18px 22px;font-size:14.5px;color:var(--ink3);}
+.note p+p{margin-top:8px;}
+.note strong{color:var(--gold);}
+
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:#fff;max-width:100%;}
+table{width:100%;border-collapse:collapse;min-width:800px;}
+th,td{text-align:left;padding:14px 16px;vertical-align:top;border-bottom:1px solid var(--line);font-size:14px;line-height:1.75;}
+th{background:#f4efe3;color:var(--ink2);font-size:13px;font-weight:700;white-space:nowrap;}
+tbody tr:last-child td{border-bottom:none;}
+tbody tr:hover{background:#fbf9f3;}
+td.term{font-weight:700;color:var(--ink2);white-space:nowrap;}
+td .en{color:var(--teal);font-size:14.5px;}
+.verify{font-size:12px;font-weight:700;padding:1px 8px;border-radius:100px;white-space:nowrap;}
+.verify.ok{background:var(--green-l);color:#146b5c;}
+.verify.warn{background:var(--red-l);color:var(--red);}
+
+.formula-box{
+  background:linear-gradient(135deg,#101c33,#1b2c4c);color:#f5f2ea;border-radius:14px;
+  padding:28px 30px;margin-bottom:24px;position:relative;overflow:hidden;
+}
+.formula-box::after{
+  content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;
+  background:radial-gradient(circle,rgba(200,150,30,.28),transparent 70%);
+}
+.formula-box .fx{font-family:"Times New Roman",Times,serif;font-size:clamp(19px,3.2vw,28px);font-weight:700;color:var(--gold-l);line-height:1.5;}
+.formula-box .fx-sub{margin-top:10px;color:#b9c4d8;font-size:14px;}
+
+.methods{display:grid;grid-template-columns:1fr 1fr;gap:16px;min-width:0;}
+.method{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px 22px;
+  display:flex;flex-direction:column;gap:10px;min-width:0;overflow-wrap:anywhere;
+}
+.m-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
+.m-no{
+  font-family:"Times New Roman",Times,serif;font-size:13px;font-weight:700;color:#fff;
+  background:var(--ink2);min-width:26px;height:26px;border-radius:7px;
+  display:inline-flex;align-items:center;justify-content:center;flex:none;
+}
+.m-title{font-size:16px;font-weight:700;color:var(--ink2);}
+.m-use{font-size:13px;color:var(--muted);}
+.m-box{background:var(--blue-l);border-radius:8px;padding:10px 14px;font-size:15px;color:var(--ink2);line-height:1.7;}
+.m-box .en{font-size:15.5px;}
+.m-eg{font-size:14px;line-height:1.8;}
+.m-eg .cn{color:var(--ink);}
+.m-eg .tr{color:var(--teal);}
+.m-eg .tr .en{font-size:14.5px;}
+.m-tip{font-size:13px;color:#8a6512;background:#fdf3d6;border-radius:8px;padding:8px 12px;}
+
+.err-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;min-width:0;}
+.err{background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px 18px;font-size:14px;min-width:0;overflow-wrap:anywhere;}
+.err .bad{color:var(--red);font-weight:700;}
+.err .good{color:var(--teal);font-weight:700;}
+.err p+p{margin-top:6px;}
+.err .why{color:var(--muted);font-size:13px;}
+
+.practice{display:flex;flex-direction:column;gap:12px;}
+.q{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;}
+.q summary{cursor:pointer;list-style:none;padding:15px 18px;display:flex;gap:12px;align-items:flex-start;font-size:14.5px;}
+.q summary::-webkit-details-marker{display:none;}
+.q summary::after{content:"+";margin-left:auto;color:var(--gold);font-weight:700;flex:none;}
+.q[open] summary::after{content:"−";}
+.q .q-no{font-family:"Times New Roman",Times,serif;font-weight:700;color:var(--gold);flex:none;}
+.q .ans{border-top:1px dashed var(--line);padding:14px 18px;background:#fbf9f3;font-size:14px;line-height:1.85;}
+.q .ans .en{color:var(--teal);font-size:14.5px;}
+.q .ans .pt{color:var(--muted);font-size:13px;margin-top:6px;}
+
+.src-list{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px 24px;}
+.src-list li{list-style:none;font-size:14px;padding:9px 0;border-bottom:1px dashed var(--line);overflow-wrap:anywhere;}
+.src-list li:last-child{border-bottom:none;}
+.revise{margin-top:16px;font-size:13.5px;color:var(--muted);line-height:1.9;}
+.revise b{color:var(--ink2);}
+
+footer{border-top:1px solid var(--line);padding:30px 20px 46px;text-align:center;font-size:13px;color:var(--muted);line-height:1.9;}
+
+@media (max-width:820px){
+  .methods{grid-template-columns:1fr;}
+  .err-grid{grid-template-columns:1fr;}
+  main{padding:32px 16px 70px;}
+  .hero{padding:54px 20px 60px;}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="badge-row">
+      <span class="badge solid">CET-4 翻译</span>
+      <span class="badge">考点专题</span>
+      <span class="badge">附 2016—2022 真题</span>
+    </div>
+    <h1 class="hero-title">
+      “起源于”“追溯到”怎么译
+      <span class="en-sub">Originate vs. Date Back To</span>
+    </h1>
+    <p class="hero-desc">
+      剪纸、灯笼、风筝、中国结、烤鸭、茶、功夫——这些“有年头”的文化话题，几乎必然考一次时间溯源。
+      本页给出 <b>6 种译法</b>、<b>7 条真题原句</b>、时态介词规则与易错清单。
+    </p>
+    <div class="hero-stats">
+      <div class="hero-stat"><div class="num">6</div><div class="lab">核心译法</div></div>
+      <div class="hero-stat"><div class="num">7</div><div class="lab">真题原句</div></div>
+      <div class="hero-stat"><div class="num">2016—2022</div><div class="lab">真题覆盖年份</div></div>
+      <div class="hero-stat"><div class="num">6</div><div class="lab">高频扣分点</div></div>
+    </div>
+  </div>
+</header>
+
+<nav class="chip-nav">
+  <div class="chip-track">
+    <a class="chip" href="#split">两组区分</a>
+    <a class="chip" href="#methods">六种译法</a>
+    <a class="chip" href="#real">真题原句</a>
+    <a class="chip" href="#rules">三条规则</a>
+    <a class="chip" href="#errors">易错清单</a>
+    <a class="chip" href="#practice">练一练</a>
+    <a class="chip" href="#sources">来源与核验</a>
+  </div>
+</nav>
+
+<main>
+
+  <!-- 两组区分 -->
+  <section id="split">
+    <div class="sec-head">
+      <span class="sec-no">01 / 区分</span>
+      <h2>先分清“发源”和“回溯”</h2>
+    </div>
+    <p class="sec-sub">
+      中文“起源于”和“追溯到”常被混为一谈，但英文落点不同：<b>originate 强调从哪来，date back to 强调时间起点</b>。
+    </p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>中文</th>
+            <th>首选译法</th>
+            <th>语义侧重</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="term">起源于某地 / 某时期</td>
+            <td class="en">originate in + 地点 / 时期</td>
+            <td>强调发源地在哪</td>
+          </tr>
+          <tr>
+            <td class="term">源自某事物 / 某人</td>
+            <td class="en">originate from + 来源</td>
+            <td>强调从什么演变而来</td>
+          </tr>
+          <tr>
+            <td class="term">起源于（书面替换）</td>
+            <td class="en">date from / have its origins in / be rooted in</td>
+            <td>避免重复 originate</td>
+          </tr>
+          <tr>
+            <td class="term">追溯到某时间</td>
+            <td class="en">date back to + 时间</td>
+            <td>最常用，强调时间起点</td>
+          </tr>
+          <tr>
+            <td class="term">可追溯到</td>
+            <td class="en">can be traced back to / date back as far as</td>
+            <td>强调可回溯查证</td>
+          </tr>
+          <tr>
+            <td class="term">追溯到（口语化）</td>
+            <td class="en">go back to</td>
+            <td>可用但不优先</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="note" style="margin-top:18px">
+      <p><strong>一句话判断：</strong>句子里出现“可追溯到”，优先用 <span class="en">date back to</span> 或 <span class="en">can be traced back to</span>；句子里出现“起源于某地/某个朝代”，优先用 <span class="en">originate in</span>。</p>
+    </div>
+  </section>
+
+  <!-- 六种译法 -->
+  <section id="methods">
+    <div class="sec-head">
+      <span class="sec-no">02 / 译法</span>
+      <h2>六种写法，逐条对照</h2>
+    </div>
+    <p class="sec-sub">前两种是主力，其余用于替换与加分。</p>
+
+    <div class="methods">
+
+      <article class="method">
+        <div class="m-head"><span class="m-no">1</span><span class="m-title">originate in + 地点 / 时期</span></div>
+        <p class="m-use">最标准，历史事实用一般过去时。</p>
+        <div class="m-box en">Paper-cutting originated in the Han Dynasty.</div>
+        <p class="m-eg">
+          <span class="cn">灯笼起源于东汉。</span><br>
+          <span class="tr en">Lanterns originated in the Eastern Han Dynasty.</span>
+        </p>
+        <p class="m-tip">禁区：originated from ancient China（发源地应用 in）。</p>
+      </article>
+
+      <article class="method">
+        <div class="m-head"><span class="m-no">2</span><span class="m-title">originate from + 来源</span></div>
+        <p class="m-use">强调“从某事演变而来”，真题烤鸭一条即用 from。</p>
+        <div class="m-box en">The dish originated from the Ming Dynasty.</div>
+        <p class="m-eg">
+          <span class="cn">北京烤鸭源于600年前的明代。</span><br>
+          <span class="tr en">The dish originated from the Ming Dynasty 600 years ago.</span>
+        </p>
+        <p class="m-tip">from 后接来源事物或时期；与 in 的区别在语义，不在对错。</p>
+      </article>
+
+      <article class="method">
+        <div class="m-head"><span class="m-no">3</span><span class="m-title">date back to + 时间</span></div>
+        <p class="m-use">“追溯到”的首选，叙述历史用一般现在时。</p>
+        <div class="m-box en">The history dates back to the Han Dynasty.</div>
+        <p class="m-eg">
+          <span class="cn">中国结的历史可以追溯到汉朝。</span><br>
+          <span class="tr en">The history of Chinese knots dates back to the Han Dynasty.</span>
+        </p>
+        <p class="m-tip">禁区：date back to since the Han Dynasty（since 不能连用）。</p>
+      </article>
+
+      <article class="method">
+        <div class="m-head"><span class="m-no">4</span><span class="m-title">can be traced back to</span></div>
+        <p class="m-use">中文出现“可追溯到”时最贴切，注意被动。</p>
+        <div class="m-box en">The origin can be traced back to ancient China.</div>
+        <p class="m-eg">
+          <span class="cn">有关茶树的人类文明可以追溯到两千年前。</span><br>
+          <span class="tr en">Human civilization related to tea trees can be traced back to 2,000 years ago.</span>
+        </p>
+        <p class="m-tip">禁区：can trace back to（漏掉 be，主语是“被追溯”的）。</p>
+      </article>
+
+      <article class="method">
+        <div class="m-head"><span class="m-no">5</span><span class="m-title">date back as far as / date from</span></div>
+        <p class="m-use">“最早可追溯到”用 as far as；date from 可替换 originate。</p>
+        <div class="m-box en">The earliest kites date back as far as the Warring States Period.</div>
+        <p class="m-eg">
+          <span class="cn">中国最早的风筝最早可追溯到至少两千年前的战国时期。</span><br>
+          <span class="tr en">The earliest kites in China date back as far as at least two millennia ago to the Warring States Period.</span>
+        </p>
+        <p class="m-tip">“战国时期”固定译 the Warring States Period。</p>
+      </article>
+
+      <article class="method">
+        <div class="m-head"><span class="m-no">6</span><span class="m-title">替代表达：have a history of / time-honored</span></div>
+        <p class="m-use">不想重复溯源动词时换句式，段首尤其好用。</p>
+        <div class="m-box en">A has a history of over 2,000 years. / A is a time-honored art form.</div>
+        <p class="m-eg">
+          <span class="cn">茶文化在中国有五千多年历史。</span><br>
+          <span class="tr en">Tea culture has a history of more than 5,000 years in China.</span>
+        </p>
+        <p class="m-tip">注意 history 前用 a，年份前用 over / more than。</p>
+      </article>
+
+    </div>
+
+    <div class="note" style="margin-top:18px">
+      <p><strong>与“组成部分”联动：</strong>文化类段落常见两句连写——“X 是中国传统文化的重要组成部分，其历史可以追溯到……”。前一句用 <span class="en">is an important part of</span>，后一句用 <span class="en">dates back to</span>，两句都要会。</p>
+    </div>
+  </section>
+
+  <!-- 真题 -->
+  <section id="real">
+    <div class="sec-head">
+      <span class="sec-no">03 / 真题</span>
+      <h2>历年真题里的原句</h2>
+    </div>
+    <p class="sec-sub">
+      规律：<b>剪纸、灯笼、风筝、中国结、烤鸭、茶、功夫</b>这些“有年头”的文化话题，几乎每年都考一次时间溯源。
+    </p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>场次</th>
+            <th>真题中文原句（节选）</th>
+            <th>落点</th>
+            <th>参考译文</th>
+            <th>核验</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="term">2020.9<br>第3套</td>
+            <td>北京烤鸭源于600年前的明代。</td>
+            <td class="en">originated from</td>
+            <td class="en">The dish originated from the Ming Dynasty 600 years ago.</td>
+            <td><span class="verify ok">机构版已见</span></td>
+          </tr>
+          <tr>
+            <td class="term">2019.6<br>剪纸</td>
+            <td>剪纸很可能源于汉代，继纸张发明之后。</td>
+            <td class="en">have originated in</td>
+            <td class="en">Paper-cutting is likely to have originated in the Han Dynasty, after the invention of paper.</td>
+            <td><span class="verify ok">机构版已见</span></td>
+          </tr>
+          <tr>
+            <td class="term">2019.6<br>灯笼</td>
+            <td>灯笼起源于东汉，最初主要用于照明。</td>
+            <td class="en">originated in</td>
+            <td class="en">Lanterns originated in the Eastern Han Dynasty and were first used for lighting.</td>
+            <td><span class="verify ok">机构版已见</span></td>
+          </tr>
+          <tr>
+            <td class="term">2020.9<br>风筝</td>
+            <td>中国最早的风筝最早可追溯到至少两千年前的战国时期。</td>
+            <td class="en">date back as far as</td>
+            <td class="en">The earliest kites in China date back as far as at least two millennia ago to the Warring States Period.</td>
+            <td><span class="verify ok">机构版已见</span></td>
+          </tr>
+          <tr>
+            <td class="term">2018.6<br>第1套</td>
+            <td>中国结的历史可以追溯到汉朝。</td>
+            <td class="en">dates back to</td>
+            <td class="en">The history of Chinese knots dates back to the Han Dynasty.</td>
+            <td><span class="verify ok">机构版已见</span></td>
+          </tr>
+          <tr>
+            <td class="term">2022.6<br>茶</td>
+            <td>有关茶树的人类文明可以追溯到两千年前。</td>
+            <td class="en">can be traced back to</td>
+            <td class="en">Human civilization related to tea trees can be traced back to 2,000 years ago.</td>
+            <td><span class="verify warn">译文补全</span></td>
+          </tr>
+          <tr>
+            <td class="term">2016.6<br>功夫</td>
+            <td>功夫的起源可以追溯到古代中国自卫、狩猎和军事训练的需要。</td>
+            <td class="en">the origin of which can be traced back to</td>
+            <td class="en">... the origin of which can be traced back to the need for self-defense, hunting and military training in ancient China.</td>
+            <td><span class="verify ok">机构版已见</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="note" style="margin-top:18px">
+      <p><strong>2022.6 茶为何标“译文补全”：</strong>机构页面只给出该段部分译文，本页译文依据原文语境与同页解析补全，未改变原意，但并非机构完整原译。</p>
+    </div>
+  </section>
+
+  <!-- 三条规则 -->
+  <section id="rules">
+    <div class="sec-head">
+      <span class="sec-no">04 / 规则</span>
+      <h2>时态、介词、朝代三条铁律</h2>
+    </div>
+
+    <div class="formula-box">
+      <div class="fx">originate in / from　·　date back to　·　be traced back to</div>
+      <div class="fx-sub">叙述历史事实：date back to 用现在时；originate 用过去时或完成式。</div>
+    </div>
+
+    <div class="err-grid">
+      <div class="err">
+        <p class="good">时态</p>
+        <p>叙述历史事实时，<span class="en">The history dates back to...</span> 用一般现在时；<span class="en">Paper-cutting originated in...</span> 用一般过去时。</p>
+        <p class="why">表示“很可能”时用 <span class="en">is likely to have originated in...</span>。</p>
+      </div>
+      <div class="err">
+        <p class="good">介词</p>
+        <p><span class="en">originate in</span> 接地点、时期；<span class="en">originate from</span> 接来源事物。</p>
+        <p class="why">真题中两种都出现，按语义选择，不要随意互换。</p>
+      </div>
+      <div class="err">
+        <p class="good">朝代</p>
+        <p><span class="en">the Eastern Han Dynasty</span>、<span class="en">the Warring States Period</span>。</p>
+        <p class="why">the 小写，其余单词首字母大写。</p>
+      </div>
+      <div class="err">
+        <p class="good">主被动</p>
+        <p>“可追溯到”必须用被动：<span class="en">can be traced back to</span>。</p>
+        <p class="why">主语是被追溯的对象，不能写成 can trace back to。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 易错 -->
+  <section id="errors">
+    <div class="sec-head">
+      <span class="sec-no">05 / 纠错</span>
+      <h2>六个高频错误</h2>
+    </div>
+    <p class="sec-sub">每条都对应考场真实写法，改一遍胜过看十遍。</p>
+
+    <div class="err-grid">
+      <div class="err">
+        <p class="bad">✗ It originated back to the Han Dynasty.</p>
+        <p class="good">✓ It originated in the Han Dynasty. / It dates back to the Han Dynasty.</p>
+        <p class="why">originate 与 date back to 两个结构混用。</p>
+      </div>
+      <div class="err">
+        <p class="bad">✗ The origin can trace back to ancient China.</p>
+        <p class="good">✓ The origin can be traced back to ancient China.</p>
+        <p class="why">“被追溯”需要被动语态。</p>
+      </div>
+      <div class="err">
+        <p class="bad">✗ It dates back to since the Han Dynasty.</p>
+        <p class="good">✓ It dates back to the Han Dynasty.</p>
+        <p class="why">since 不能与 date back to 同时使用。</p>
+      </div>
+      <div class="err">
+        <p class="bad">✗ The history dated back to the Han Dynasty.</p>
+        <p class="good">✓ The history dates back to the Han Dynasty.</p>
+        <p class="why">一般历史陈述用现在时，不用过去时。</p>
+      </div>
+      <div class="err">
+        <p class="bad">✗ Paper-cutting originated from ancient China.</p>
+        <p class="good">✓ Paper-cutting originated in ancient China.</p>
+        <p class="why">表示发源地用 in；from 强调来源事物。</p>
+      </div>
+      <div class="err">
+        <p class="bad">✗ eastern han dynasty</p>
+        <p class="good">✓ the Eastern Han Dynasty</p>
+        <p class="why">漏 the，且专有名词首字母未大写。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 练习 -->
+  <section id="practice">
+    <div class="sec-head">
+      <span class="sec-no">06 / 练习</span>
+      <h2>四道题，先译再看答案</h2>
+    </div>
+    <p class="sec-sub">答案不唯一，重点检查介词、时态和主被动。</p>
+
+    <div class="practice">
+      <details class="q">
+        <summary><span class="q-no">01</span><span>京剧起源于清代。</span></summary>
+        <div class="ans">
+          <p class="en">Peking Opera originated in the Qing Dynasty.</p>
+          <p class="pt">要点：发源时期用 in；历史事实用一般过去时。</p>
+        </div>
+      </details>
+
+      <details class="q">
+        <summary><span class="q-no">02</span><span>中国结的历史可以追溯到汉朝。</span></summary>
+        <div class="ans">
+          <p class="en">The history of Chinese knots dates back to the Han Dynasty.</p>
+          <p class="pt">要点：date back to 用现在时；朝代前加 the 并大写。</p>
+        </div>
+      </details>
+
+      <details class="q">
+        <summary><span class="q-no">03</span><span>这一习俗可以追溯到两千多年前。</span></summary>
+        <div class="ans">
+          <p class="en">This custom can be traced back to over 2,000 years ago.</p>
+          <p class="pt">要点：“可追溯到”用被动 can be traced back to，也可用 dates back to。</p>
+        </div>
+      </details>
+
+      <details class="q">
+        <summary><span class="q-no">04</span><span>茶文化在中国有五千多年历史。</span></summary>
+        <div class="ans">
+          <p class="en">Tea culture has a history of more than 5,000 years in China.</p>
+          <p class="pt">要点：换用 have a history of 避免重复溯源动词；history 前加 a。</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- 来源 -->
+  <section id="sources">
+    <div class="sec-head">
+      <span class="sec-no">07 / 核验</span>
+      <h2>来源与核验状态</h2>
+    </div>
+    <p class="sec-sub">
+      四六级官方不公开真题全文，本页原句均来自机构整理页面，使用前请先看说明。
+    </p>
+
+    <div class="note" style="margin-bottom:18px">
+      <p><strong>官方状态：</strong>教育部教育考试院与全国大学英语四、六级考试委员会不公开发布四六级真题全文，网上“真题原文”均为机构回忆整理版，无法与官方文本逐字比对。</p>
+      <p><strong>本页核验等级：</strong>中文原句在机构页面可见的标“机构版已见”，属<b>部分核验</b>；2022.6 茶一条译文由本页补全，标“译文补全”。参考译文为机构译文或编者通顺化改写，不是官方答案。</p>
+    </div>
+
+    <ul class="src-list">
+      <li>2020.9 第 3 套北京烤鸭：<a href="https://downloads.lazynote.cn/cet4/2020-09-3/%E8%8B%B1%E8%AF%AD%E5%9B%9B%E7%BA%A72020%E5%B9%B49%E6%9C%88%E7%AC%AC3%E5%A5%97%E6%B1%89%E8%AF%91%E8%8B%B1%EF%BC%88%E6%AE%B5%E8%90%BD%E7%BF%BB%E8%AF%91%EF%BC%89%E7%9C%9F%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90.pdf" target="_blank" rel="noopener">2020年9月第3套四级汉译英真题与解析</a></li>
+      <li>2019.6 剪纸：<a href="https://cet4.koolearn.com/20190618/831423.html" target="_blank" rel="noopener">2019年四级翻译真题解析（新东方在线）</a></li>
+      <li>2019.6 灯笼：<a href="https://m.koolearn.com/news/20190620/1180039.html" target="_blank" rel="noopener">2019年6月英语四级翻译真题解析—灯笼（新东方在线）</a></li>
+      <li>2020.9 风筝：<a href="https://cet4.koolearn.com/20200829/842626.html" target="_blank" rel="noopener">2020年9月大学英语四级翻译试题及答案：风筝（新东方在线）</a></li>
+      <li>2018.6 第 1 套中国结：<a href="https://mtoutiao.xdf.cn/cet4-6/202511/15024327.html" target="_blank" rel="noopener">2018年6月大学英语四级第一套翻译真题解析（新东方网）</a></li>
+      <li>2022.6 茶：<a href="https://m.koolearn.com/cet4/20220101/863505.html" target="_blank" rel="noopener">2022年6月英语四级翻译试题及答案：茶（新东方在线）</a></li>
+      <li>2016.6 功夫：<a href="http://edu.people.com.cn/n1/2016/0620/c112634-28457849.html" target="_blank" rel="noopener">2016年6月大学英语四级考试翻译题目汇总及解析（人民网教育）</a></li>
+    </ul>
+
+    <div class="revise">
+      <p><b>参考译文说明：</b>表中英文为参考译文，部分句子在机构译文基础上做了语法通顺化处理，未改变原意。</p>
+      <p><b>延伸阅读：</b>本仓库另有《四级翻译 30 个高频句式》《“越来越”怎么译》《“是……的重要组成部分”怎么译》三个专题，可与本页配合使用。</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>本页为学习整理，非官方出版资料。真题原文请以原卷及官方考试大纲为准。</p>
+  <p><a href="./index.html">伴随状语 · 四六级语法精讲</a> ｜ <a href="./cet4-translation-30-patterns.html">四级翻译 30 个高频句式</a> ｜ <a href="./cet4-translation-more-and-more.html">“越来越”怎么译</a> ｜ <a href="./cet4-translation-important-part.html">“是……的重要组成部分”怎么译</a></p>
+</footer>
+
+</body>
+</html>
