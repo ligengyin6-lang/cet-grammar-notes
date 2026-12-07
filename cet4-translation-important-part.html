@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>“是……的重要组成部分”怎么译 · 四级翻译考点与真题</title>
+<meta name="description" content="大学英语四级翻译“是……的重要组成部分”考点：六种译法、2022—2026 历年真题原句与参考译文、易错清单、练习题与真实性核验说明。">
+<style>
+:root{
+  --ink:#14213d;
+  --ink2:#1d3557;
+  --ink3:#2b4162;
+  --gold:#c8961e;
+  --gold-l:#f0d98a;
+  --teal:#1f8a7a;
+  --paper:#faf8f3;
+  --card:#ffffff;
+  --line:#e7e0d2;
+  --muted:#6f6a5e;
+  --red:#b5232a;
+  --red-l:#fbe9e9;
+  --blue-l:#e8eef8;
+  --green-l:#e3f5ef;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;scroll-padding-top:64px;}
+body{
+  font-family:"Microsoft YaHei","微软雅黑","PingFang SC",-apple-system,BlinkMacSystemFont,sans-serif;
+  background:var(--paper);color:var(--ink);line-height:1.85;
+  -webkit-font-smoothing:antialiased;
+}
+.en{font-family:"Times New Roman",Times,Georgia,serif;}
+a{color:var(--teal);text-decoration:none;}
+a:hover{text-decoration:underline;}
+
+/* HERO */
+.hero{
+  position:relative;overflow:hidden;color:#f5f2ea;
+  padding:68px 6vw 76px;
+  background:
+    radial-gradient(circle at 84% 16%, rgba(200,150,30,.30), transparent 42%),
+    radial-gradient(circle at 6% 82%, rgba(31,138,122,.26), transparent 46%),
+    linear-gradient(135deg,#101c33 0%,#16233f 44%,#1b2c4c 100%);
+}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background-image:
+    linear-gradient(rgba(255,255,255,.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.045) 1px, transparent 1px);
+  background-size:46px 46px;
+  mask-image:radial-gradient(ellipse at 50% 40%, #000 35%, transparent 82%);
+  -webkit-mask-image:radial-gradient(ellipse at 50% 40%, #000 35%, transparent 82%);
+}
+.hero-inner{position:relative;max-width:1120px;margin:0 auto;}
+.badge-row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px;}
+.badge{
+  font-size:12.5px;letter-spacing:.12em;
+  border:1px solid rgba(240,217,138,.44);color:var(--gold-l);
+  padding:5px 13px;border-radius:100px;background:rgba(200,150,30,.10);
+}
+.badge.solid{background:var(--gold);border-color:var(--gold);color:#241a00;font-weight:700;}
+h1.hero-title{font-size:clamp(30px,5vw,54px);line-height:1.18;font-weight:800;}
+.hero-title .en-sub{
+  display:block;margin-top:12px;
+  font-family:"Times New Roman",Times,serif;font-style:italic;font-weight:400;
+  font-size:clamp(16px,2.2vw,24px);color:#c9d3e6;
+}
+.hero-desc{max-width:770px;margin-top:24px;color:#c3cbdb;font-size:15.5px;line-height:1.9;}
+.hero-desc b{color:var(--gold-l);font-weight:700;}
+.hero-stats{
+  display:flex;gap:38px;flex-wrap:wrap;margin-top:32px;
+  padding-top:24px;border-top:1px solid rgba(255,255,255,.13);
+}
+.hero-stat .num{
+  font-family:"Times New Roman",Times,serif;
+  font-size:29px;font-weight:700;color:var(--gold-l);line-height:1;
+}
+.hero-stat .lab{font-size:12.5px;color:#9fabc2;margin-top:7px;letter-spacing:.04em;}
+
+/* NAV */
+.chip-nav{
+  position:sticky;top:0;z-index:50;
+  background:rgba(250,248,243,.94);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);padding:11px 0;
+}
+.chip-track{
+  max-width:1120px;margin:0 auto;padding:0 20px;
+  display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;
+}
+.chip-track::-webkit-scrollbar{display:none;}
+.chip{
+  flex:0 0 auto;font-size:13px;color:var(--ink3);
+  padding:6px 14px;border-radius:100px;
+  border:1px solid var(--line);background:#fff;
+  text-decoration:none;white-space:nowrap;transition:.18s;
+}
+.chip:hover{border-color:var(--gold);color:var(--gold);text-decoration:none;}
+
+/* LAYOUT */
+main{max-width:1120px;margin:0 auto;padding:44px 20px 90px;}
+section{margin-bottom:62px;}
+.sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:10px;flex-wrap:wrap;}
+.sec-no{
+  font-family:"Times New Roman",Times,serif;
+  font-size:15px;font-weight:700;color:var(--gold);letter-spacing:.1em;
+}
+h2{font-size:clamp(22px,3vw,30px);font-weight:800;line-height:1.3;}
+.sec-sub{color:var(--muted);font-size:14.5px;max-width:830px;margin-bottom:24px;}
+.sec-sub b{color:var(--ink2);}
+
+/* NOTE */
+.note{
+  background:#fffdf6;border:1px solid var(--line);
+  border-left:4px solid var(--gold);border-radius:10px;
+  padding:18px 22px;font-size:14.5px;color:var(--ink3);
+}
+.note p+p{margin-top:8px;}
+.note strong{color:var(--gold);}
+
+/* TABLE */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:#fff;max-width:100%;}
+table{width:100%;border-collapse:collapse;min-width:780px;}
+th,td{
+  text-align:left;padding:14px 16px;vertical-align:top;
+  border-bottom:1px solid var(--line);font-size:14px;line-height:1.75;
+}
+th{background:#f4efe3;color:var(--ink2);font-size:13px;font-weight:700;white-space:nowrap;}
+tbody tr:last-child td{border-bottom:none;}
+tbody tr:hover{background:#fbf9f3;}
+td.term{font-weight:700;color:var(--ink2);white-space:nowrap;}
+td .en{color:var(--teal);font-size:14.5px;}
+.verify{font-size:12px;font-weight:700;padding:1px 8px;border-radius:100px;white-space:nowrap;}
+.verify.ok{background:var(--green-l);color:#146b5c;}
+.verify.warn{background:var(--red-l);color:var(--red);}
+
+/* FORMULA */
+.formula-box{
+  background:linear-gradient(135deg,#101c33,#1b2c4c);
+  color:#f5f2ea;border-radius:14px;padding:28px 30px;margin-bottom:24px;
+  position:relative;overflow:hidden;
+}
+.formula-box::after{
+  content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;
+  border-radius:50%;background:radial-gradient(circle,rgba(200,150,30,.28),transparent 70%);
+}
+.formula-box .fx{
+  font-family:"Times New Roman",Times,serif;
+  font-size:clamp(19px,3.2vw,28px);font-weight:700;color:var(--gold-l);line-height:1.5;
+}
+.formula-box .fx-sub{margin-top:10px;color:#b9c4d8;font-size:14px;}
+
+/* METHOD CARDS */
+.methods{display:grid;grid-template-columns:1fr 1fr;gap:16px;min-width:0;}
+.method{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:20px 22px;display:flex;flex-direction:column;gap:10px;
+  min-width:0;overflow-wrap:anywhere;
+}
+.method.wide{grid-column:1/-1;}
+.m-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
+.m-no{
+  font-family:"Times New Roman",Times,serif;font-size:13px;font-weight:700;
+  color:#fff;background:var(--ink2);min-width:26px;height:26px;border-radius:7px;
+  display:inline-flex;align-items:center;justify-content:center;flex:none;
+}
+.m-title{font-size:16px;font-weight:700;color:var(--ink2);}
+.m-use{font-size:13px;color:var(--muted);}
+.m-box{
+  background:var(--blue-l);border-radius:8px;padding:10px 14px;
+  font-size:15px;color:var(--ink2);line-height:1.7;
+}
+.m-box .en{font-size:15.5px;}
+.m-eg{font-size:14px;line-height:1.8;}
+.m-eg .cn{color:var(--ink);}
+.m-eg .tr{color:var(--teal);}
+.m-eg .tr .en{font-size:14.5px;}
+.m-tip{
+  font-size:13px;color:#8a6512;background:#fdf3d6;border-radius:8px;
+  padding:8px 12px;
+}
+
+/* ERRORS */
+.err-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;min-width:0;}
+.err{background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px 18px;font-size:14px;min-width:0;overflow-wrap:anywhere;}
+.err .bad{color:var(--red);font-weight:700;}
+.err .good{color:var(--teal);font-weight:700;}
+.err p+p{margin-top:6px;}
+.err .why{color:var(--muted);font-size:13px;}
+
+/* PRACTICE */
+.practice{display:flex;flex-direction:column;gap:12px;}
+.q{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;}
+.q summary{
+  cursor:pointer;list-style:none;padding:15px 18px;
+  display:flex;gap:12px;align-items:flex-start;font-size:14.5px;
+}
+.q summary::-webkit-details-marker{display:none;}
+.q summary::after{content:"+";margin-left:auto;color:var(--gold);font-weight:700;flex:none;}
+.q[open] summary::after{content:"−";}
+.q .q-no{
+  font-family:"Times New Roman",Times,serif;font-weight:700;color:var(--gold);
+  flex:none;
+}
+.q .ans{
+  border-top:1px dashed var(--line);padding:14px 18px;
+  background:#fbf9f3;font-size:14px;line-height:1.85;
+}
+.q .ans .en{color:var(--teal);font-size:14.5px;}
+.q .ans .pt{color:var(--muted);font-size:13px;margin-top:6px;}
+
+/* SOURCES */
+.src-list{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px 24px;}
+.src-list li{list-style:none;font-size:14px;padding:9px 0;border-bottom:1px dashed var(--line);overflow-wrap:anywhere;}
+.src-list li:last-child{border-bottom:none;}
+.revise{margin-top:16px;font-size:13.5px;color:var(--muted);line-height:1.9;}
+.revise b{color:var(--ink2);}
+
+footer{
+  border-top:1px solid var(--line);padding:30px 20px 46px;
+  text-align:center;font-size:13px;color:var(--muted);line-height:1.9;
+}
+
+@media (max-width:820px){
+  .methods{grid-template-columns:1fr;}
+  .err-grid{grid-template-columns:1fr;}
+  main{padding:32px 16px 70px;}
+  .hero{padding:54px 20px 60px;}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="badge-row">
+      <span class="badge solid">CET-4 翻译</span>
+      <span class="badge">考点专题</span>
+      <span class="badge">附 2022—2026 真题</span>
+    </div>
+    <h1 class="hero-title">
+      “是……的重要组成部分”怎么译
+      <span class="en-sub">An Important Part of: Six Ways to Say It</span>
+    </h1>
+    <p class="hero-desc">
+      这是四级翻译里“传统文化 + 文化价值”类段落的标准句式，近三年几乎每年出现。
+      本页给出 <b>6 种译法</b>、<b>5 条真题原句</b>、6 个易错点和 4 道练习题。
+    </p>
+    <div class="hero-stats">
+      <div class="hero-stat"><div class="num">6</div><div class="lab">核心译法</div></div>
+      <div class="hero-stat"><div class="num">5</div><div class="lab">真题原句</div></div>
+      <div class="hero-stat"><div class="num">2022—2026</div><div class="lab">真题覆盖年份</div></div>
+      <div class="hero-stat"><div class="num">6</div><div class="lab">高频扣分点</div></div>
+    </div>
+  </div>
+</header>
+
+<nav class="chip-nav">
+  <div class="chip-track">
+    <a class="chip" href="#formula">核心公式</a>
+    <a class="chip" href="#methods">六种译法</a>
+    <a class="chip" href="#real">真题原句</a>
+    <a class="chip" href="#errors">易错清单</a>
+    <a class="chip" href="#practice">练一练</a>
+    <a class="chip" href="#sources">来源与核验</a>
+  </div>
+</nav>
+
+<main>
+
+  <!-- 公式 -->
+  <section id="formula">
+    <div class="sec-head">
+      <span class="sec-no">01 / 公式</span>
+      <h2>一句话记牢主结构</h2>
+    </div>
+    <p class="sec-sub">
+      中文是“A 是 B 的重要组成部分”，英文就是用 part / component 做表语的判断句。先立主系表，再替换表语即可。
+    </p>
+
+    <div class="formula-box">
+      <div class="fx">A is an important part of B</div>
+      <div class="fx-sub">Dining etiquette is an important part of traditional Chinese culture.（2026.6 真题）</div>
+    </div>
+
+    <div class="note">
+      <p><strong>三个必须记住的点：</strong></p>
+      <p>① part 是可数名词，前面必须有冠词 <span class="en">an</span>；② 范围用 <span class="en">of</span>，不用 in；③ 中文定语再长，也放在 of 后面，不要把整串定语堆到 part 前面。</p>
+    </div>
+  </section>
+
+  <!-- 六种译法 -->
+  <section id="methods">
+    <div class="sec-head">
+      <span class="sec-no">02 / 译法</span>
+      <h2>六种写法，按场合挑一个</h2>
+    </div>
+    <p class="sec-sub">前两种必须会写，后四种用于避免重复或提升卷面表现，不必全部背诵。</p>
+
+    <div class="methods">
+
+      <article class="method">
+        <div class="m-head"><span class="m-no">1</span><span class="m-title">is an important part of...</span></div>
+        <p class="m-use">最常用、最稳妥，任何话题都能用。</p>
+        <div class="m-box en">A is an important part of traditional Chinese culture.</div>
+        <p class="m-eg">
+          <span class="cn">农历是中国传统文化的重要组成部分。</span><br>
+          <span class="tr en">The lunar calendar is an important part of traditional Chinese culture.</span>
+        </p>
+        <p class="m-tip">禁区：漏掉冠词 an；把 of 写成 in。</p>
+      </article>
+
+      <article class="method">
+        <div class="m-head"><span class="m-no">2</span><span class="m-title">is a key / crucial / integral part of...</span></div>
+        <p class="m-use">替换 important，强调程度；integral 最书面。</p>
+        <div class="m-box en">a key part of / a crucial part of / an integral part of</div>
+        <p class="m-eg">
+          <span class="cn">火锅是四川饮食文化的重要组成部分。</span><br>
+          <span class="tr en">Hot pot is a key part of Sichuan's food culture.</span>
+        </p>
+        <p class="m-tip">同一篇里不要反复用同一个形容词，key / crucial / integral 交替出现即可。</p>
+      </article>
+
+      <article class="method">
+        <div class="m-head"><span class="m-no">3</span><span class="m-title">is an important component of...</span></div>
+        <p class="m-use">用于工程、体系、产业等“有形的构成部件”，比 part 更正式。</p>
+        <div class="m-box en">A serves as a crucial component of B.</div>
+        <p class="m-eg">
+          <span class="cn">敦煌莫高窟数字展示中心是莫高窟保护利用工程的重要组成部分。</span><br>
+          <span class="tr en">The Digital Exhibition Center of the Dunhuang Mogao Grottoes serves as a crucial component of the Mogao Grottoes conservation and utilization project.</span>
+        </p>
+        <p class="m-tip">component 强调“部件”，文化类话题仍优先用 part。</p>
+      </article>
+
+      <article class="method">
+        <div class="m-head"><span class="m-no">4</span><span class="m-title">constitutes / makes up an important part of...</span></div>
+        <p class="m-use">主语较长、或想换掉 is 句式时使用，动词直接带宾语。</p>
+        <div class="m-box en">A constitutes an important part of B. / A makes up an important part of B.</div>
+        <p class="m-eg">
+          <span class="cn">这些传统手工艺构成了当地文化的重要组成部分。</span><br>
+          <span class="tr en">These traditional handicrafts constitute an important part of the local culture.</span>
+        </p>
+        <p class="m-tip">禁区：constitute of（constitute 是及物动词，不加 of）。</p>
+      </article>
+
+      <article class="method">
+        <div class="m-head"><span class="m-no">5</span><span class="m-title">has developed / evolved into an important part of...</span></div>
+        <p class="m-use">中文有“已成为”“发展成”时使用，时态用现在完成时。</p>
+        <div class="m-box en">Tea culture has developed into an important part of Chinese culture.</div>
+        <p class="m-eg">
+          <span class="cn">茶文化已成为中国传统文化的重要组成部分。</span><br>
+          <span class="tr en">Tea culture has developed into an important part of Chinese culture.</span>
+        </p>
+        <p class="m-tip">“已成为”不要写成 has became；into 后面接名词，不接句子。</p>
+      </article>
+
+      <article class="method">
+        <div class="m-head"><span class="m-no">6</span><span class="m-title">is integral to...</span></div>
+        <p class="m-use">最书面的一种，通常作加分项，不建议通篇使用。</p>
+        <div class="m-box en">Family values are integral to Chinese society.</div>
+        <p class="m-eg">
+          <span class="cn">家庭观念是中国社会不可或缺的组成部分。</span><br>
+          <span class="tr en">Family values are integral to Chinese society.</span>
+        </p>
+        <p class="m-tip">注意：integral to 后面直接接整体，不加 of。</p>
+      </article>
+
+    </div>
+
+    <div class="note" style="margin-top:18px">
+      <p><strong>别和“起重要作用”混淆：</strong><span class="en">play an important role in</span> 是“在……中发挥作用”，不是“是……的组成部分”。中文写“发挥了重要作用”时，不能译成 is an important part of。</p>
+    </div>
+  </section>
+
+  <!-- 真题 -->
+  <section id="real">
+    <div class="sec-head">
+      <span class="sec-no">03 / 真题</span>
+      <h2>历年真题里的原句</h2>
+    </div>
+    <p class="sec-sub">
+      命题规律明显：<b>“传统文化 + 重要组成部分”</b>反复出现，工程类话题用 component，文化类话题用 part。
+    </p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>场次</th>
+            <th>真题中文原句（节选）</th>
+            <th>译法落点</th>
+            <th>参考译文</th>
+            <th>核验</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="term">2026.6<br>第2套</td>
+            <td>餐桌礼仪是中华传统文化的重要组成部分。</td>
+            <td class="en">is an important part of</td>
+            <td class="en">Dining etiquette is an important part of traditional Chinese culture.</td>
+            <td><span class="verify ok">机构版已见</span></td>
+          </tr>
+          <tr>
+            <td class="term">2024.12<br>第3套</td>
+            <td>敦煌莫高窟数字展示中心是莫高窟保护利用工程的重要组成部分。</td>
+            <td class="en">serves as a crucial component of</td>
+            <td class="en">The Digital Exhibition Center of the Dunhuang Mogao Grottoes serves as a crucial component of the Mogao Grottoes conservation and utilization project.</td>
+            <td><span class="verify ok">机构版已见</span></td>
+          </tr>
+          <tr>
+            <td class="term">2024.6<br>第2套</td>
+            <td>农历是中国传统文化的重要组成部分。</td>
+            <td class="en">is an important part of</td>
+            <td class="en">The lunar calendar is an important part of traditional Chinese culture.</td>
+            <td><span class="verify ok">机构版已见</span></td>
+          </tr>
+          <tr>
+            <td class="term">2023.12</td>
+            <td>茶文化已成为中国传统文化的重要组成部分。（中文原文据机构解析还原）</td>
+            <td class="en">has developed into</td>
+            <td class="en">Tea culture has developed into an important part of Chinese culture.</td>
+            <td><span class="verify warn">原文待核</span></td>
+          </tr>
+          <tr>
+            <td class="term">2022.6<br>第1套</td>
+            <td>中国剪纸是一种历史悠久的民间艺术，是中国传统文化的重要组成部分。</td>
+            <td class="en">并列谓语 + important part</td>
+            <td class="en">Chinese paper cutting is a time-honored folk art and an important part of traditional Chinese culture.</td>
+            <td><span class="verify ok">机构版已见</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="note" style="margin-top:18px">
+      <p><strong>2023.12 为何标“原文待核”：</strong>该场次只检索到机构给出的英文真题例句 <span class="en">Tea culture has developed into an important part of Chinese culture.</span>，中文原句由该译文与解析还原，未见到中文原文页面，因此单独标注。</p>
+    </div>
+  </section>
+
+  <!-- 易错 -->
+  <section id="errors">
+    <div class="sec-head">
+      <span class="sec-no">04 / 纠错</span>
+      <h2>六个高频错误</h2>
+    </div>
+    <p class="sec-sub">每一条都对应考场上真实出现的写法，改一遍胜过看十遍。</p>
+
+    <div class="err-grid">
+      <div class="err">
+        <p class="bad">✗ Tea culture is important part of Chinese culture.</p>
+        <p class="good">✓ Tea culture is an important part of Chinese culture.</p>
+        <p class="why">part 是可数名词单数，必须加冠词 an。</p>
+      </div>
+      <div class="err">
+        <p class="bad">✗ It is an important composition of traditional culture.</p>
+        <p class="good">✓ It is an important part of traditional culture.</p>
+        <p class="why">composition 指“构成、作品”，不表示“组成部分”。</p>
+      </div>
+      <div class="err">
+        <p class="bad">✗ These crafts constitute of an important part of the culture.</p>
+        <p class="good">✓ These crafts constitute an important part of the culture.</p>
+        <p class="why">constitute 是及物动词，后面直接接宾语。</p>
+      </div>
+      <div class="err">
+        <p class="bad">✗ These dishes is an important part of Sichuan cuisine.</p>
+        <p class="good">✓ These dishes are an important part of Sichuan cuisine.</p>
+        <p class="why">主语是复数，谓语用 are。</p>
+      </div>
+      <div class="err">
+        <p class="bad">✗ Tea culture has became an important part of Chinese culture.</p>
+        <p class="good">✓ Tea culture has become an important part of Chinese culture.</p>
+        <p class="why">现在完成时用 become 的过去分词 become。</p>
+      </div>
+      <div class="err">
+        <p class="bad">✗ Traditional culture plays an important part of Chinese life.</p>
+        <p class="good">✓ Traditional culture plays an important role in Chinese life.</p>
+        <p class="why">play a part 后接 in，且此处语义是“起作用”，用 role 更准确。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 练习 -->
+  <section id="practice">
+    <div class="sec-head">
+      <span class="sec-no">05 / 练习</span>
+      <h2>四道题，先译再看答案</h2>
+    </div>
+    <p class="sec-sub">答案不唯一，重点检查冠词、介词和主谓一致。</p>
+
+    <div class="practice">
+      <details class="q">
+        <summary><span class="q-no">01</span><span>中医是中国传统文化的重要组成部分。</span></summary>
+        <div class="ans">
+          <p class="en">Traditional Chinese medicine is an important part of traditional Chinese culture.</p>
+          <p class="pt">要点：part 前加 an；主语较长时直接作主语即可。</p>
+        </div>
+      </details>
+
+      <details class="q">
+        <summary><span class="q-no">02</span><span>高速铁路已成为中国交通体系的重要组成部分。</span></summary>
+        <div class="ans">
+          <p class="en">High-speed rail has become an important part of China's transportation system.</p>
+          <p class="pt">要点：“已成为”用现在完成时 has become；交通体系 transportation system。</p>
+        </div>
+      </details>
+
+      <details class="q">
+        <summary><span class="q-no">03</span><span>家庭观念在日常生活中发挥着重要作用。</span></summary>
+        <div class="ans">
+          <p class="en">Family values play an important role in daily life.</p>
+          <p class="pt">要点：这句是“起作用”，用 play a role in，不能套用 part of 结构。</p>
+        </div>
+      </details>
+
+      <details class="q">
+        <summary><span class="q-no">04</span><span>剪纸是当地民间艺术的重要组成部分。</span></summary>
+        <div class="ans">
+          <p class="en">Paper cutting is a key part of the local folk art.</p>
+          <p class="pt">要点：用 key 替换 important 避免重复；folk art 不可数，不加 s。</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- 来源 -->
+  <section id="sources">
+    <div class="sec-head">
+      <span class="sec-no">06 / 核验</span>
+      <h2>来源与核验状态</h2>
+    </div>
+    <p class="sec-sub">
+      四六级官方不公开真题全文，本页原句均来自机构整理页面，使用前请先看说明。
+    </p>
+
+    <div class="note" style="margin-bottom:18px">
+      <p><strong>官方状态：</strong>教育部教育考试院与全国大学英语四、六级考试委员会不公开发布四六级真题全文，网上“真题原文”均为机构回忆整理版，无法与官方文本逐字比对。</p>
+      <p><strong>本页核验等级：</strong>中文原句在机构页面可见的标“机构版已见”，属<b>部分核验</b>；2023.12 一条仅有英文例句、中文原句为还原文本，标“原文待核”。参考译文均为机构译文或编者通顺化改写，不是官方答案。</p>
+    </div>
+
+    <ul class="src-list">
+      <li>2026.6 第 2 套餐桌礼仪：<a href="https://downloads.lazynote.cn/cet4/2026-06-2/%E8%8B%B1%E8%AF%AD%E5%9B%9B%E7%BA%A72026%E5%B9%B46%E6%9C%88%E7%AC%AC2%E5%A5%97%E6%B1%89%E8%AF%91%E8%8B%B1%EF%BC%88%E6%AE%B5%E8%90%BD%E7%BF%BB%E8%AF%91%EF%BC%89%E7%9C%9F%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90.pdf" target="_blank" rel="noopener">2026年6月第2套四级汉译英真题与解析</a></li>
+      <li>2024.12 第 3 套敦煌：<a href="https://www.cettong.cn/library/cet4/2024_12_3/answer.pdf" target="_blank" rel="noopener">2024年12月四级真题解析（第三套）</a></li>
+      <li>2024.6 第 2 套农历：<a href="https://downloads.lazynote.cn/cet4/2024-06-2/%E8%8B%B1%E8%AF%AD%E5%9B%9B%E7%BA%A72024%E5%B9%B46%E6%9C%88%E7%AC%AC2%E5%A5%97%E6%B1%89%E8%AF%91%E8%8B%B1%EF%BC%88%E6%AE%B5%E8%90%BD%E7%BF%BB%E8%AF%91%EF%BC%89%E7%9C%9F%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90.pdf" target="_blank" rel="noopener">2024年6月第2套四级汉译英真题与解析</a></li>
+      <li>2023.12 茶文化英文例句：<a href="https://cet4-6.xdf.cn/202601/15072830.html" target="_blank" rel="noopener">大学英语四级翻译：一词多译的灵活处理（新东方网）</a></li>
+      <li>2022.6 第 1 套剪纸：<a href="https://cet4-6.xdf.cn/202512/15042529.html" target="_blank" rel="noopener">2022年6月大学英语四级第1套翻译真题解析（新东方网）</a></li>
+      <li>固定搭配与真题示例：<a href="http://mtoutiao.xdf.cn/cet4-6/202605/15215209.html" target="_blank" rel="noopener">四级翻译历年真题高频搭配汇总（新东方网）</a></li>
+    </ul>
+
+    <div class="revise">
+      <p><b>参考译文说明：</b>表中英文为参考译文，部分句子在机构译文基础上做了语法通顺化处理，未改变原意。</p>
+      <p><b>延伸阅读：</b>本仓库另有《四级翻译 30 个高频句式》与《“越来越”怎么译》两个专题，可与本页的 part / component 结构配合使用。</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>本页为学习整理，非官方出版资料。真题原文请以原卷及官方考试大纲为准。</p>
+  <p><a href="./index.html">伴随状语 · 四六级语法精讲</a> ｜ <a href="./cet4-translation-30-patterns.html">四级翻译 30 个高频句式</a> ｜ <a href="./cet4-translation-more-and-more.html">“越来越”怎么译</a></p>
+</footer>
+
+</body>
+</html>
