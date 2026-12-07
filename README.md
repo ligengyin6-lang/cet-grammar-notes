@@ -14,6 +14,7 @@
 | “是……的重要组成部分”专题 | [cet4-translation-important-part.html](cet4-translation-important-part.html) | 六种译法、5 条真题原句、part 与 component 的区别、易错清单、练习题与来源核验 |
 | “起源于”“追溯到”专题 | [cet4-translation-origins.html](cet4-translation-origins.html) | originate in/from 与 date back to、be traced back to 的区分，6 种译法、7 条真题原句、时态介词规则与练习题 |
 | “位于”“坐落于”“距”专题 | [cet4-translation-location.html](cet4-translation-location.html) | 7 种译法（be located/situated、lie in/on、方位与距离写法、X kilometers away from）、4 条真题原句、易错清单与练习题 |
+| “被誉为”“被称为”“以……闻名”专题 | [cet4-translation-known-as.html](cet4-translation-known-as.html) | be known as 与 be famous for 的区别、6 种译法、7 条真题原句、称号与冠词规则、易错清单与练习题 |
 
 ## 网页特点
 

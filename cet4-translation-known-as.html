@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>“被誉为”“被称为”“以……闻名”怎么译 · 四级翻译考点与真题</title>
+<meta name="description" content="大学英语四级翻译考点：be known as 与 be famous for 的区别，被誉为、被称为、以闻名、被视为的六种译法，附历年真题原句、易错清单与练习题。">
+<style>
+:root{
+  --ink:#14213d;--ink2:#1d3557;--ink3:#2b4162;
+  --gold:#c8961e;--gold-l:#f0d98a;--teal:#1f8a7a;
+  --paper:#faf8f3;--card:#ffffff;--line:#e7e0d2;--muted:#6f6a5e;
+  --red:#b5232a;--red-l:#fbe9e9;--blue-l:#e8eef8;--green-l:#e3f5ef;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;scroll-padding-top:64px;}
+body{
+  font-family:"Microsoft YaHei","微软雅黑","PingFang SC",-apple-system,BlinkMacSystemFont,sans-serif;
+  background:var(--paper);color:var(--ink);line-height:1.85;-webkit-font-smoothing:antialiased;
+}
+.en{font-family:"Times New Roman",Times,Georgia,serif;}
+a{color:var(--teal);text-decoration:none;}
+a:hover{text-decoration:underline;}
+
+.hero{
+  position:relative;overflow:hidden;color:#f5f2ea;padding:68px 6vw 76px;
+  background:
+    radial-gradient(circle at 84% 16%, rgba(200,150,30,.30), transparent 42%),
+    radial-gradient(circle at 6% 82%, rgba(31,138,122,.26), transparent 46%),
+    linear-gradient(135deg,#101c33 0%,#16233f 44%,#1b2c4c 100%);
+}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background-image:
+    linear-gradient(rgba(255,255,255,.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.045) 1px, transparent 1px);
+  background-size:46px 46px;
+  mask-image:radial-gradient(ellipse at 50% 40%, #000 35%, transparent 82%);
+  -webkit-mask-image:radial-gradient(ellipse at 50% 40%, #000 35%, transparent 82%);
+}
+.hero-inner{position:relative;max-width:1120px;margin:0 auto;}
+.badge-row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px;}
+.badge{
+  font-size:12.5px;letter-spacing:.12em;border:1px solid rgba(240,217,138,.44);
+  color:var(--gold-l);padding:5px 13px;border-radius:100px;background:rgba(200,150,30,.10);
+}
+.badge.solid{background:var(--gold);border-color:var(--gold);color:#241a00;font-weight:700;}
+h1.hero-title{font-size:clamp(28px,4.6vw,50px);line-height:1.2;font-weight:800;}
+.hero-title .en-sub{
+  display:block;margin-top:12px;font-family:"Times New Roman",Times,serif;
+  font-style:italic;font-weight:400;font-size:clamp(16px,2.2vw,24px);color:#c9d3e6;
+}
+.hero-desc{max-width:780px;margin-top:24px;color:#c3cbdb;font-size:15.5px;line-height:1.9;}
+.hero-desc b{color:var(--gold-l);font-weight:700;}
+.hero-stats{display:flex;gap:38px;flex-wrap:wrap;margin-top:32px;padding-top:24px;border-top:1px solid rgba(255,255,255,.13);}
+.hero-stat .num{font-family:"Times New Roman",Times,serif;font-size:29px;font-weight:700;color:var(--gold-l);line-height:1;}
+.hero-stat .lab{font-size:12.5px;color:#9fabc2;margin-top:7px;letter-spacing:.04em;}
+
+.chip-nav{
+  position:sticky;top:0;z-index:50;background:rgba(250,248,243,.94);
+  backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding:11px 0;
+}
+.chip-track{max-width:1120px;margin:0 auto;padding:0 20px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;}
+.chip-track::-webkit-scrollbar{display:none;}
+.chip{
+  flex:0 0 auto;font-size:13px;color:var(--ink3);padding:6px 14px;border-radius:100px;
+  border:1px solid var(--line);background:#fff;text-decoration:none;white-space:nowrap;transition:.18s;
+}
+.chip:hover{border-color:var(--gold);color:var(--gold);text-decoration:none;}
+
+main{max-width:1120px;margin:0 auto;padding:44px 20px 90px;}
+section{margin-bottom:62px;}
+.sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:10px;flex-wrap:wrap;}
+.sec-no{font-family:"Times New Roman",Times,serif;font-size:15px;font-weight:700;color:var(--gold);letter-spacing:.1em;}
+h2{font-size:clamp(22px,3vw,30px);font-weight:800;line-height:1.3;}
+.sec-sub{color:var(--muted);font-size:14.5px;max-width:830px;margin-bottom:24px;}
+.sec-sub b{color:var(--ink2);}
+
+.note{background:#fffdf6;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:10px;padding:18px 22px;font-size:14.5px;color:var(--ink3);}
+.note p+p{margin-top:8px;}
+.note strong{color:var(--gold);}
+
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:#fff;max-width:100%;}
+table{width:100%;border-collapse:collapse;min-width:800px;}
+th,td{text-align:left;padding:14px 16px;vertical-align:top;border-bottom:1px solid var(--line);font-size:14px;line-height:1.75;}
+th{background:#f4efe3;color:var(--ink2);font-size:13px;font-weight:700;white-space:nowrap;}
+tbody tr:last-child td{border-bottom:none;}
+tbody tr:hover{background:#fbf9f3;}
+td.term{font-weight:700;color:var(--ink2);white-space:nowrap;}
+td .en{color:var(--teal);font-size:14.5px;}
+.verify{font-size:12px;font-weight:700;padding:1px 8px;border-radius:100px;white-space:nowrap;}
+.verify.ok{background:var(--green-l);color:#146b5c;}
+.verify.warn{background:var(--red-l);color:var(--red);}
+
+.formula-box{
+  background:linear-gradient(135deg,#101c33,#1b2c4c);color:#f5f2ea;border-radius:14px;
+  padding:28px 30px;margin-bottom:24px;position:relative;overflow:hidden;
+}
+.formula-box::after{
+  content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;
+  background:radial-gradient(circle,rgba(200,150,30,.28),transparent 70%);
+}
+.formula-box .fx{font-family:"Times New Roman",Times,serif;font-size:clamp(18px,3vw,26px);font-weight:700;color:var(--gold-l);line-height:1.5;}
+.formula-box .fx-sub{margin-top:10px;color:#b9c4d8;font-size:14px;}
+
+.methods{display:grid;grid-template-columns:1fr 1fr;gap:16px;min-width:0;}
+.method{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px 22px;
+  display:flex;flex-direction:column;gap:10px;min-width:0;overflow-wrap:anywhere;
+}
+.method.wide{grid-column:1/-1;}
+.m-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
+.m-no{
+  font-family:"Times New Roman",Times,serif;font-size:13px;font-weight:700;color:#fff;
+  background:var(--ink2);min-width:26px;height:26px;border-radius:7px;
+  display:inline-flex;align-items:center;justify-content:center;flex:none;
+}
+.m-title{font-size:16px;font-weight:700;color:var(--ink2);}
+.m-use{font-size:13px;color:var(--muted);}
+.m-box{background:var(--blue-l);border-radius:8px;padding:10px 14px;font-size:15px;color:var(--ink2);line-height:1.7;}
+.m-box .en{font-size:15.5px;}
+.m-eg{font-size:14px;line-height:1.8;}
+.m-eg .cn{color:var(--ink);}
+.m-eg .tr{color:var(--teal);}
+.m-eg .tr .en{font-size:14.5px;}
+.m-tip{font-size:13px;color:#8a6512;background:#fdf3d6;border-radius:8px;padding:8px 12px;}
+
+.err-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;min-width:0;}
+.err{background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px 18px;font-size:14px;min-width:0;overflow-wrap:anywhere;}
+.err .bad{color:var(--red);font-weight:700;}
+.err .good{color:var(--teal);font-weight:700;}
+.err p+p{margin-top:6px;}
+.err .why{color:var(--muted);font-size:13px;}
+
+.practice{display:flex;flex-direction:column;gap:12px;}
+.q{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;}
+.q summary{cursor:pointer;list-style:none;padding:15px 18px;display:flex;gap:12px;align-items:flex-start;font-size:14.5px;}
+.q summary::-webkit-details-marker{display:none;}
+.q summary::after{content:"+";margin-left:auto;color:var(--gold);font-weight:700;flex:none;}
+.q[open] summary::after{content:"−";}
+.q .q-no{font-family:"Times New Roman",Times,serif;font-weight:700;color:var(--gold);flex:none;}
+.q .ans{border-top:1px dashed var(--line);padding:14px 18px;background:#fbf9f3;font-size:14px;line-height:1.85;}
+.q .ans .en{color:var(--teal);font-size:14.5px;}
+.q .ans .pt{color:var(--muted);font-size:13px;margin-top:6px;}
+
+.src-list{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px 24px;}
+.src-list li{list-style:none;font-size:14px;padding:9px 0;border-bottom:1px dashed var(--line);overflow-wrap:anywhere;}
+.src-list li:last-child{border-bottom:none;}
+.revise{margin-top:16px;font-size:13.5px;color:var(--muted);line-height:1.9;}
+.revise b{color:var(--ink2);}
+
+footer{border-top:1px solid var(--line);padding:30px 20px 46px;text-align:center;font-size:13px;color:var(--muted);line-height:1.9;}
+
+@media (max-width:820px){
+  .methods{grid-template-columns:1fr;}
+  .err-grid{grid-template-columns:1fr;}
+  main{padding:32px 16px 70px;}
+  .hero{padding:54px 20px 60px;}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="badge-row">
+      <span class="badge solid">CET-4 翻译</span>
+      <span class="badge">考点专题</span>
+      <span class="badge">附 2016—2025 真题</span>
+    </div>
+    <h1 class="hero-title">
+      “被誉为”“被称为”“以……闻名”怎么译
+      <span class="en-sub">Known As vs. Famous For</span>
+    </h1>
+    <p class="hero-desc">
+      as 后面跟头衔，for 后面跟原因——这一条区分决定了整句对不对。
+      本页给出 <b>6 种译法</b>、<b>7 条真题原句</b>、易错清单与练习题。
+    </p>
+    <div class="hero-stats">
+      <div class="hero-stat"><div class="num">6</div><div class="lab">核心译法</div></div>
+      <div class="hero-stat"><div class="num">7</div><div class="lab">真题原句</div></div>
+      <div class="hero-stat"><div class="num">2016—2025</div><div class="lab">真题覆盖年份</div></div>
+      <div class="hero-stat"><div class="num">6</div><div class="lab">高频扣分点</div></div>
+    </div>
+  </div>
+</header>
+
+<nav class="chip-nav">
+  <div class="chip-track">
+    <a class="chip" href="#split">as 还是 for</a>
+    <a class="chip" href="#methods">六种译法</a>
+    <a class="chip" href="#real">真题原句</a>
+    <a class="chip" href="#rules">三条规则</a>
+    <a class="chip" href="#errors">易错清单</a>
+    <a class="chip" href="#practice">练一练</a>
+    <a class="chip" href="#sources">来源与核验</a>
+  </div>
+</nav>
+
+<main>
+
+  <!-- as vs for -->
+  <section id="split">
+    <div class="sec-head">
+      <span class="sec-no">01 / 区分</span>
+      <h2>先分清：是“称号”还是“原因”</h2>
+    </div>
+    <p class="sec-sub">
+      中文里“被誉为”和“以……闻名”看起来都像“被说成什么”，但英文一个接 <b>as</b>，一个接 <b>for</b>，混用就是硬伤。
+    </p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>中文</th>
+            <th>首选译法</th>
+            <th>后面接什么</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="term">被誉为 / 被称为</td>
+            <td class="en">be known as / be hailed as / be regarded as</td>
+            <td>名词性称号、身份</td>
+          </tr>
+          <tr>
+            <td class="term">以……闻名 / 著称</td>
+            <td class="en">be famous for / be known for / be renowned for</td>
+            <td>名词或动名词</td>
+          </tr>
+          <tr>
+            <td class="term">闻名于世</td>
+            <td class="en">be famous worldwide / be known to the world</td>
+            <td>无宾语或接 for 短语</td>
+          </tr>
+          <tr>
+            <td class="term">被视为</td>
+            <td class="en">be regarded as / be seen as</td>
+            <td>名词性身份</td>
+          </tr>
+          <tr>
+            <td class="term">被称为（中性）</td>
+            <td class="en">be called / be referred to as</td>
+            <td>名词</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="note" style="margin-top:18px">
+      <p><strong>一句话判断：</strong>后面是“之父”“瓷都”“国宝”“五岳之首”这类头衔，用 <span class="en">as</span>；后面是“风景”“风筝”“日出云海”这类特征事物，用 <span class="en">for</span>。</p>
+    </div>
+  </section>
+
+  <!-- 六种译法 -->
+  <section id="methods">
+    <div class="sec-head">
+      <span class="sec-no">02 / 译法</span>
+      <h2>六种写法，按语气挑一个</h2>
+    </div>
+    <p class="sec-sub">前两种覆盖绝大多数真题，后四种用于替换或提升。</p>
+
+    <div class="methods">
+
+      <article class="method">
+        <div class="m-head"><span class="m-no">1</span><span class="m-title">be known as + 称号</span></div>
+        <p class="m-use">“被誉为/被称为”最通用的写法，真题袁隆平句即此结构。</p>
+        <div class="m-box en">Yuan Longping is known as the “Father of Hybrid Rice”.</div>
+        <p class="m-eg">
+          <span class="cn">袁隆平被誉为“杂交水稻之父”。</span><br>
+          <span class="tr en">Yuan Longping is known as the “Father of Hybrid Rice”.</span>
+        </p>
+        <p class="m-tip">禁区：known for the “Father of Hybrid Rice”（称号用 as）。</p>
+      </article>
+
+      <article class="method">
+        <div class="m-head"><span class="m-no">2</span><span class="m-title">be famous for + 特征/事物</span></div>
+        <p class="m-use">“以……闻名”最常用，地理名胜段落的第二句几乎都用它。</p>
+        <div class="m-box en">Huangshan is famous for its unique scenery.</div>
+        <p class="m-eg">
+          <span class="cn">黄山以独特的风景闻名，尤其是日出和云海。</span><br>
+          <span class="tr en">Mount Huangshan is famous for its unique scenery, especially its sunrises and seas of clouds.</span>
+        </p>
+        <p class="m-tip">禁区：famous as its scenery（特征用 for）。</p>
+      </article>
+
+      <article class="method">
+        <div class="m-head"><span class="m-no">3</span><span class="m-title">be hailed as + 称号</span></div>
+        <p class="m-use">“被誉为”的正式版，语气比 known as 更强，适合人物与文化符号。</p>
+        <div class="m-box en">The Great Wall is hailed as a wonder of the world.</div>
+        <p class="m-eg">
+          <span class="cn">长城被誉为世界奇迹。</span><br>
+          <span class="tr en">The Great Wall is hailed as a wonder of the world.</span>
+        </p>
+        <p class="m-tip">禁区：漏掉 be，写成 is hail as；hail 的过去分词是 hailed。</p>
+      </article>
+
+      <article class="method">
+        <div class="m-head"><span class="m-no">4</span><span class="m-title">be renowned / celebrated for</span></div>
+        <p class="m-use">“以……著称”的书面版，比 famous 高级，适合地域与物产。</p>
+        <div class="m-box en">Dunhuang is a renowned tourist resort famous for the Mogao Caves.</div>
+        <p class="m-eg">
+          <span class="cn">敦煌是以莫高窟闻名的旅游胜地。</span><br>
+          <span class="tr en">Dunhuang is a renowned tourist resort famous for the Mogao Caves.</span>
+        </p>
+        <p class="m-tip">renowned 本身含“著名”，不要再加 very renowned。</p>
+      </article>
+
+      <article class="method">
+        <div class="m-head"><span class="m-no">5</span><span class="m-title">be regarded / seen as</span></div>
+        <p class="m-use">“被视为”，侧重评价而非称号，真题敦煌国宝句即此写法。</p>
+        <div class="m-box en">The grottoes are regarded as the national treasure of China.</div>
+        <p class="m-eg">
+          <span class="cn">敦煌石窟一直被视为中国的国宝。</span><br>
+          <span class="tr en">Dunhuang grottoes have always been regarded as the national treasure of China.</span>
+        </p>
+        <p class="m-tip">禁区：regarded for（评价用 as）。</p>
+      </article>
+
+      <article class="method">
+        <div class="m-head"><span class="m-no">6</span><span class="m-title">同位语前置：X, known as..., is...</span></div>
+        <p class="m-use">把称号放进同位语，句子更紧凑，适合开头介绍人物。</p>
+        <div class="m-box en">Yuan Longping, known as the “Father of Hybrid Rice”, developed super hybrid rice.</div>
+        <p class="m-eg">
+          <span class="cn">被誉为“杂交水稻之父”的袁隆平研发了超级杂交水稻。</span><br>
+          <span class="tr en">Yuan Longping, known as the “Father of Hybrid Rice”, developed super hybrid rice.</span>
+        </p>
+        <p class="m-tip">同位语要用逗号隔开；称号前的 the 不能省。</p>
+      </article>
+
+    </div>
+
+    <div class="note" style="margin-top:18px">
+      <p><strong>固定称号速记：</strong>杂交水稻之父 the “Father of Hybrid Rice”；瓷都 the “Porcelain Capital”；竹子王国 the Kingdom of Bamboo；五岳之首 the head of the Five Great Mountains；国宝 the national treasure。</p>
+    </div>
+  </section>
+
+  <!-- 真题 -->
+  <section id="real">
+    <div class="sec-head">
+      <span class="sec-no">03 / 真题</span>
+      <h2>历年真题里的原句</h2>
+    </div>
+    <p class="sec-sub">
+      规律：<b>“以……闻名”多出现在地理名胜段落的第二句</b>（第一句讲位置）；<b>“被誉为”多用于人物、文化符号的定义句</b>。
+    </p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>场次</th>
+            <th>真题中文原句（节选）</th>
+            <th>落点</th>
+            <th>参考译文</th>
+            <th>核验</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="term">2025.6</td>
+            <td>袁隆平被誉为“杂交水稻之父”。</td>
+            <td class="en">known as</td>
+            <td class="en">Yuan Longping, known as the “Father of Hybrid Rice,” and his research team developed super hybrid rice.</td>
+            <td><span class="verify ok">机构版已见</span></td>
+          </tr>
+          <tr>
+            <td class="term">2017.12<br>泰山</td>
+            <td>泰山以雄伟的自然风光和丰富的文化遗产闻名于世。</td>
+            <td class="en">famous... for</td>
+            <td class="en">Mount Tai is famous worldwide for its majestic natural scenery and rich cultural heritage.</td>
+            <td><span class="verify ok">机构版已见</span></td>
+          </tr>
+          <tr>
+            <td class="term">2017.12<br>黄山</td>
+            <td>黄山以独特的风景闻名，尤其是日出和云海。</td>
+            <td class="en">famous for</td>
+            <td class="en">Mount Huangshan is famous for its unique scenery, especially its sunrises and seas of clouds.</td>
+            <td><span class="verify ok">机构版已见</span></td>
+          </tr>
+          <tr>
+            <td class="term">2020.9<br>敦煌</td>
+            <td>敦煌是以莫高窟闻名的旅游胜地。</td>
+            <td class="en">a renowned... famous for</td>
+            <td class="en">Dunhuang is a renowned tourist resort famous for the Mogao Caves.</td>
+            <td><span class="verify ok">机构版已见</span></td>
+          </tr>
+          <tr>
+            <td class="term">2016.6<br>潍坊</td>
+            <td>潍坊以“风筝”闻名。</td>
+            <td class="en">famous for</td>
+            <td class="en">Weifang is famous for “the kite”.</td>
+            <td><span class="verify ok">机构版已见</span></td>
+          </tr>
+          <tr>
+            <td class="term">2020.9<br>竹文化</td>
+            <td>中国被称为“竹子王国”。</td>
+            <td class="en">known as</td>
+            <td class="en">China is known as the Kingdom of Bamboo.</td>
+            <td><span class="verify ok">机构版已见</span></td>
+          </tr>
+          <tr>
+            <td class="term">2020.9<br>敦煌</td>
+            <td>敦煌石窟一直被视为中国的国宝。</td>
+            <td class="en">regarded as</td>
+            <td class="en">Dunhuang grottoes have always been regarded as the national treasure of China.</td>
+            <td><span class="verify ok">机构版已见</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="note" style="margin-top:18px">
+      <p><strong>复现规律：</strong>2020.9 一场就出现了“以……闻名”“被称为”“被视为”三种表达，说明命题人在同一篇里会反复使用这一类判断句，值得整组背熟。</p>
+    </div>
+  </section>
+
+  <!-- 三条规则 -->
+  <section id="rules">
+    <div class="sec-head">
+      <span class="sec-no">04 / 规则</span>
+      <h2>as/for、被动、冠词三条戒律</h2>
+    </div>
+
+    <div class="formula-box">
+      <div class="fx">be known / hailed / regarded as + 称号　·　be famous / renowned for + 特征</div>
+      <div class="fx-sub">as 后是“身份”，for 后是“原因”；两种结构都必须有 be。</div>
+    </div>
+
+    <div class="err-grid">
+      <div class="err">
+        <p class="good">as 与 for</p>
+        <p>称号、身份用 <span class="en">as</span>；特征、物产、原因用 <span class="en">for</span>。</p>
+        <p class="why">这是本考点唯一的核心判断，先做这一步再动笔。</p>
+      </div>
+      <div class="err">
+        <p class="good">被动</p>
+        <p><span class="en">is known as</span>、<span class="en">is hailed as</span>、<span class="en">is regarded as</span>。</p>
+        <p class="why">“被”字结构必须用被动，不能写 Mount Tai known as。</p>
+      </div>
+      <div class="err">
+        <p class="good">冠词</p>
+        <p>称号前通常加 the：<span class="en">the “Father of Hybrid Rice”</span>、<span class="en">the Kingdom of Bamboo</span>。</p>
+        <p class="why">专有称号也要保留 the，除非称号本身已是完整专名。</p>
+      </div>
+      <div class="err">
+        <p class="good">时态</p>
+        <p>客观介绍用一般现在时：<span class="en">is famous for</span>。</p>
+        <p class="why">“一直被视为”可用现在完成时：have always been regarded as。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 易错 -->
+  <section id="errors">
+    <div class="sec-head">
+      <span class="sec-no">05 / 纠错</span>
+      <h2>六个高频错误</h2>
+    </div>
+    <p class="sec-sub">每条都对应考场真实写法，改一遍胜过看十遍。</p>
+
+    <div class="err-grid">
+      <div class="err">
+        <p class="bad">✗ Mount Tai is famous as its scenery.</p>
+        <p class="good">✓ Mount Tai is famous for its scenery.</p>
+        <p class="why">特征是“原因”，用 for。</p>
+      </div>
+      <div class="err">
+        <p class="bad">✗ He is known for the “Father of Hybrid Rice”.</p>
+        <p class="good">✓ He is known as the “Father of Hybrid Rice”.</p>
+        <p class="why">称号是“身份”，用 as。</p>
+      </div>
+      <div class="err">
+        <p class="bad">✗ Mount Tai known as a famous mountain.</p>
+        <p class="good">✓ Mount Tai is known as a famous mountain.</p>
+        <p class="why">作谓语漏掉 be 动词。</p>
+      </div>
+      <div class="err">
+        <p class="bad">✗ known as Father of Hybrid Rice</p>
+        <p class="good">✓ known as the “Father of Hybrid Rice”</p>
+        <p class="why">称号前漏冠词 the。</p>
+      </div>
+      <div class="err">
+        <p class="bad">✗ It is famous with its tea.</p>
+        <p class="good">✓ It is famous for its tea.</p>
+        <p class="why">介词固定为 for，不用 with。</p>
+      </div>
+      <div class="err">
+        <p class="bad">✗ The city is hail as a wonder.</p>
+        <p class="good">✓ The city is hailed as a wonder.</p>
+        <p class="why">被动结构要用过去分词 hailed。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 练习 -->
+  <section id="practice">
+    <div class="sec-head">
+      <span class="sec-no">06 / 练习</span>
+      <h2>四道题，先译再看答案</h2>
+    </div>
+    <p class="sec-sub">答案不唯一，重点检查 as/for 的选择与被动结构。</p>
+
+    <div class="practice">
+      <details class="q">
+        <summary><span class="q-no">01</span><span>杭州以西湖闻名。</span></summary>
+        <div class="ans">
+          <p class="en">Hangzhou is famous for the West Lake.</p>
+          <p class="pt">要点：具体事物用 for；the West Lake 保留 the。</p>
+        </div>
+      </details>
+
+      <details class="q">
+        <summary><span class="q-no">02</span><span>景德镇被誉为“瓷都”。</span></summary>
+        <div class="ans">
+          <p class="en">Jingdezhen is known as the “Porcelain Capital”.</p>
+          <p class="pt">要点：称号用 as；称号前加 the。</p>
+        </div>
+      </details>
+
+      <details class="q">
+        <summary><span class="q-no">03</span><span>这座山以日出和云海著称。</span></summary>
+        <div class="ans">
+          <p class="en">The mountain is renowned for its sunrises and seas of clouds.</p>
+          <p class="pt">要点：“著称”可用 renowned for 提升卷面；云海 seas of clouds。</p>
+        </div>
+      </details>
+
+      <details class="q">
+        <summary><span class="q-no">04</span><span>他被视为中国现代文学的代表人物。</span></summary>
+        <div class="ans">
+          <p class="en">He is regarded as a representative figure of modern Chinese literature.</p>
+          <p class="pt">要点：“被视为”用 be regarded as，后接名词。</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- 来源 -->
+  <section id="sources">
+    <div class="sec-head">
+      <span class="sec-no">07 / 核验</span>
+      <h2>来源与核验状态</h2>
+    </div>
+    <p class="sec-sub">
+      四六级官方不公开真题全文，本页原句均来自机构整理页面，使用前请先看说明。
+    </p>
+
+    <div class="note" style="margin-bottom:18px">
+      <p><strong>官方状态：</strong>教育部教育考试院与全国大学英语四、六级考试委员会不公开发布四六级真题全文，网上“真题原文”均为机构回忆整理版，无法与官方文本逐字比对。</p>
+      <p><strong>本页核验等级：</strong>七条中文原句均在机构页面可见，标“机构版已见”，属<b>部分核验</b>；参考译文为机构译文或编者通顺化改写，不是官方答案。</p>
+      <p><strong>版本提示：</strong>2017.12 泰山在机构版本中有“山东省中部/西部”两种原文，本页仅取“以……闻名”一句，不受位置表述影响。</p>
+    </div>
+
+    <ul class="src-list">
+      <li>2025.6 袁隆平：<a href="http://mtoutiao.xdf.cn/cet4-6/202605/15203263.html" target="_blank" rel="noopener">2025年6月大学英语四级翻译真题三套全（新东方网）</a></li>
+      <li>2017.12 泰山：<a href="http://mtoutiao.xdf.cn/cet4-6/202511/15020436.html" target="_blank" rel="noopener">2017年12月四级第一套翻译真题解析（新东方网）</a></li>
+      <li>2017.12 黄山：<a href="https://downloads.lazynote.cn/cet4/2017-12-3/%E8%8B%B1%E8%AF%AD%E5%9B%9B%E7%BA%A72017%E5%B9%B412%E6%9C%88%E7%AC%AC3%E5%A5%97%E6%B1%89%E8%AF%91%E8%8B%B1%EF%BC%88%E6%AE%B5%E8%90%BD%E7%BF%BB%E8%AF%91%EF%BC%89%E7%9C%9F%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90.pdf" target="_blank" rel="noopener">2017年12月第3套四级汉译英真题与解析（黄山）</a></li>
+      <li>2020.9 敦煌：<a href="https://m.koolearn.com/cet4/20200908/842809.html" target="_blank" rel="noopener">2020年9月大学英语四级翻译试题及答案：敦煌莫高窟（新东方在线）</a></li>
+      <li>2020.9 竹文化：<a href="https://m.koolearn.com/cet4/20200822/842199.html" target="_blank" rel="noopener">2020年9月大学英语四级翻译试题及答案：竹文化（新东方在线）</a></li>
+      <li>2016.6 潍坊风筝：<a href="http://edu.people.com.cn/n1/2016/0620/c112634-28457849.html" target="_blank" rel="noopener">2016年6月大学英语四级考试翻译题目汇总及解析（人民网教育）</a></li>
+      <li>近三年真题合集：<a href="https://kaoyan.xdf.cn/202612/15532179.html" target="_blank" rel="noopener">近三年英语四级翻译真题盘点（2024.6—2026.6，新东方网）</a></li>
+    </ul>
+
+    <div class="revise">
+      <p><b>参考译文说明：</b>表中英文为参考译文，部分句子在机构译文基础上做了语法通顺化处理，未改变原意。</p>
+      <p><b>延伸阅读：</b>本仓库另有《四级翻译 30 个高频句式》《“越来越”怎么译》《“是……的重要组成部分”怎么译》《“起源于”“追溯到”怎么译》《“位于”“坐落于”“距”怎么译》五个专题，可与本页配合使用。</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>本页为学习整理，非官方出版资料。真题原文请以原卷及官方考试大纲为准。</p>
+  <p><a href="./index.html">伴随状语 · 四六级语法精讲</a> ｜ <a href="./cet4-translation-30-patterns.html">四级翻译 30 个高频句式</a> ｜ <a href="./cet4-translation-more-and-more.html">“越来越”怎么译</a> ｜ <a href="./cet4-translation-important-part.html">“是……的重要组成部分”怎么译</a> ｜ <a href="./cet4-translation-origins.html">“起源于”“追溯到”怎么译</a> ｜ <a href="./cet4-translation-location.html">“位于”“坐落于”“距”怎么译</a></p>
+</footer>
+
+</body>
+</html>
