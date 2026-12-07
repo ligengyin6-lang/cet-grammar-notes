@@ -15,6 +15,7 @@
 | “起源于”“追溯到”专题 | [cet4-translation-origins.html](cet4-translation-origins.html) | originate in/from 与 date back to、be traced back to 的区分，6 种译法、7 条真题原句、时态介词规则与练习题 |
 | “位于”“坐落于”“距”专题 | [cet4-translation-location.html](cet4-translation-location.html) | 7 种译法（be located/situated、lie in/on、方位与距离写法、X kilometers away from）、4 条真题原句、易错清单与练习题 |
 | “被誉为”“被称为”“以……闻名”专题 | [cet4-translation-known-as.html](cet4-translation-known-as.html) | be known as 与 be famous for 的区别、6 种译法、7 条真题原句、称号与冠词规则、易错清单与练习题 |
+| “近年来”“长期以来”“自……以来”专题 | [cet4-translation-since-recently.html](cet4-translation-since-recently.html) | since 与 for 的区别、in recent years、for a long time、since the reform and opening-up，6 条真题原句、时态铁律与练习题 |
 
 ## 网页特点
 
