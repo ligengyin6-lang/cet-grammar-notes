@@ -10,6 +10,7 @@
 |---|---|---|
 | 伴随状语 | [index.html](index.html) | 概念本质、五大形式、with 复合结构、独立主格、从句互转、写作高分句、翻译考点、易错清单、真题式练习 |
 | 翻译 30 个高频句式 | [cet4-translation-30-patterns.html](cet4-translation-30-patterns.html) | 按考频排序的 30 个汉译英句式、真题原句与参考译文、one of + 复数专题、易错清单、来源与真实性核验 |
+| “越来越”专题 | [cet4-translation-more-and-more.html](cet4-translation-more-and-more.html) | 按词性分类的五种译法、8 条真题原句、固定搭配、易错清单、练习题与来源核验 |
 
 ## 网页特点
 
