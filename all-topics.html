@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>四级翻译专题总览 · 分类导航</title>
+<meta name="description" content="大学英语四级翻译专题汇总：30 个高频句式、无主句、起源于、时间状语、越来越、组成部分、被誉为、位置表达与伴随状语，按类别导航，点击直达。">
+<style>
+:root{
+  --ink:#14213d;--ink2:#1d3557;--ink3:#2b4162;
+  --gold:#c8961e;--gold-l:#f0d98a;--teal:#1f8a7a;
+  --paper:#faf8f3;--card:#ffffff;--line:#e7e0d2;--muted:#6f6a5e;
+  --red:#b5232a;--red-l:#fbe9e9;--blue-l:#e8eef8;--green-l:#e3f5ef;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;scroll-padding-top:70px;}
+body{
+  font-family:"Microsoft YaHei","微软雅黑","PingFang SC",-apple-system,BlinkMacSystemFont,sans-serif;
+  background:var(--paper);color:var(--ink);line-height:1.85;-webkit-font-smoothing:antialiased;
+}
+.en{font-family:"Times New Roman",Times,Georgia,serif;}
+a{color:var(--teal);text-decoration:none;}
+a:hover{text-decoration:underline;}
+
+.hero{
+  position:relative;overflow:hidden;color:#f5f2ea;padding:70px 6vw 78px;
+  background:
+    radial-gradient(circle at 84% 16%, rgba(200,150,30,.30), transparent 42%),
+    radial-gradient(circle at 6% 82%, rgba(31,138,122,.26), transparent 46%),
+    linear-gradient(135deg,#101c33 0%,#16233f 44%,#1b2c4c 100%);
+}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background-image:
+    linear-gradient(rgba(255,255,255,.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.045) 1px, transparent 1px);
+  background-size:46px 46px;
+  mask-image:radial-gradient(ellipse at 50% 40%, #000 35%, transparent 82%);
+  -webkit-mask-image:radial-gradient(ellipse at 50% 40%, #000 35%, transparent 82%);
+}
+.hero-inner{position:relative;max-width:1120px;margin:0 auto;}
+.badge-row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px;}
+.badge{
+  font-size:12.5px;letter-spacing:.12em;border:1px solid rgba(240,217,138,.44);
+  color:var(--gold-l);padding:5px 13px;border-radius:100px;background:rgba(200,150,30,.10);
+}
+.badge.solid{background:var(--gold);border-color:var(--gold);color:#241a00;font-weight:700;}
+h1.hero-title{font-size:clamp(30px,5vw,54px);line-height:1.18;font-weight:800;}
+.hero-title .en-sub{
+  display:block;margin-top:12px;font-family:"Times New Roman",Times,serif;
+  font-style:italic;font-weight:400;font-size:clamp(16px,2.2vw,24px);color:#c9d3e6;
+}
+.hero-desc{max-width:780px;margin-top:24px;color:#c3cbdb;font-size:15.5px;line-height:1.9;}
+.hero-desc b{color:var(--gold-l);font-weight:700;}
+.hero-stats{display:flex;gap:38px;flex-wrap:wrap;margin-top:32px;padding-top:24px;border-top:1px solid rgba(255,255,255,.13);}
+.hero-stat .num{font-family:"Times New Roman",Times,serif;font-size:29px;font-weight:700;color:var(--gold-l);line-height:1;}
+.hero-stat .lab{font-size:12.5px;color:#9fabc2;margin-top:7px;letter-spacing:.04em;}
+
+.chip-nav{
+  position:sticky;top:0;z-index:50;background:rgba(250,248,243,.94);
+  backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding:11px 0;
+}
+.chip-track{max-width:1120px;margin:0 auto;padding:0 20px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;}
+.chip-track::-webkit-scrollbar{display:none;}
+.chip{
+  flex:0 0 auto;font-size:13px;color:var(--ink3);padding:6px 14px;border-radius:100px;
+  border:1px solid var(--line);background:#fff;text-decoration:none;white-space:nowrap;transition:.18s;
+}
+.chip:hover{border-color:var(--gold);color:var(--gold);text-decoration:none;}
+
+main{max-width:1120px;margin:0 auto;padding:46px 20px 90px;}
+section{margin-bottom:56px;}
+.cat-head{display:flex;gap:14px;align-items:flex-start;margin-bottom:18px;flex-wrap:wrap;}
+.cat-no{
+  font-family:"Times New Roman",Times,serif;font-size:13px;font-weight:700;color:#fff;
+  background:var(--ink2);padding:3px 10px;border-radius:7px;flex:none;margin-top:5px;letter-spacing:.08em;
+}
+.cat-head h2{font-size:clamp(20px,2.6vw,26px);font-weight:800;color:var(--ink);line-height:1.35;}
+.cat-head .cat-sub{font-size:13.5px;color:var(--muted);margin-top:2px;}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px;min-width:0;}
+.card{
+  position:relative;display:flex;flex-direction:column;gap:8px;min-width:0;
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 22px 18px;
+  color:inherit;text-decoration:none;transition:transform .18s,box-shadow .18s,border-color .18s;
+  overflow-wrap:anywhere;
+}
+.card:hover{transform:translateY(-3px);border-color:var(--gold);box-shadow:0 12px 26px rgba(20,33,61,.09);text-decoration:none;}
+.card .k{font-size:11.5px;font-weight:700;color:var(--gold);letter-spacing:.1em;}
+.card h3{font-size:18px;font-weight:800;color:var(--ink2);line-height:1.45;padding-right:26px;}
+.card .en-t{font-family:"Times New Roman",Times,serif;font-style:italic;font-size:13.5px;color:#7c8aa5;line-height:1.5;}
+.card p{font-size:13.5px;color:var(--muted);line-height:1.75;}
+.card .meta{margin-top:auto;display:flex;gap:7px;flex-wrap:wrap;padding-top:10px;}
+.tag{font-size:11.5px;background:#f4efe3;color:var(--ink3);padding:3px 9px;border-radius:100px;white-space:nowrap;}
+.card .go{position:absolute;top:18px;right:18px;color:var(--gold);font-size:17px;line-height:1;}
+
+.note{background:#fffdf6;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:10px;padding:18px 22px;font-size:14.5px;color:var(--ink3);}
+.note p+p{margin-top:8px;}
+.note strong{color:var(--gold);}
+
+footer{border-top:1px solid var(--line);padding:30px 20px 46px;text-align:center;font-size:13px;color:var(--muted);line-height:1.9;}
+
+@media (max-width:820px){
+  main{padding:32px 16px 70px;}
+  .hero{padding:54px 20px 60px;}
+  .cards{grid-template-columns:1fr;}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="badge-row">
+      <span class="badge solid">CET-4 翻译</span>
+      <span class="badge">专题总览</span>
+      <span class="badge">9 个专题 · 6 类</span>
+    </div>
+    <h1 class="hero-title">
+      四级翻译专题总览
+      <span class="en-sub">CET-4 Translation Topics Library</span>
+    </h1>
+    <p class="hero-desc">
+      按<b>句式结构、时间起源、数量程度、定义评价、位置地理、语法精讲</b>六类归档。
+      点击任意卡片直达对应专题，每页都含真题原句、易错清单与练习题。
+    </p>
+    <div class="hero-stats">
+      <div class="hero-stat"><div class="num">9</div><div class="lab">专题页面</div></div>
+      <div class="hero-stat"><div class="num">6</div><div class="lab">分类目录</div></div>
+      <div class="hero-stat"><div class="num">2013—2026</div><div class="lab">真题覆盖年份</div></div>
+      <div class="hero-stat"><div class="num">9</div><div class="lab">页内练习题组</div></div>
+    </div>
+  </div>
+</header>
+
+<nav class="chip-nav">
+  <div class="chip-track">
+    <a class="chip" href="#sentence">句式结构</a>
+    <a class="chip" href="#time">时间起源</a>
+    <a class="chip" href="#degree">数量程度</a>
+    <a class="chip" href="#define">定义评价</a>
+    <a class="chip" href="#place">位置地理</a>
+    <a class="chip" href="#grammar">语法精讲</a>
+  </div>
+</nav>
+
+<main>
+
+  <!-- 01 句式结构 -->
+  <section id="sentence">
+    <div class="cat-head">
+      <span class="cat-no">01</span>
+      <div>
+        <h2>句式与结构</h2>
+        <div class="cat-sub">先解决“句子怎么搭”，再谈词怎么选。</div>
+      </div>
+    </div>
+    <div class="cards">
+
+      <a class="card" href="./cet4-translation-30-patterns.html">
+        <span class="k">PATTERN BANK</span>
+        <h3>四级翻译 30 个高频句式</h3>
+        <span class="en-t">30 High-Frequency Patterns</span>
+        <p>按考频排序的 30 条句式，附真题原句、出处与参考译文；含 “one of” 专题 6 条原句与易错 6 处。</p>
+        <div class="meta"><span class="tag">30 条句式</span><span class="tag">考频标注</span><span class="tag">one of 专题</span></div>
+        <span class="go">→</span>
+      </a>
+
+      <a class="card" href="./cet4-translation-no-subject.html">
+        <span class="k">SENTENCE CORE</span>
+        <h3>无主句怎么译</h3>
+        <span class="en-t">Sentences Without a Subject</span>
+        <p>三步判断：转被动、用 it、补主语；7 种写法，含 there be 存在句，5 条真题原句与句型速查。</p>
+        <div class="meta"><span class="tag">7 种写法</span><span class="tag">5 条真题</span><span class="tag">there be</span></div>
+        <span class="go">→</span>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- 02 时间起源 -->
+  <section id="time">
+    <div class="cat-head">
+      <span class="cat-no">02</span>
+      <div>
+        <h2>时间与起源</h2>
+        <div class="cat-sub">一旦出现时间状语，整句时态就定了。</div>
+      </div>
+    </div>
+    <div class="cards">
+
+      <a class="card" href="./cet4-translation-origins.html">
+        <span class="k">ORIGIN</span>
+        <h3>“起源于”“追溯到”怎么译</h3>
+        <span class="en-t">Originate In / Date Back To</span>
+        <p>originate in 与 originate from 的区分，date back to、can be traced back to 的被动要求，7 条真题原句。</p>
+        <div class="meta"><span class="tag">6 种译法</span><span class="tag">7 条真题</span><span class="tag">时态介词</span></div>
+        <span class="go">→</span>
+      </a>
+
+      <a class="card" href="./cet4-translation-since-recently.html">
+        <span class="k">TIME ADVERBIAL</span>
+        <h3>“近年来”“长期以来”“自……以来”怎么译</h3>
+        <span class="en-t">In Recent Years / For a Long Time / Since</span>
+        <p>since 接时间点、for 接时间段，主句用现在完成时；6 种写法，覆盖“改革开放以来”高频考法。</p>
+        <div class="meta"><span class="tag">6 种写法</span><span class="tag">6 条真题</span><span class="tag">since / for</span></div>
+        <span class="go">→</span>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- 03 数量程度 -->
+  <section id="degree">
+    <div class="cat-head">
+      <span class="cat-no">03</span>
+      <div>
+        <h2>数量与程度</h2>
+        <div class="cat-sub">“越来越”几乎总出现在段首句或转折句。</div>
+      </div>
+    </div>
+    <div class="cards">
+
+      <a class="card" href="./cet4-translation-more-and-more.html">
+        <span class="k">DEGREE</span>
+        <h3>“越来越”怎么译</h3>
+        <span class="en-t">More and More / Increasingly</span>
+        <p>按“名词、形容词、动词”三条线选结构：more and more、an increasing number of、比较级叠加、increasingly。</p>
+        <div class="meta"><span class="tag">5 种译法</span><span class="tag">8 条真题</span><span class="tag">选择逻辑表</span></div>
+        <span class="go">→</span>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- 04 定义评价 -->
+  <section id="define">
+    <div class="cat-head">
+      <span class="cat-no">04</span>
+      <div>
+        <h2>定义与评价</h2>
+        <div class="cat-sub">文化类段落的“判断句”，as 与 for 是最关键的一步。</div>
+      </div>
+    </div>
+    <div class="cards">
+
+      <a class="card" href="./cet4-translation-important-part.html">
+        <span class="k">DEFINITION</span>
+        <h3>“是……的重要组成部分”怎么译</h3>
+        <span class="en-t">An Important Part Of</span>
+        <p>part、component、constitute 的区别，冠词不能漏；5 条真题原句，其中 4 条都指向传统文化。</p>
+        <div class="meta"><span class="tag">6 种译法</span><span class="tag">5 条真题</span><span class="tag">冠词规则</span></div>
+        <span class="go">→</span>
+      </a>
+
+      <a class="card" href="./cet4-translation-known-as.html">
+        <span class="k">EVALUATION</span>
+        <h3>“被誉为”“被称为”“以……闻名”怎么译</h3>
+        <span class="en-t">Known As vs. Famous For</span>
+        <p>一句话规则：as 接称号、for 接特征。6 种译法与固定称号速记，7 条真题原句。</p>
+        <div class="meta"><span class="tag">6 种译法</span><span class="tag">7 条真题</span><span class="tag">as / for</span></div>
+        <span class="go">→</span>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- 05 位置地理 -->
+  <section id="place">
+    <div class="cat-head">
+      <span class="cat-no">05</span>
+      <div>
+        <h2>位置与地理</h2>
+        <div class="cat-sub">地理名胜段落的开场句：位置、方位、距离。</div>
+      </div>
+    </div>
+    <div class="cards">
+
+      <a class="card" href="./cet4-translation-location.html">
+        <span class="k">LOCATION</span>
+        <h3>“位于”“坐落于”“距”怎么译</h3>
+        <span class="en-t">Located In / Situated In / Kilometers Away From</span>
+        <p>be located、be situated、lie in、方位短语与距离句式，7 种写法；2021.12 都江堰一句同时考两个结构。</p>
+        <div class="meta"><span class="tag">7 种译法</span><span class="tag">4 条真题</span><span class="tag">lie in</span></div>
+        <span class="go">→</span>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- 06 语法精讲 -->
+  <section id="grammar">
+    <div class="cat-head">
+      <span class="cat-no">06</span>
+      <div>
+        <h2>语法精讲</h2>
+        <div class="cat-sub">翻译之外的语法底座，解决长句与状语问题。</div>
+      </div>
+    </div>
+    <div class="cards">
+
+      <a class="card" href="./index.html">
+        <span class="k">GRAMMAR</span>
+        <h3>伴随状语 · 四六级语法精讲</h3>
+        <span class="en-t">Participial Adverbial</span>
+        <p>伴随状语的结构、位置与逻辑主语，配套例句与练习，是长句合并与润色的基础。</p>
+        <div class="meta"><span class="tag">语法专题</span><span class="tag">逻辑主语</span><span class="tag">长句处理</span></div>
+        <span class="go">→</span>
+      </a>
+
+    </div>
+  </section>
+
+  <div class="note">
+    <p><strong>使用建议：</strong>先看《30 个高频句式》建立整体框架，再按自己薄弱的类别（时间、定义、位置）逐页精读，最后用每页的练习题自测。</p>
+    <p><strong>核验说明：</strong>各专题页的真题原文均来自机构整理，页面内已标注“机构版已见”或“存疑”，参考译文不是官方答案。</p>
+  </div>
+
+</main>
+
+<footer>
+  <p>本页为学习整理，非官方出版资料。真题原文请以原卷及官方考试大纲为准。</p>
+  <p>四级翻译 8 个专题 + 语法精讲 1 篇，共 9 个页面。</p>
+</footer>
+
+</body>
+</html>
