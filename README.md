@@ -19,6 +19,7 @@
 | “近年来”“长期以来”“自……以来”专题 | [cet4-translation-since-recently.html](cet4-translation-since-recently.html) | since 与 for 的区别、in recent years、for a long time、since the reform and opening-up，6 条真题原句、时态铁律与练习题 |
 | 无主句专题 | [cet4-translation-no-subject.html](cet4-translation-no-subject.html) | 补主语、转被动、It is said that 形式主语、there be 存在句、名词化重组五种路径，7 种写法、5 条真题原句、句型速查与练习题 |
 | “由于”“因为”专题 | [cet4-translation-because.html](cet4-translation-because.html) | because of 接名词与 because 接句子的区分、due to、as、since、for 的位置限制，6 种结构、4 条真题原句、易错 6 条与练习题 |
+| “随着”专题 | [cet4-translation-with.html](cet4-translation-with.html) | with 接名词与 as 接句子的判断、development/improvement 名词化速查、along with、with 复合结构，4 种结构、4 条真题原句与练习题 |
 
 ## 网页特点
 

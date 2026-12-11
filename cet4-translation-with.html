@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>“随着”怎么译 · 四级翻译考点与真题</title>
+<meta name="description" content="大学英语四级翻译“随着”考点：with 接名词与 as 接句子的区分、名词化处理、along with、with 复合结构，附历年真题原句、易错清单与练习题。">
+<style>
+:root{
+  --ink:#14213d;--ink2:#1d3557;--ink3:#2b4162;
+  --gold:#c8961e;--gold-l:#f0d98a;--teal:#1f8a7a;
+  --paper:#faf8f3;--card:#ffffff;--line:#e7e0d2;--muted:#6f6a5e;
+  --red:#b5232a;--red-l:#fbe9e9;--blue-l:#e8eef8;--green-l:#e3f5ef;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;scroll-padding-top:64px;}
+body{
+  font-family:"Microsoft YaHei","微软雅黑","PingFang SC",-apple-system,BlinkMacSystemFont,sans-serif;
+  background:var(--paper);color:var(--ink);line-height:1.85;-webkit-font-smoothing:antialiased;
+}
+.en{font-family:"Times New Roman",Times,Georgia,serif;}
+a{color:var(--teal);text-decoration:none;}
+a:hover{text-decoration:underline;}
+
+.hero{
+  position:relative;overflow:hidden;color:#f5f2ea;padding:68px 6vw 76px;
+  background:
+    radial-gradient(circle at 84% 16%, rgba(200,150,30,.30), transparent 42%),
+    radial-gradient(circle at 6% 82%, rgba(31,138,122,.26), transparent 46%),
+    linear-gradient(135deg,#101c33 0%,#16233f 44%,#1b2c4c 100%);
+}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background-image:
+    linear-gradient(rgba(255,255,255,.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.045) 1px, transparent 1px);
+  background-size:46px 46px;
+  mask-image:radial-gradient(ellipse at 50% 40%, #000 35%, transparent 82%);
+  -webkit-mask-image:radial-gradient(ellipse at 50% 40%, #000 35%, transparent 82%);
+}
+.hero-inner{position:relative;max-width:1120px;margin:0 auto;}
+.badge-row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px;}
+.badge{
+  font-size:12.5px;letter-spacing:.12em;border:1px solid rgba(240,217,138,.44);
+  color:var(--gold-l);padding:5px 13px;border-radius:100px;background:rgba(200,150,30,.10);
+}
+.badge.solid{background:var(--gold);border-color:var(--gold);color:#241a00;font-weight:700;}
+h1.hero-title{font-size:clamp(28px,4.6vw,50px);line-height:1.2;font-weight:800;}
+.hero-title .en-sub{
+  display:block;margin-top:12px;font-family:"Times New Roman",Times,serif;
+  font-style:italic;font-weight:400;font-size:clamp(16px,2.2vw,24px);color:#c9d3e6;
+}
+.hero-desc{max-width:780px;margin-top:24px;color:#c3cbdb;font-size:15.5px;line-height:1.9;}
+.hero-desc b{color:var(--gold-l);font-weight:700;}
+.hero-stats{display:flex;gap:38px;flex-wrap:wrap;margin-top:32px;padding-top:24px;border-top:1px solid rgba(255,255,255,.13);}
+.hero-stat .num{font-family:"Times New Roman",Times,serif;font-size:29px;font-weight:700;color:var(--gold-l);line-height:1;}
+.hero-stat .lab{font-size:12.5px;color:#9fabc2;margin-top:7px;letter-spacing:.04em;}
+
+.chip-nav{
+  position:sticky;top:0;z-index:50;background:rgba(250,248,243,.94);
+  backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding:11px 0;
+}
+.chip-track{max-width:1120px;margin:0 auto;padding:0 20px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;}
+.chip-track::-webkit-scrollbar{display:none;}
+.chip{
+  flex:0 0 auto;font-size:13px;color:var(--ink3);padding:6px 14px;border-radius:100px;
+  border:1px solid var(--line);background:#fff;text-decoration:none;white-space:nowrap;transition:.18s;
+}
+.chip:hover{border-color:var(--gold);color:var(--gold);text-decoration:none;}
+
+main{max-width:1120px;margin:0 auto;padding:44px 20px 90px;}
+section{margin-bottom:62px;}
+.sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:10px;flex-wrap:wrap;}
+.sec-no{font-family:"Times New Roman",Times,serif;font-size:15px;font-weight:700;color:var(--gold);letter-spacing:.1em;}
+h2{font-size:clamp(22px,3vw,30px);font-weight:800;line-height:1.3;}
+.sec-sub{color:var(--muted);font-size:14.5px;max-width:830px;margin-bottom:24px;}
+.sec-sub b{color:var(--ink2);}
+
+.note{background:#fffdf6;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:10px;padding:18px 22px;font-size:14.5px;color:var(--ink3);}
+.note p+p{margin-top:8px;}
+.note strong{color:var(--gold);}
+
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:#fff;max-width:100%;}
+table{width:100%;border-collapse:collapse;min-width:800px;}
+th,td{text-align:left;padding:14px 16px;vertical-align:top;border-bottom:1px solid var(--line);font-size:14px;line-height:1.75;}
+th{background:#f4efe3;color:var(--ink2);font-size:13px;font-weight:700;white-space:nowrap;}
+tbody tr:last-child td{border-bottom:none;}
+tbody tr:hover{background:#fbf9f3;}
+td.term{font-weight:700;color:var(--ink2);white-space:nowrap;}
+td .en{color:var(--teal);font-size:14.5px;}
+.verify{font-size:12px;font-weight:700;padding:1px 8px;border-radius:100px;white-space:nowrap;}
+.verify.ok{background:var(--green-l);color:#146b5c;}
+.verify.warn{background:var(--red-l);color:var(--red);}
+
+.formula-box{
+  background:linear-gradient(135deg,#101c33,#1b2c4c);color:#f5f2ea;border-radius:14px;
+  padding:28px 30px;margin-bottom:24px;position:relative;overflow:hidden;
+}
+.formula-box::after{
+  content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;
+  background:radial-gradient(circle,rgba(200,150,30,.28),transparent 70%);
+}
+.formula-box .fx{font-family:"Times New Roman",Times,serif;font-size:clamp(18px,3vw,26px);font-weight:700;color:var(--gold-l);line-height:1.5;}
+.formula-box .fx-sub{margin-top:10px;color:#b9c4d8;font-size:14px;}
+
+.methods{display:grid;grid-template-columns:1fr 1fr;gap:16px;min-width:0;}
+.method{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px 22px;
+  display:flex;flex-direction:column;gap:10px;min-width:0;overflow-wrap:anywhere;
+}
+.m-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
+.m-no{
+  font-family:"Times New Roman",Times,serif;font-size:13px;font-weight:700;color:#fff;
+  background:var(--ink2);min-width:26px;height:26px;border-radius:7px;
+  display:inline-flex;align-items:center;justify-content:center;flex:none;
+}
+.m-title{font-size:16px;font-weight:700;color:var(--ink2);}
+.m-use{font-size:13px;color:var(--muted);}
+.m-box{background:var(--blue-l);border-radius:8px;padding:10px 14px;font-size:15px;color:var(--ink2);line-height:1.7;}
+.m-box .en{font-size:15.5px;}
+.m-eg{font-size:14px;line-height:1.8;}
+.m-eg .cn{color:var(--ink);}
+.m-eg .tr{color:var(--teal);}
+.m-eg .tr .en{font-size:14.5px;}
+.m-tip{font-size:13px;color:#8a6512;background:#fdf3d6;border-radius:8px;padding:8px 12px;}
+
+.err-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;min-width:0;}
+.err{background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px 18px;font-size:14px;min-width:0;overflow-wrap:anywhere;}
+.err .bad{color:var(--red);font-weight:700;}
+.err .good{color:var(--teal);font-weight:700;}
+.err p+p{margin-top:6px;}
+.err .why{color:var(--muted);font-size:13px;}
+
+.practice{display:flex;flex-direction:column;gap:12px;}
+.q{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;}
+.q summary{cursor:pointer;list-style:none;padding:15px 18px;display:flex;gap:12px;align-items:flex-start;font-size:14.5px;}
+.q summary::-webkit-details-marker{display:none;}
+.q summary::after{content:"+";margin-left:auto;color:var(--gold);font-weight:700;flex:none;}
+.q[open] summary::after{content:"−";}
+.q .q-no{font-family:"Times New Roman",Times,serif;font-weight:700;color:var(--gold);flex:none;}
+.q .ans{border-top:1px dashed var(--line);padding:14px 18px;background:#fbf9f3;font-size:14px;line-height:1.85;}
+.q .ans .en{color:var(--teal);font-size:14.5px;}
+.q .ans .pt{color:var(--muted);font-size:13px;margin-top:6px;}
+
+.src-list{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px 24px;}
+.src-list li{list-style:none;font-size:14px;padding:9px 0;border-bottom:1px dashed var(--line);overflow-wrap:anywhere;}
+.src-list li:last-child{border-bottom:none;}
+.revise{margin-top:16px;font-size:13.5px;color:var(--muted);line-height:1.9;}
+.revise b{color:var(--ink2);}
+
+footer{border-top:1px solid var(--line);padding:30px 20px 46px;text-align:center;font-size:13px;color:var(--muted);line-height:1.9;}
+
+@media (max-width:820px){
+  .methods{grid-template-columns:1fr;}
+  .err-grid{grid-template-columns:1fr;}
+  main{padding:32px 16px 70px;}
+  .hero{padding:54px 20px 60px;}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="badge-row">
+      <span class="badge solid">CET-4 翻译</span>
+      <span class="badge">考点专题</span>
+      <span class="badge">附 2018—2023 真题</span>
+    </div>
+    <h1 class="hero-title">
+      “随着”怎么译
+      <span class="en-sub">With + Noun, As + Clause</span>
+    </h1>
+    <p class="hero-desc">
+      只看一件事：后面是名词还是句子。<b>名词化用 with，完整主谓用 as</b>。
+      本页给出 <b>4 种结构</b>、<b>4 条真题原句</b>、名词化速查、易错清单与练习题。
+    </p>
+    <div class="hero-stats">
+      <div class="hero-stat"><div class="num">4</div><div class="lab">核心结构</div></div>
+      <div class="hero-stat"><div class="num">4</div><div class="lab">真题原句</div></div>
+      <div class="hero-stat"><div class="num">2018—2023</div><div class="lab">真题覆盖年份</div></div>
+      <div class="hero-stat"><div class="num">6</div><div class="lab">高频扣分点</div></div>
+    </div>
+  </div>
+</header>
+
+<nav class="chip-nav">
+  <div class="chip-track">
+    <a class="chip" href="#split">判断方法</a>
+    <a class="chip" href="#methods">四种结构</a>
+    <a class="chip" href="#real">真题原句</a>
+    <a class="chip" href="#nouns">名词化速查</a>
+    <a class="chip" href="#errors">易错清单</a>
+    <a class="chip" href="#practice">练一练</a>
+    <a class="chip" href="#sources">来源与核验</a>
+  </div>
+</nav>
+
+<main>
+
+  <!-- 判断方法 -->
+  <section id="split">
+    <div class="sec-head">
+      <span class="sec-no">01 / 判断</span>
+      <h2>先看后面是名词还是句子</h2>
+    </div>
+    <p class="sec-sub">
+      “随着”在真题里几乎只有两条路：把动词变成名词用 <b>with</b>，或者保留主谓用 <b>as</b>。判断错了整句结构就崩。
+    </p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>“随着”后面</th>
+            <th>译法</th>
+            <th>例句</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="term">可以名词化的内容</td>
+            <td class="en">with + 名词短语</td>
+            <td class="en">With the improvement of living conditions, more young couples live apart from their parents.</td>
+          </tr>
+          <tr>
+            <td class="term">完整主谓句（两个并列）</td>
+            <td class="en">as + 从句</td>
+            <td class="en">As the economy develops and the living standard improves, more Chinese can travel by air.</td>
+          </tr>
+          <tr>
+            <td class="term">伴随某物一同出现</td>
+            <td class="en">along with + 名词</td>
+            <td class="en">Along with the growth of cities, traffic problems have appeared.</td>
+          </tr>
+          <tr>
+            <td class="term">名词 + 正在发生的动作</td>
+            <td class="en">with + 名词 + 现在分词</td>
+            <td class="en">With the economy growing rapidly, people's income has risen.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="note" style="margin-top:18px">
+      <p><strong>一句话判断：</strong>能不能把“随着”后面改成“×× 的 ××”（发展、改善、提高这类名词）？<b>能就用 with，不能（出现“越来越”“人们”等主谓结构）就用 as 从句</b>。</p>
+    </div>
+  </section>
+
+  <!-- 四种结构 -->
+  <section id="methods">
+    <div class="sec-head">
+      <span class="sec-no">02 / 结构</span>
+      <h2>四种结构，逐条对照</h2>
+    </div>
+    <p class="sec-sub">前两种覆盖几乎所有真题，后两种是补充手段。</p>
+
+    <div class="methods">
+
+      <article class="method">
+        <div class="m-head"><span class="m-no">1</span><span class="m-title">with + 名词短语</span></div>
+        <p class="m-use">最常用，把“发展、改善、提高”变成名词。</p>
+        <div class="m-box en">With the improvement of living conditions, more and more young couples choose to live apart from their parents.</div>
+        <p class="m-eg">
+          <span class="cn">随着住房条件的改善，越来越多年轻夫妇选择与父母分开住。</span><br>
+          <span class="tr en">With the improvement of living conditions, more and more young couples choose to live apart from their parents.</span>
+        </p>
+        <p class="m-tip">禁区：With the living conditions improve（with 后接名词，不接句子）。</p>
+      </article>
+
+      <article class="method">
+        <div class="m-head"><span class="m-no">2</span><span class="m-title">as + 从句</span></div>
+        <p class="m-use">后面是完整主谓结构时用，常出现两个并列从句。</p>
+        <div class="m-box en">Nowadays, as the economy develops and the living standard improves, more Chinese are able to travel by air.</div>
+        <p class="m-eg">
+          <span class="cn">如今随着经济的发展和生活水平的提高，越来越多的中国人能乘飞机出行。</span><br>
+          <span class="tr en">Nowadays, as the economy develops and the living standard improves, an increasing number of Chinese are able to travel by air.</span>
+        </p>
+        <p class="m-tip">禁区：As the improvement of living conditions（as 后接句子，名词短语要用 with）。</p>
+      </article>
+
+      <article class="method">
+        <div class="m-head"><span class="m-no">3</span><span class="m-title">along with + 名词</span></div>
+        <p class="m-use">强调“与……一同”，比 with 更突出同步性。</p>
+        <div class="m-box en">Along with the growth of cities, traffic problems have appeared.</div>
+        <p class="m-eg">
+          <span class="cn">随着城市的发展，交通问题也出现了。</span><br>
+          <span class="tr en">Along with the growth of cities, traffic problems have appeared.</span>
+        </p>
+        <p class="m-tip">禁区：along with 后同样只接名词，不能接句子。</p>
+      </article>
+
+      <article class="method">
+        <div class="m-head"><span class="m-no">4</span><span class="m-title">with + 名词 + 现在分词</span></div>
+        <p class="m-use">强调两个动作同时进行，with 复合结构。</p>
+        <div class="m-box en">With the economy growing rapidly, people's income has risen.</div>
+        <p class="m-eg">
+          <span class="cn">随着经济快速增长，人们的收入提高了。</span><br>
+          <span class="tr en">With the economy growing rapidly, people's income has risen.</span>
+        </p>
+        <p class="m-tip">禁区：with the economy grow（用现在分词 growing，不用原形）。</p>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- 真题 -->
+  <section id="real">
+    <div class="sec-head">
+      <span class="sec-no">03 / 真题</span>
+      <h2>历年真题里的原句</h2>
+    </div>
+    <p class="sec-sub">
+      “随着……的发展、提高、改善”几乎固定写成 <span class="en">With the development / improvement of...</span>；“随着”带两个完整主谓时才用 as。
+    </p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>场次</th>
+            <th>真题中文原句（节选）</th>
+            <th>落点</th>
+            <th>参考译文</th>
+            <th>核验</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="term">2018.6<br>飞机</td>
+            <td>如今随着经济的发展和生活水平的提高，越来越多的中国人包括许多农民和外出务工人员都能乘飞机出行。</td>
+            <td class="en">as + 两个从句</td>
+            <td class="en">Nowadays, as the economy develops and the living standard improves, an increasing number of Chinese, including farmers and migrant workers, are able to travel by air.</td>
+            <td><span class="verify ok">机构版已见</span></td>
+          </tr>
+          <tr>
+            <td class="term">2019.12<br>家庭观念</td>
+            <td>随着住房条件的改善，越来越多年轻夫妇选择与父母分开住。</td>
+            <td class="en">with + 名词</td>
+            <td class="en">With the improvement of living conditions, more and more young couples choose to live apart from their parents.</td>
+            <td><span class="verify ok">机构版已见</span></td>
+          </tr>
+          <tr>
+            <td class="term">2023.6<br>第2套</td>
+            <td>随着中国经济的快速发展和人民生活水平的稳步提高，越来越多的人渴望接受高等教育。</td>
+            <td class="en">with + 并列名词短语</td>
+            <td class="en">With the rapid development of China's economy and the steady improvement of people's living standards, more and more people are eager to receive higher education.</td>
+            <td><span class="verify ok">机构版已见</span></td>
+          </tr>
+          <tr>
+            <td class="term">2023.12<br>第1套</td>
+            <td>随着生活水平的提高，人们对食物的要求也越来越高。</td>
+            <td class="en">with + 名词</td>
+            <td class="en">With the improvement of living conditions, people have higher demand for food.</td>
+            <td><span class="verify ok">机构版已见</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="note" style="margin-top:18px">
+      <p><strong>命题规律：</strong>“随着”常与“越来越”同段出现，构成“背景 + 变化”的标准结构。看到“随着……越来越……”，第一反应就是 <span class="en">With the ... of ..., more and more ...</span>。</p>
+    </div>
+  </section>
+
+  <!-- 名词化速查 -->
+  <section id="nouns">
+    <div class="sec-head">
+      <span class="sec-no">04 / 速查</span>
+      <h2>把动词变成名词</h2>
+    </div>
+    <p class="sec-sub">with 结构的关键一步，就是这些高频转换。</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>中文</th>
+            <th>名词形式</th>
+            <th>搭配示例</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td class="term">发展</td><td class="en">development</td><td class="en">with the development of the economy</td></tr>
+          <tr><td class="term">改善、提高</td><td class="en">improvement</td><td class="en">with the improvement of living standards</td></tr>
+          <tr><td class="term">增长、上升</td><td class="en">growth / rise</td><td class="en">with the rise of people's income</td></tr>
+          <tr><td class="term">普及</td><td class="en">popularity</td><td class="en">with the popularity of the Internet</td></tr>
+          <tr><td class="term">生活水平提高</td><td class="en">the improvement of living standards</td><td class="en">with the improvement of living standards</td></tr>
+          <tr><td class="term">城市化</td><td class="en">urbanization</td><td class="en">with the progress of urbanization</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 易错 -->
+  <section id="errors">
+    <div class="sec-head">
+      <span class="sec-no">05 / 纠错</span>
+      <h2>六个高频错误</h2>
+    </div>
+    <p class="sec-sub">核心错法只有一个：with 后面接了句子。</p>
+
+    <div class="err-grid">
+      <div class="err">
+        <p class="bad">✗ With the economy develops, people live better.</p>
+        <p class="good">✓ With the development of the economy, people live better.</p>
+        <p class="why">with 后接名词短语，动词要名词化。</p>
+      </div>
+      <div class="err">
+        <p class="bad">✗ with the improvement of living condition</p>
+        <p class="good">✓ with the improvement of living conditions</p>
+        <p class="why">conditions 表示“条件、状况”时用复数。</p>
+      </div>
+      <div class="err">
+        <p class="bad">✗ with the develop of economy</p>
+        <p class="good">✓ with the development of the economy</p>
+        <p class="why">develop 是动词，名词是 development，且 economy 前加 the。</p>
+      </div>
+      <div class="err">
+        <p class="bad">✗ As the improvement of living conditions, ...</p>
+        <p class="good">✓ With the improvement of living conditions, ...</p>
+        <p class="why">as 后接句子；名词短语要用 with。</p>
+      </div>
+      <div class="err">
+        <p class="bad">✗ Following the development of the economy, ...</p>
+        <p class="good">✓ With the development of the economy, ...</p>
+        <p class="why">“随着”不译作 following。</p>
+      </div>
+      <div class="err">
+        <p class="bad">✗ As living standards improved, people have more choices.</p>
+        <p class="good">✓ As living standards improve, people have more choices.</p>
+        <p class="why">描述当前一般状况，as 从句与主句时态要一致。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 练习 -->
+  <section id="practice">
+    <div class="sec-head">
+      <span class="sec-no">06 / 练习</span>
+      <h2>四道题，先译再看答案</h2>
+    </div>
+    <p class="sec-sub">答案不唯一，重点检查 with 与 as 的选择。</p>
+
+    <div class="practice">
+      <details class="q">
+        <summary><span class="q-no">01</span><span>随着互联网的普及，人们的生活方式发生了巨大变化。</span></summary>
+        <div class="ans">
+          <p class="en">With the popularity of the Internet, people's way of life has changed greatly.</p>
+          <p class="pt">要点：名词短语用 with；“普及”名词化为 popularity。</p>
+        </div>
+      </details>
+
+      <details class="q">
+        <summary><span class="q-no">02</span><span>随着经济不断发展，人们的生活水平不断提高。</span></summary>
+        <div class="ans">
+          <p class="en">As the economy keeps developing, people's living standards keep improving. / With the continuous development of the economy, people's living standards have kept improving.</p>
+          <p class="pt">要点：两个完整主谓可用 as；名词化后用 with 更简洁。</p>
+        </div>
+      </details>
+
+      <details class="q">
+        <summary><span class="q-no">03</span><span>随着城市化的推进，越来越多的农村人口进入城市。</span></summary>
+        <div class="ans">
+          <p class="en">With the progress of urbanization, more and more rural people are moving into cities.</p>
+          <p class="pt">要点：with + the progress of urbanization；“越来越”配 more and more。</p>
+        </div>
+      </details>
+
+      <details class="q">
+        <summary><span class="q-no">04</span><span>随着科技快速发展，智能手机已经成为生活的一部分。</span></summary>
+        <div class="ans">
+          <p class="en">With technology developing rapidly, smartphones have become part of daily life.</p>
+          <p class="pt">要点：with + 名词 + 现在分词，强调同步进行。</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- 来源 -->
+  <section id="sources">
+    <div class="sec-head">
+      <span class="sec-no">07 / 核验</span>
+      <h2>来源与核验状态</h2>
+    </div>
+    <p class="sec-sub">
+      四六级官方不公开真题全文，本页原句均来自机构整理页面，使用前请先看说明。
+    </p>
+
+    <div class="note" style="margin-bottom:18px">
+      <p><strong>官方状态：</strong>教育部教育考试院与全国大学英语四、六级考试委员会不公开发布四六级真题全文，网上“真题原文”均为机构回忆整理版，无法与官方文本逐字比对。</p>
+      <p><strong>本页核验等级：</strong>四条中文原句均在机构页面可见，标“机构版已见”，属<b>部分核验</b>；参考译文为机构译文或编者通顺化改写，不是官方答案。</p>
+      <p><strong>已剔除：</strong>检索中出现的“随着世界人口越来越密集，空气污染……”一条为 2021.12 新东方练习题，非真题，未收入本页。</p>
+    </div>
+
+    <ul class="src-list">
+      <li>2018.6 飞机篇：<a href="https://cet4.koolearn.com/20180702/823984.html" target="_blank" rel="noopener">2018年6月英语四级翻译真题：飞机（新东方在线）</a></li>
+      <li>2019.12 家庭观念：<a href="https://cet4-6.xdf.cn/201912/11010186.html" target="_blank" rel="noopener">2019年12月英语四级翻译真题答案三套（新东方网）</a></li>
+      <li>2019.12 译文参考：<a href="https://m.hujiang.com/en/p1292533/" target="_blank" rel="noopener">2019年12月英语四级翻译答案：家庭观念（沪江网校）</a></li>
+      <li>2023.12 第1套：<a href="https://cet4-6.xdf.cn/202312/13552894.html" target="_blank" rel="noopener">2023年12月英语四级翻译试题及答案 第一套（新东方网）</a></li>
+      <li>2023.6 第2套：<a href="https://downloads.lazynote.cn/cet4/2023-06-2/%E8%8B%B1%E8%AF%AD%E5%9B%9B%E7%BA%A72023%E5%B9%B46%E6%9C%88%E7%AC%AC2%E5%A5%97%E6%B1%89%E8%AF%91%E8%8B%B1%EF%BC%88%E6%AE%B5%E8%90%BD%E7%BF%BB%E8%AF%91%EF%BC%89%E7%9C%9F%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90.pdf" target="_blank" rel="noopener">2023年6月第2套四级汉译英真题与解析（高等教育）</a></li>
+    </ul>
+
+    <div class="revise">
+      <p><b>参考译文说明：</b>表中英文为参考译文，部分句子在机构译文基础上做了语法通顺化处理，未改变原意。</p>
+      <p><b>延伸阅读：</b>本仓库另有《四级翻译 30 个高频句式》《“越来越”怎么译》《“是……的重要组成部分”怎么译》《“起源于”“追溯到”怎么译》《“位于”“坐落于”“距”怎么译》《“被誉为”“被称为”“以……闻名”怎么译》《“近年来”“长期以来”“自……以来”怎么译》《无主句怎么译》《“由于”“因为”怎么译》九个专题，可与本页配合使用。</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>本页为学习整理，非官方出版资料。真题原文请以原卷及官方考试大纲为准。</p>
+  <p><a href="./all-topics.html">全部专题 · 分类导航</a> ｜ <a href="./index.html">伴随状语 · 四六级语法精讲</a> ｜ <a href="./cet4-translation-because.html">“由于”“因为”怎么译</a> ｜ <a href="./cet4-translation-no-subject.html">无主句怎么译</a> ｜ <a href="./cet4-translation-since-recently.html">“近年来”“长期以来”“自……以来”怎么译</a> ｜ <a href="./cet4-translation-more-and-more.html">“越来越”怎么译</a> ｜ <a href="./cet4-translation-known-as.html">“被誉为”“被称为”“以……闻名”怎么译</a> ｜ <a href="./cet4-translation-location.html">“位于”“坐落于”“距”怎么译</a> ｜ <a href="./cet4-translation-origins.html">“起源于”“追溯到”怎么译</a> ｜ <a href="./cet4-translation-important-part.html">“是……的重要组成部分”怎么译</a> ｜ <a href="./cet4-translation-30-patterns.html">四级翻译 30 个高频句式</a></p>
+</footer>
+
+</body>
+</html>
