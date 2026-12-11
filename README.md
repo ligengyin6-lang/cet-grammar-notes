@@ -21,6 +21,7 @@
 | “由于”“因为”专题 | [cet4-translation-because.html](cet4-translation-because.html) | because of 接名词与 because 接句子的区分、due to、as、since、for 的位置限制，6 种结构、4 条真题原句、易错 6 条与练习题 |
 | “随着”专题 | [cet4-translation-with.html](cet4-translation-with.html) | with 接名词与 as 接句子的判断、development/improvement 名词化速查、along with、with 复合结构，4 种结构、4 条真题原句与练习题 |
 | “高度重视”“注重”专题 | [cet4-translation-attach-importance.html](cet4-translation-attach-importance.html) | attach great importance to 与 place importance on 的介词搭配、pay attention to、lay emphasis on、value、give priority to，6 种译法、真题原句与练习题 |
+| “采取措施”专题 | [cet4-translation-measures.html](cet4-translation-measures.html) | take measures 与 adopt measures、a series of / various / effective measures、take measures to do、被动式与成效句，6 种写法、3 行真题原句与练习题 |
 
 ## 网页特点
 
