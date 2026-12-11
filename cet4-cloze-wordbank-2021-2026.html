@@ -111,6 +111,8 @@ main{max-width:1120px;margin:0 auto;padding:38px 20px 80px;}
 .w .tline{display:flex;align-items:baseline;gap:6px;min-width:0;}
 .w .l{font-family:"Times New Roman",Times,serif;font-weight:700;color:var(--gold);font-size:13px;flex:none;}
 .w .t{font-family:"Times New Roman",Times,serif;font-size:15.5px;color:var(--ink3);overflow-wrap:anywhere;}
+.w .ext{margin-left:auto;font-size:10.5px;line-height:1;color:#9aa8c0;flex:none;}
+.w:hover .ext{color:var(--teal);}
 .w .d{
   display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
   margin-top:2px;font-size:11.5px;line-height:1.5;color:#5b6b85;
@@ -174,7 +176,7 @@ main{max-width:1120px;margin:0 auto;padding:38px 20px 80px;}
   <div class="foot-inner">
     <p><strong>整理说明：</strong>词库取自 <a href="https://english-exam.lazynote.cn/cet4/" target="_blank" rel="noopener">懒笔记·四级真题</a>各套试卷“Part Ⅲ Section A 完形填空（选词填空）”卷面词库，整理日期 2026-12-11。</p>
     <p><strong>共用说明：</strong>2022 年 6 月第 3 套、2022 年 9 月第 2/3 套、2023 年 3 月第 2/3 套的该部分与同考期第 1 套共用同一文章与词库，故不重复列出，仅在对应卡片标注。</p>
-    <p><strong>统计口径：</strong>39 套真题对应 34 组独立词库，每组 15 个选项，共 510 个词选项（去重 462 个单词，全部配释义）；仅收录选项与释义，不含题目答案与解析。点击任一单词可在新标签打开该套卷 Part Ⅲ Section A 解析页（词库词义、答案与逐空说明），点击卡片右上角“原卷”查看原卷排版。</p>
+    <p><strong>统计口径：</strong>39 套真题对应 34 组独立词库，每组 15 个选项，共 510 个词选项（去重 462 个单词，全部配释义）；仅收录选项与释义，不含题目答案与解析。点击任一单词即在本页跳转到该套卷 Part Ⅲ Section A 解析页（词库词义、答案与逐空说明），按浏览器“返回”可回到本页；点击卡片右上角“原卷”查看原卷排版。</p>
     <p><strong>释义来源：</strong>中文释义取自《大学英语四、六级考试大纲》词汇表（CET4 / CET6 词表，经开源项目 mahavivo/english-wordlists 整理）；动名词、过去分词、复数、副词等变形按词形标注对应原形；词表未单列的 41 个派生词按词根含义人工补充。释义为该词常用义项，做题时请结合上下文判断。</p>
     <p><strong>相关页面：</strong><a href="./all-topics.html">全部专题 · 分类导航</a> ｜ <a href="./cet4-translation-30-patterns.html">四级翻译 30 个高频句式</a> ｜ <a href="./index.html">伴随状语 · 四六级语法精讲</a></p>
   </div>
@@ -210,8 +212,8 @@ function cardHTML(g){
   const srcUrl = `https://english-exam.lazynote.cn/cet4/sections/${g.src}/part3-section-a/#wordbank`;
   const words = g.words.map((w,i) => {
     const d = g.defs[i] || '';
-    return `<a class="w" href="${srcUrl}" target="_blank" rel="noopener" title="${esc(w)}：${esc(d)} — 点击查看该套卷解析">
-      <span class="tline"><span class="l">${LETTERS[i]})</span><span class="t">${hl(w)}</span></span>
+    return `<a class="w" href="${srcUrl}" title="${esc(w)}：${esc(d)} — 点击查看该套卷解析">
+      <span class="tline"><span class="l">${LETTERS[i]})</span><span class="t">${hl(w)}</span><span class="ext">↗</span></span>
       <span class="d">${hl(d)}</span>
     </a>`;
   }).join('');
