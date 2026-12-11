@@ -8,7 +8,7 @@
 
 | 专题 | 文件 | 核心内容 |
 |---|---|---|
-| 全部专题（分类导航） | [all-topics.html](all-topics.html) | 9 个页面按六类归档：句式结构、时间起源、数量程度、定义评价、位置地理、语法精讲，点击卡片直达对应专题 |
+| 全部专题（分类导航） | [all-topics.html](all-topics.html) | 18 个页面按七类归档：句式结构、时间起源、数量程度、定义评价、位置地理、语法精讲、阅读词库，点击卡片直达对应专题 |
 | 伴随状语 | [index.html](index.html) | 概念本质、五大形式、with 复合结构、独立主格、从句互转、写作高分句、翻译考点、易错清单、真题式练习 |
 | 翻译 30 个高频句式 | [cet4-translation-30-patterns.html](cet4-translation-30-patterns.html) | 按考频排序的 30 个汉译英句式、真题原句与参考译文、one of + 复数专题、易错清单、来源与真实性核验 |
 | “越来越”专题 | [cet4-translation-more-and-more.html](cet4-translation-more-and-more.html) | 按词性分类的五种译法、8 条真题原句、固定搭配、易错清单、练习题与来源核验 |
@@ -22,6 +22,10 @@
 | “随着”专题 | [cet4-translation-with.html](cet4-translation-with.html) | with 接名词与 as 接句子的判断、development/improvement 名词化速查、along with、with 复合结构，4 种结构、4 条真题原句与练习题 |
 | “高度重视”“注重”专题 | [cet4-translation-attach-importance.html](cet4-translation-attach-importance.html) | attach great importance to 与 place importance on 的介词搭配、pay attention to、lay emphasis on、value、give priority to，6 种译法、真题原句与练习题 |
 | “采取措施”专题 | [cet4-translation-measures.html](cet4-translation-measures.html) | take measures 与 adopt measures、a series of / various / effective measures、take measures to do、被动式与成效句，6 种写法、3 行真题原句与练习题 |
+| “发挥重要作用”“做出贡献”专题 | [cet4-translation-play-role.html](cet4-translation-play-role.html) | play an important role/part in 与 make contributions to / contribute to 的介词分工、冠词与复数规则、现在完成时搭配，6 种译法、3 条真题原句与练习题 |
+| “有助于”“使能够”专题 | [cet4-translation-help-enable.html](cet4-translation-help-enable.html) | help (to) do、be conducive to、contribute to、enable sb to do、make it possible for sb to do、现在分词 making 表结果，6 种译法、3 条真题原句与练习题 |
+| “不仅……而且……”专题 | [cet4-translation-not-only.html](cet4-translation-not-only.html) | not only ... but also 的对称原则与就近一致、both ... and、as well as、not only 置句首的倒装写法，6 种结构、2 条真题原句与练习题 |
+| “通过”“为了”“从而”专题 | [cet4-translation-purpose.html](cet4-translation-purpose.html) | through / by / via 的分工、to do 与 in order to 的位置限制、for + 名词、thus / thereby + 动名词，6 种结构、4 条真题原句与练习题 |
 
 ## 网页特点
 
